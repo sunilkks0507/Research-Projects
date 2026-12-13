@@ -122,11 +122,11 @@ window.SITE_STATS = {
   "pct": 0
  },
  "computing": {
-  "entries": 347,
-  "scored": 197,
+  "entries": 383,
+  "scored": 233,
   "checked": 0,
   "medium": 0,
-  "pending": 197,
+  "pending": 233,
   "logs": 0,
   "byCollection": {
    "concepts": {
@@ -145,12 +145,20 @@ window.SITE_STATS = {
     "pending": 150,
     "scored": false
    },
-   "orgs": {
-    "label": "Organisations",
-    "entries": 17,
+   "learnmore": {
+    "label": "Learn more",
+    "entries": 20,
     "checked": 0,
     "medium": 0,
-    "pending": 17,
+    "pending": 20,
+    "scored": true
+   },
+   "orgs": {
+    "label": "Organisations",
+    "entries": 33,
+    "checked": 0,
+    "medium": 0,
+    "pending": 33,
     "scored": true
    },
    "people": {

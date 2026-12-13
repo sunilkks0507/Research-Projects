@@ -3,6 +3,8 @@ window.SITE_FILES = {
  "data": [
   "data/career/checklists-1.js",
   "data/career/guides-1.js",
+  "data/career/questions-behavioral.js",
+  "data/career/questions-cloud-devops.js",
   "data/career/questions-dsa-2.js",
   "data/career/questions-dsa.js",
   "data/career/questions-java.js",

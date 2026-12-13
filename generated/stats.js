@@ -70,10 +70,10 @@ window.SITE_STATS = {
  "explore": {
   "entries": 112,
   "scored": 112,
-  "checked": 10,
-  "medium": 6,
-  "pending": 96,
-  "logs": 1,
+  "checked": 12,
+  "medium": 21,
+  "pending": 79,
+  "logs": 2,
   "byCollection": {
    "guides": {
     "label": "Guides",
@@ -86,13 +86,13 @@ window.SITE_STATS = {
    "places": {
     "label": "Places",
     "entries": 104,
-    "checked": 10,
-    "medium": 6,
-    "pending": 88,
+    "checked": 12,
+    "medium": 21,
+    "pending": 71,
     "scored": true
    }
   },
-  "pct": 14.3
+  "pct": 29.5
  },
  "research": {
   "entries": 160,
@@ -181,11 +181,11 @@ window.SITE_STATS = {
   "pct": 0
  },
  "career": {
-  "entries": 211,
-  "scored": 211,
+  "entries": 250,
+  "scored": 250,
   "checked": 0,
   "medium": 0,
-  "pending": 211,
+  "pending": 250,
   "logs": 0,
   "byCollection": {
    "checklists": {
@@ -206,10 +206,10 @@ window.SITE_STATS = {
    },
    "questions": {
     "label": "Question bank",
-    "entries": 150,
+    "entries": 189,
     "checked": 0,
     "medium": 0,
-    "pending": 150,
+    "pending": 189,
     "scored": true
    },
    "roadmaps": {

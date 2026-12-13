@@ -9,7 +9,7 @@
     mount: function (el) {
       var U = window.VIZU;
       var rnd = U.rng((Date.now() % 100000) + 1), t, nodes, msgs, log, stopRun = null, speed = 1;
-      var svg = U.svgRoot(el, 400, 300, 'Five Raft nodes exchanging votes and heartbeats');
+      var svg = U.svgRoot(el, 400, 312, 'Five Raft nodes exchanging votes and heartbeats');
       var ctl = U.controls(el), ctl2 = U.controls(el);
       var out = U.out(el);
       var bRun = U.button(ctl, 'Play', function () { if (stopRun) pause(); else play(); }, true);
@@ -87,7 +87,7 @@
       }
       function pause() { if (stopRun) stopRun(); stopRun = null; bRun.textContent = 'Play'; }
 
-      function pos(i) { var a = -Math.PI / 2 + i * 2 * Math.PI / N; return [200 + 100 * Math.cos(a), 140 + 100 * Math.sin(a)]; }
+      function pos(i) { var a = -Math.PI / 2 + i * 2 * Math.PI / N; return [200 + 112 * Math.cos(a), 152 + 106 * Math.sin(a)]; }
       function draw() {
         U.clear(svg);
         var fg = U.color('fg'), muted = U.color('muted'), line = U.color('line'), bg = U.color('bg2');
@@ -102,19 +102,19 @@
         nodes.forEach(function (n, i) {
           var p = pos(i), col = n.alive ? SC[n.state] : muted;
           if (n.alive && n.state !== 'leader') {
-            var frac = Math.max(0, Math.min(1, (n.deadline - t) / n.dur)), R = 33, a0 = -Math.PI / 2, a1 = a0 + frac * 2 * Math.PI;
+            var frac = Math.max(0, Math.min(1, (n.deadline - t) / n.dur)), R = 38, a0 = -Math.PI / 2, a1 = a0 + frac * 2 * Math.PI;
             if (frac > 0.999) U.svg('circle', { cx: p[0], cy: p[1], r: R, fill: 'none', stroke: col, 'stroke-width': 3, opacity: 0.6 }, svg);
             else if (frac > 0) U.svg('path', { d: 'M' + (p[0] + R * Math.cos(a0)) + ' ' + (p[1] + R * Math.sin(a0)) + ' A' + R + ' ' + R + ' 0 ' + (frac > 0.5 ? 1 : 0) + ' 1 ' + (p[0] + R * Math.cos(a1)) + ' ' + (p[1] + R * Math.sin(a1)), fill: 'none', stroke: col, 'stroke-width': 3, opacity: 0.6 }, svg);
           }
-          U.svg('circle', { cx: p[0], cy: p[1], r: 27, fill: n.alive ? U.color('bg3') : bg, stroke: col, 'stroke-width': n.state === 'leader' && n.alive ? 4 : 2, 'stroke-dasharray': n.alive ? null : '4 3' }, svg);
-          U.text(svg, p[0], p[1] - 6, 'N' + n.id, { 'font-size': 13, 'font-weight': 700, 'text-anchor': 'middle', fill: n.alive ? fg : muted });
-          U.text(svg, p[0], p[1] + 8, 'term ' + n.term, { 'font-size': 11, 'text-anchor': 'middle', fill: muted });
+          U.svg('circle', { cx: p[0], cy: p[1], r: 32, fill: n.alive ? U.color('bg3') : bg, stroke: col, 'stroke-width': n.state === 'leader' && n.alive ? 4 : 2, 'stroke-dasharray': n.alive ? null : '4 3' }, svg);
+          U.text(svg, p[0], p[1] - 8, 'N' + n.id, { 'font-size': 13, 'font-weight': 700, 'text-anchor': 'middle', fill: n.alive ? fg : muted });
+          U.text(svg, p[0], p[1] + 6, 'term ' + n.term, { 'font-size': 11, 'text-anchor': 'middle', fill: muted });
           var lbl = !n.alive ? 'DEAD' : n.state === 'leader' ? 'LEADER' : n.state === 'candidate' ? 'candidate ' + n.votes + '/5' : (n.votedFor !== null ? 'voted N' + (n.votedFor + 1) : 'follower');
-          U.text(svg, p[0], p[1] + 20, lbl, { 'font-size': 11, 'text-anchor': 'middle', fill: col, 'font-weight': 700, stroke: U.color('bg3'), 'stroke-width': 2, 'paint-order': 'stroke' });
+          U.text(svg, p[0], p[1] + 19, lbl, { 'font-size': 11, 'text-anchor': 'middle', fill: col, 'font-weight': 700, stroke: U.color('bg3'), 'stroke-width': 2, 'paint-order': 'stroke' });
         });
         var lg = [['RequestVote', MC.vote], ['vote yes', MC.yes], ['vote no', MC.no], ['heartbeat', MC.hb]], x = 4;
-        lg.forEach(function (l) { U.svg('circle', { cx: x + 5, cy: 291, r: 5, fill: l[1] }, svg); U.text(svg, x + 13, 295, l[0], { 'font-size': 11, fill: muted }); x += l[0].length * 6.2 + 26; });
-        U.text(svg, 4, 14, 'ring = time left before election timeout', { 'font-size': 11, fill: muted });
+        lg.forEach(function (l) { U.svg('circle', { cx: x + 5, cy: 302, r: 5, fill: l[1] }, svg); U.text(svg, x + 13, 306, l[0], { 'font-size': 11, fill: muted }); x += l[0].length * 6.2 + 26; });
+        U.text(svg, 4, 284, 'ring = time left before election timeout', { 'font-size': 11, fill: muted });
         var l = leader();
         bKill.disabled = !l;
         out.textContent = (l ? 'Leader: N' + l.id + ' (term ' + l.term + '), heartbeats every ' + HB + ' ms.' : 'No leader yet.') + '\n' + log.join('\n');

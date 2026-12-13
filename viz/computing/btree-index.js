@@ -81,7 +81,7 @@
       }
 
       function draw() {
-        var KW = 22, PAD = 6, GAP = 10, LH = 58, levels = [];
+        var KW = 27, PAD = 6, GAP = 10, LH = 60, levels = [];
         (function walk(n, d) { (levels[d] = levels[d] || []).push(n); n.kids.forEach(function (c) { walk(c, d + 1); }); })(root, 0);
         var x = 10;
         function wOf(n) { return Math.max(1, n.keys.length) * KW + PAD; }
@@ -89,7 +89,7 @@
           if (leaf(n)) { n._x = x; x += wOf(n) + GAP; }
           else { n.kids.forEach(place); var a = n.kids[0], b = n.kids[n.kids.length - 1]; n._x = (a._x + b._x + wOf(b)) / 2 - wOf(n) / 2; }
         })(root);
-        var W = Math.max(400, x + 4), H = levels.length * LH + 16, off = (W - x) / 2;
+        var W = Math.max(400, x + 4), H = (levels.length - 1) * LH + 46, off = (W - x) / 2;
         svg.setAttribute('viewBox', '0 0 ' + W + ' ' + H);
         svg.style.minWidth = W > 400 ? Math.round(W * 0.8) + 'px' : '';
         U.clear(svg);
@@ -98,20 +98,20 @@
           lv.forEach(function (n) {
             var nx = n._x + off, ny = 12 + d * LH;
             n.kids.forEach(function (c, i) {
-              U.svg('line', { x1: nx + PAD / 2 + i * KW, y1: ny + 22, x2: c._x + off + wOf(c) / 2, y2: ny + LH, stroke: path.indexOf(c) >= 0 ? U.color('c2') : muted, 'stroke-width': path.indexOf(c) >= 0 ? 2.5 : 1 }, svg);
+              U.svg('line', { x1: nx + PAD / 2 + i * KW, y1: ny + 24, x2: c._x + off + wOf(c) / 2, y2: ny + LH, stroke: path.indexOf(c) >= 0 ? U.color('c2') : muted, 'stroke-width': path.indexOf(c) >= 0 ? 2.5 : 1 }, svg);
             });
           });
         });
         levels.forEach(function (lv, d) {
           lv.forEach(function (n) {
             var nx = n._x + off, ny = 12 + d * LH, onP = path.indexOf(n) >= 0, sp = split.indexOf(n) >= 0;
-            U.svg('rect', { x: nx, y: ny, width: wOf(n), height: 22, rx: 4, fill: U.color('bg3'), stroke: onP ? U.color('c2') : (sp ? U.color('warn') : line), 'stroke-width': onP || sp ? 2.5 : 1.2, 'stroke-dasharray': sp && !onP ? '4 2' : null }, svg);
+            U.svg('rect', { x: nx, y: ny, width: wOf(n), height: 24, rx: 4, fill: U.color('bg3'), stroke: onP ? U.color('c2') : (sp ? U.color('warn') : line), 'stroke-width': onP || sp ? 2.5 : 1.2, 'stroke-dasharray': sp && !onP ? '4 2' : null }, svg);
             if (!n.keys.length) U.text(svg, nx + wOf(n) / 2, ny + 15, '∅', { 'font-size': 11, 'text-anchor': 'middle', fill: muted });
             n.keys.forEach(function (k, i) {
               var hit = (found === n && k === fk), isNew = k === last;
-              if (hit || isNew) U.svg('rect', { x: nx + PAD / 2 + i * KW + 1, y: ny + 3, width: KW - 2, height: 16, rx: 3, fill: hit ? U.color('ok') : acc }, svg);
-              if (i) U.svg('line', { x1: nx + PAD / 2 + i * KW, y1: ny + 3, x2: nx + PAD / 2 + i * KW, y2: ny + 19, stroke: line }, svg);
-              U.text(svg, nx + PAD / 2 + i * KW + KW / 2, ny + 15, String(k), { 'font-size': 11, 'text-anchor': 'middle', fill: hit || isNew ? U.color('bg') : fg, 'font-weight': 600 });
+              if (hit || isNew) U.svg('rect', { x: nx + PAD / 2 + i * KW + 1, y: ny + 3, width: KW - 2, height: 18, rx: 3, fill: hit ? U.color('ok') : acc }, svg);
+              if (i) U.svg('line', { x1: nx + PAD / 2 + i * KW, y1: ny + 3, x2: nx + PAD / 2 + i * KW, y2: ny + 21, stroke: line }, svg);
+              U.text(svg, nx + PAD / 2 + i * KW + KW / 2, ny + 16.5, String(k), { 'font-size': 13, 'text-anchor': 'middle', fill: hit || isNew ? U.color('bg') : fg, 'font-weight': 600 });
             });
           });
         });

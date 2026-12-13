@@ -52,7 +52,7 @@
       U.button(ctl2, 'Fail a link on the path', function () {
         if (!route || route.path.length < 2) return;
         var i = Math.floor(route.path.length / 2) - (route.path.length % 2 ? 0 : 1);
-        if (pkt) i = Math.min(pkt.i, route.path.length - 2);
+        if (pkt) i = 0; // the link the packet is on right now
         var a = route.path[i], b = route.path[i + 1];
         LINKS.forEach(function (l) { if ((l[0] === a && l[1] === b) || (l[0] === b && l[1] === a)) toggle(lid(l)); });
       });

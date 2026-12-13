@@ -392,7 +392,7 @@ window.SITE.concepts.push(
   tags: ['margin', 'regulation', 'f-and-o'],
   related: ['margin-and-leverage', 'futures-contracts', 'option-spreads-and-iron-condor', 'derivatives-and-f-and-o'],
   sources: [
-    { t: 'SPAN (Standard Portfolio Analysis of Risk) — Wikipedia', u: 'https://en.wikipedia.org/wiki/SPAN_(risk_management)', k: 'wiki' },
+    { t: 'Margin (finance) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Margin_(finance)', k: 'wiki' },
     { t: 'NSE — official website', u: 'https://www.nseindia.com/', k: 'official' }
   ]
 }

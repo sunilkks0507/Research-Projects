@@ -66,7 +66,7 @@
       }
 
       function draw() {
-        var RH = m > 16 ? 15 : 22, H = 8 + m * RH + 4, fs = m > 16 ? 11 : 12;
+        var RH = m > 16 ? 16 : (m > 8 ? 21 : 27), H = 8 + m * RH + 4, fs = m > 16 ? 11 : (m > 8 ? 12 : 14);
         svg.setAttribute('viewBox', '0 0 400 ' + H);
         U.clear(svg);
         var fg = U.color('fg'), line = U.color('line'), muted = U.color('muted'), acc = U.color('accent');
@@ -77,9 +77,9 @@
         buckets.forEach(function (ch, i) {
           longest = Math.max(longest, ch.length);
           var y = 6 + i * RH;
-          U.svg('rect', { x: 2, y: y, width: 30, height: RH - 3, rx: 3, fill: i === hb ? U.color('accent-soft') : U.color('bg3'), stroke: i === hb ? acc : line }, svg);
-          U.text(svg, 17, y + RH / 2 + 2, String(i), { 'font-size': fs - 1, 'text-anchor': 'middle', fill: muted });
-          var x = 40;
+          U.svg('rect', { x: 2, y: y, width: 32, height: RH - 3, rx: 3, fill: i === hb ? U.color('accent-soft') : U.color('bg3'), stroke: i === hb ? acc : line }, svg);
+          U.text(svg, 18, y + RH / 2 + 3, String(i), { 'font-size': fs - 1, 'text-anchor': 'middle', fill: muted });
+          var x = 42;
           ch.forEach(function (k, j) {
             if (x > 352) return;
             if (j && x > 330 && ch.length - j > 0) { U.text(svg, x, y + RH / 2 + 2, '+' + (ch.length - j), { 'font-size': fs, fill: muted }); x = 999; return; }
@@ -87,7 +87,7 @@
             if (j) U.svg('line', { x1: x - 8, y1: y + RH / 2 - 1, x2: x, y2: y + RH / 2 - 1, stroke: muted }, svg);
             var me = k === hl;
             U.svg('rect', { x: x, y: y, width: w, height: RH - 3, rx: 4, fill: me ? (hlFound ? acc : U.color('bad')) : U.color('bg2'), stroke: ch.length > 1 ? U.color('warn') : line, 'stroke-width': ch.length > 1 ? 1.5 : 1 }, svg);
-            U.text(svg, x + w / 2, y + RH / 2 + 2, lbl, { 'font-size': fs, 'text-anchor': 'middle', fill: me ? U.color('bg') : fg });
+            U.text(svg, x + w / 2, y + RH / 2 + 3, lbl, { 'font-size': fs, 'text-anchor': 'middle', fill: me ? U.color('bg') : fg });
             x += w + 10;
           });
         });

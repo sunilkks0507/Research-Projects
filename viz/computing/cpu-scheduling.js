@@ -97,9 +97,9 @@
           var x = X0 + s.s * sx, w = (s.e - s.s) * sx;
           U.svg('rect', { x: x, y: GY, width: Math.max(w, 0.5), height: GH, fill: s.p < 0 ? U.color('bg3') : pal[s.p % 6], stroke: U.color('bg2'), 'stroke-width': 1, opacity: s.p < 0 ? 1 : 0.9 }, svg);
           if (w >= 15) U.text(svg, x + w / 2, GY + GH / 2 + 4, s.p < 0 ? 'idle' : 'P' + (s.p + 1), { 'font-size': w >= 22 ? 12 : 11, 'text-anchor': 'middle', fill: s.p < 0 ? muted : U.color('bg'), 'font-weight': 700 });
-          if (x - lastLbl >= 16 || i === 0) { U.text(svg, x, GY + GH + 14, String(s.s), { 'font-size': 11, 'text-anchor': i ? 'middle' : 'start', fill: muted }); lastLbl = x; }
+          if (i === 0 || (x - lastLbl >= 18 && X1 - x >= 18)) { U.text(svg, x, GY + GH + 14, String(s.s), { 'font-size': 11, 'text-anchor': i ? 'middle' : 'start', fill: muted }); lastLbl = x; }
         });
-        if (X1 - lastLbl >= 12) U.text(svg, X1, GY + GH + 14, String(T), { 'font-size': 11, 'text-anchor': 'end', fill: muted });
+        U.text(svg, X1, GY + GH + 14, String(T), { 'font-size': 11, 'text-anchor': 'end', fill: muted });
         var cols = [['Proc', 8], ['Arrive', 70], ['Burst', 128], ['Finish', 186], ['Turnaround', 252], ['Wait', 352]];
         cols.forEach(function (c) { U.text(svg, c[1], TY, c[0], { 'font-size': 11, fill: muted, 'font-weight': 700 }); });
         U.svg('line', { x1: 4, y1: TY + 5, x2: 396, y2: TY + 5, stroke: line }, svg);

@@ -4,10 +4,11 @@
   function fnv(s) {
     var h = 2166136261;
     for (var i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = (h + (h << 1) + (h << 4) + (h << 7) + (h << 8) + (h << 24)) >>> 0; }
-    // extra avalanche so short similar strings spread round the ring
-    h ^= h >>> 15; h = (h + (h << 3) + (h << 11)) >>> 0; h ^= h >>> 13;
+    // murmur3 finaliser so short, similar strings spread evenly round the ring
+    h ^= h >>> 16; h = mul(h, 0x85ebca6b); h ^= h >>> 13; h = mul(h, 0xc2b2ae35); h ^= h >>> 16;
     return h >>> 0;
   }
+  function mul(a, b) { return ((a & 0xffff) * b + ((((a >>> 16) * b) & 0xffff) << 16)) >>> 0; } // 32-bit multiply without Math.imul
   var NKEYS = 30, VN = 8, TWO32 = 4294967296;
   var KEYS = []; for (var i = 1; i <= NKEYS; i++) KEYS.push('user:' + i);
 
@@ -16,7 +17,7 @@
     caption: 'Add or remove a server and count the keys that move: on the ring only about 1/N of keys move, while "hash mod N" reshuffles most of them.',
     mount: function (el) {
       var U = window.VIZU;
-      var servers = [1, 2, 3], nextId = 4, vnodes = false, moved = {}, msg = '';
+      var servers = [1, 2, 3], vnodes = false, moved = {}, msg = '';
       var svg = U.svgRoot(el, 400, 300, 'Hash ring with servers and keys');
       var ctl = U.controls(el);
       var out = U.out(el);
@@ -35,7 +36,7 @@
 
       function points(list) {
         var p = [];
-        list.forEach(function (s) { for (var v = 0; v < (vnodes ? VN : 1); v++) p.push({ s: s, h: fnv('S' + s + '#' + v) }); });
+        list.forEach(function (s) { for (var v = 0; v < (vnodes ? VN : 1); v++) p.push({ s: s, h: fnv('10.0.0.' + s + (v ? '#' + v : '')) }); });
         return p.sort(function (a, b) { return a.h - b.h; });
       }
       function ringOwner(pts, h) { for (var i = 0; i < pts.length; i++) if (pts[i].h >= h) return pts[i].s; return pts[0].s; }

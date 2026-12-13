@@ -70,20 +70,20 @@
         }
         var back = ds.map(function (x) { return String.fromCharCode(x); }).join('');
         U.text(svg, 4, 72, 'Encrypt (anyone, with public e) · decrypt (only owner, with d)', { 'font-size': 11, fill: U.color('muted') });
-        box(2, 80, 118, 56, 'plaintext codes', [short(ms, 3) || '—', '"' + msg.slice(0, 8) + '"']);
-        arrow(120, 141, 108, 'mᵉ mod n');
-        box(141, 80, 118, 56, 'ciphertext', [short(cs, 2) || '—', short(cs.slice(2), 2) || ' ']);
-        arrow(259, 280, 108, 'cᵈ mod n');
-        box(280, 80, 118, 56, 'decrypted', [short(ds, 3) || '—', '"' + back + '"'], back === msg ? ok : bad);
+        box(2, 80, 96, 56, 'plaintext', [short(ms, 3) || '—', '"' + msg.slice(0, 8) + '"']);
+        arrow(98, 152, 108, 'mᵉ mod n');
+        box(152, 80, 96, 56, 'ciphertext', [short(cs, 2) || '—', short(cs.slice(2), 2) || ' ']);
+        arrow(248, 302, 108, 'cᵈ mod n');
+        box(302, 80, 96, 56, 'decrypted', [short(ds, 3) || '—', '"' + back + '"'], back === msg ? ok : bad);
         var h = toyHash(msg, n), sig = modPow(h, d, n), recv = msg;
-        if (tamper && msg.length) recv = msg.slice(0, -1) + String.fromCharCode((Math.abs(msg.charCodeAt(msg.length - 1) - 31) % 95) + 32);
+        if (tamper && msg.length) { var c0 = msg.charCodeAt(0); recv = String.fromCharCode(c0 >= 32 && c0 < 126 ? c0 + 1 : 65) + msg.slice(1); }
         var h2 = toyHash(recv, n), chk = modPow(sig, e, n), valid = chk === h2;
         U.text(svg, 4, 160, 'Sign (owner, with d) · verify (anyone, with public e)', { 'font-size': 11, fill: U.color('muted') });
-        box(2, 168, 118, 56, 'hash(message)', ['h = ' + h, '"' + msg.slice(0, 8) + '"']);
-        arrow(120, 141, 196, 'hᵈ mod n');
-        box(141, 168, 118, 56, 'signature + message', ['s = ' + sig, '"' + recv.slice(0, 8) + '"']);
-        arrow(259, 280, 196, 'sᵉ mod n');
-        box(280, 168, 118, 56, 'verify', [chk + (valid ? ' = ' : ' ≠ ') + h2, valid ? '✓ valid' : '✗ INVALID'], valid ? ok : bad);
+        box(2, 168, 96, 56, 'hash(message)', ['h = ' + h, '"' + msg.slice(0, 8) + '"']);
+        arrow(98, 152, 196, 'hᵈ mod n');
+        box(152, 168, 96, 56, 'signed msg', ['s = ' + sig, '"' + recv.slice(0, 8) + '"']);
+        arrow(248, 302, 196, 'sᵉ mod n');
+        box(302, 168, 96, 56, 'verify', [chk + (valid ? ' = ' : ' ≠ ') + h2, valid ? '✓ valid' : '✗ INVALID'], valid ? ok : bad);
         U.text(svg, 200, 244, 'Toy numbers — real keys are 2048+ bits (n has ~617 digits)', { 'font-size': 11, 'text-anchor': 'middle', fill: U.color('warn'), 'font-weight': 700 });
         var lines = ['Key: n = ' + n + ', φ = ' + k.phi + ', e = ' + e + ' (shares no factor with φ), d = ' + d + ' (the inverse of e mod φ).'];
         if (!msg.length) lines.push('Type a message (one number per character is encrypted).');

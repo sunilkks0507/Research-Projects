@@ -2,7 +2,8 @@
 window.SITE_FILES = {
  "data": [
   "data/research/topics-large-language-models.js",
-  "data/research/topics-passive-investing.js"
+  "data/research/topics-passive-investing.js",
+  "data/research/topics-semiconductor-supply-chain.js"
  ],
  "viz": []
 };

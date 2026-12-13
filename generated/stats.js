@@ -95,19 +95,19 @@ window.SITE_STATS = {
   "pct": 0
  },
  "research": {
-  "entries": 2,
-  "scored": 2,
+  "entries": 3,
+  "scored": 3,
   "checked": 0,
   "medium": 0,
-  "pending": 2,
+  "pending": 3,
   "logs": 0,
   "byCollection": {
    "topics": {
     "label": "Topics",
-    "entries": 2,
+    "entries": 3,
     "checked": 0,
     "medium": 0,
-    "pending": 2,
+    "pending": 3,
     "scored": true
    }
   },

@@ -336,9 +336,12 @@ window.SITE.places.push({
   ],
   tags: ['temple', 'cave', 'short-hike', 'sunrise'],
   related: ['kolaramma-temple', 'kotilingeshwara-temple'],
+  checked: '2026-12',
   sources: [
     { t: 'Antara Gange — Wikipedia', u: 'https://en.wikipedia.org/wiki/Antara_Gange', k: 'wiki' },
-    { t: 'Kolar district website', u: 'https://kolar.nic.in/', k: 'gov' }
+    { t: 'Kolar district website', u: 'https://kolar.nic.in/', k: 'gov' },
+    { t: 'Despite ban, night trekking thrives in Antharagange — Deccan Herald', u: 'https://www.deccanherald.com/india/karnataka/despite-ban-night-trekking-thrives-in-antharagange-549594.html', k: 'news' },
+    { t: '80 held for illegal trek in Antara Gange — Deccan Herald', u: 'https://www.deccanherald.com/city/80-held-illegal-trek-antara-gange-664714.html', k: 'news' }
   ]
 }, {
   id: 'kotilingeshwara-temple',
@@ -351,7 +354,7 @@ window.SITE.places.push({
   driveTime: '2h 15m',
   difficulty: 'none',
   bestMonths: [1, 2, 3, 6, 7, 8, 9, 10, 11, 12],
-  fees: 'Small entry ticket of roughly ₹20 per person and extra for camera (approx.); pujas and installing a linga are charged separately. Check at the counter.',
+  fees: 'Entry ticket of about ₹20 per person (some sources say up to ₹30) and about ₹100 for a camera (approx.); pujas and installing a linga are charged separately. Check at the counter.',
   permits: 'None.',
   timings: 'Roughly 6 am to 9 pm (approximate).',
   howToReach: [
@@ -364,7 +367,7 @@ window.SITE.places.push({
     'Watch your belongings in crowds.'
   ],
   highlights: [
-    'Giant 108-foot Shiva linga and a 35-foot Nandi',
+    'Giant 108-foot (33 m) Shiva linga and a Nandi about 35 feet (11 m) tall',
     'Grounds packed with lakhs of smaller lingas installed by devotees',
     'Several smaller shrines to other deities around the complex'
   ],
@@ -376,9 +379,11 @@ window.SITE.places.push({
   ],
   tags: ['temple', 'pilgrimage', 'family'],
   related: ['antharagange', 'kolaramma-temple'],
+  checked: '2026-12',
   sources: [
     { t: 'Kotilingeshwara — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kotilingeshwara', k: 'wiki' },
-    { t: 'Kolar district website', u: 'https://kolar.nic.in/', k: 'gov' }
+    { t: 'Kolar district website', u: 'https://kolar.nic.in/', k: 'gov' },
+    { t: 'Kotilingeshwara Temple — Karnataka Tourism', u: 'https://karnatakatourism.org/kotilingeshwara-temple', k: 'official' }
   ]
 }, {
   id: 'kurudumale-ganesha-temple',
@@ -404,7 +409,7 @@ window.SITE.places.push({
   ],
   highlights: [
     'Monolithic Ganesha about 4 m (13–14 ft) tall',
-    'Nearby Someshwara temple with Vijayanagara-style carving',
+    'Nearby Someshwara temple, an older carved Shiva temple',
     'Easy add-on to Avani and Mulbagal'
   ],
   summary: 'A village temple near Mulbagal with a tall monolithic Ganesha, believed to be one of the largest in South India, and a nearby carved Someshwara temple.',

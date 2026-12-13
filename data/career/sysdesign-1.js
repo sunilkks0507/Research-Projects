@@ -25,7 +25,7 @@ window.SITE.sysdesign.push(
 },
 {
   id: 'sd-estimation',
-  title: 'Requirements and back-of-envelope estimation',
+  title: 'Back-of-envelope estimation',
   category: 'fundamentals',
   summary: 'Quick, rounded arithmetic — users to requests per second, storage per year, bandwidth — that tells you which parts of a design actually need to scale.',
   body: [
@@ -69,7 +69,7 @@ window.SITE.sysdesign.push(
 },
 {
   id: 'sd-big-o-at-scale',
-  title: 'Complexity at scale: why Big-O matters in system design',
+  title: 'Big-O and complexity at scale',
   category: 'fundamentals',
   summary: 'Big-O notation describes how work grows with input size. At millions of users, the difference between O(n), O(n log n) and O(n²) is the difference between milliseconds and days.',
   viz: 'big-o-growth',

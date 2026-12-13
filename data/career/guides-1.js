@@ -2,7 +2,7 @@
 window.SITE.guides.push(
 {
   id: 'guide-ctc-in-hand',
-  title: 'Understanding CTC and in-hand salary in India',
+  title: 'CTC vs in-hand salary in India',
   summary: 'CTC (cost to company) is everything an employer spends on you in a year — including money you never see monthly. Here is how to go from a CTC figure to the salary that actually reaches your bank account.',
   body: [
     '**CTC (cost to company)** is the total annual amount an employer budgets for you. It usually includes your fixed salary, the employer’s Provident Fund (PF) contribution, gratuity provision, performance bonus or variable pay, and sometimes insurance premiums, joining bonuses and stock grants. Your **in-hand** (take-home) pay is what lands in your bank account each month after deductions. The gap is often 20–35% of CTC.',
@@ -145,7 +145,7 @@ window.SITE.guides.push(
 },
 {
   id: 'guide-remote-gcc',
-  title: 'Remote jobs and global capability centres (GCCs)',
+  title: 'Remote jobs and GCCs',
   summary: 'GCCs — multinationals’ own tech and operations centres in India — are now a major employer of engineers. Remote roles for foreign companies are another option, with their own contracts, payment and tax questions.',
   body: [
     'A **global capability centre (GCC)**, earlier often called a captive centre, is a multinational company’s own subsidiary in India doing technology, product, analytics or operations work for the global business. India hosts well over a thousand GCCs, by industry estimates, concentrated in Bengaluru, Hyderabad, Pune, Chennai, NCR and Mumbai — banks, retailers, automakers, chipmakers and software companies among them.',
@@ -195,7 +195,7 @@ window.SITE.guides.push(
 },
 {
   id: 'guide-handling-layoffs',
-  title: 'Handling layoffs: severance, PF and gratuity basics',
+  title: 'Handling layoffs: dues, PF, gratuity',
   summary: 'If you are laid off, slow down, get the paperwork right, understand your dues (notice pay, severance, leave encashment, gratuity, PF), protect your health cover, and then plan the search.',
   body: [
     'Layoffs are about business decisions, not your worth. The first days matter for money and paperwork, so take a breath, read everything carefully before signing, and ask questions in writing.',

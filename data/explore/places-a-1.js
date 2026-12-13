@@ -10,9 +10,9 @@ window.SITE.places.push({
   driveTime: '1h 45m',
   difficulty: 'none',
   bestMonths: [9, 10, 11, 12, 1, 2],
-  fees: 'Entry about ₹20–30 per person plus parking roughly ₹50–150 per vehicle (approx., 2024); check before visiting.',
+  fees: 'Small per-person entry fee (Karnataka Tourism lists about ₹10–20) plus parking (about ₹60 on weekdays and ₹100 at weekends per Karnataka Tourism); some recent reports also mention a vehicle toll at the base gate. Amounts change often — check the official site before visiting.',
   permits: 'No permit needed. Access is via a single ghat road and the gate is staffed by the Horticulture Department; on busy weekends police sometimes stop cars at the base when the top is full.',
-  timings: 'Roughly 6 am to 6 pm; no overnight stay except at the government guest house.',
+  timings: '6 am to 6 pm per Karnataka Tourism; no overnight stay except at the government guest house. The hill has occasionally been closed on weekdays for road works (for example in early 2025), so check before a weekday trip.',
   howToReach: [
     'Drive north on NH 44 (Ballari Road) past Kempegowda International Airport and Devanahalli, then turn left at the signed Nandi Hills cross (near Karahalli) and follow the 8 km hairpin ghat road to the top.',
     'Public transport: KSRTC buses run from Kempegowda bus station (Majestic) to Chikkaballapur; a few buses and shared autos continue to the hill. The nearest railway station is Chikkaballapur, about 10 km away.'
@@ -29,9 +29,9 @@ window.SITE.places.push({
     'Yoga Nandeeshwara temple and the Amrutha Sarovara stepped tank on top',
     'Tipu Sultan’s summer retreat and old fortification walls'
   ],
-  summary: 'The classic Bengaluru sunrise drive: a 1,478 m granite hill with a ghat road, cool mornings, a Chola-era temple and views over the plains. Expect large weekend crowds.',
+  summary: 'The classic Bengaluru sunrise drive: a 1,478 m granite hill with a ghat road, cool mornings, an old hilltop temple and views over the plains. Expect large weekend crowds.',
   body: [
-    'Nandi Hills (Nandidurga) is an old hill fortress about 60 km north of the city. The Gangas and later the Cholas built temples here, and in the 18th century Hyder Ali and Tipu Sultan strengthened it as a fort; the British captured it in 1791. Several rivers, including the Arkavathi, Pennar (Pinakini) and Palar, are traditionally said to rise in this hill range.',
+    'Nandi Hills (Nandidurga, anglicised as Nundydroog) is an old hill fortress about 60 km north of the city. Temples were built here over many centuries, and in the 18th century Hyder Ali and Tipu Sultan strengthened it as a fort; Cornwallis’s army stormed it in October 1791. It later became a hot-season retreat for British officials. Several rivers, including the Arkavathi, Pennar (Pinakini) and Palar, are traditionally said to rise in this hill range.',
     'At the top you find a garden-like plateau maintained by the Horticulture Department, the Yoga Nandeeshwara temple, the Amrutha Sarovara tank, Tipu’s summer palace and the cliff known as Tipu’s Drop. On a good morning the valleys fill with low cloud and the sun rises above it.',
     'Tip: for sunrise you need to be at the gate before it opens, which means leaving central Bengaluru around 4:30 am. Weekdays are far calmer. Combine the trip with the Bhoga Nandeeshwara temple in Nandi village at the foot of the hill.'
   ],

@@ -26,7 +26,7 @@ window.SITE.sysdesign.push(
 },
 {
   id: 'sd-consistency-patterns',
-  title: 'Consistency patterns: strong, eventual and in between',
+  title: 'Consistency patterns',
   category: 'patterns',
   summary: 'Consistency models describe what a read is allowed to return after a write. Strong consistency is simplest to reason about; eventual consistency is cheaper and more available. Many useful guarantees sit in between.',
   body: [
@@ -151,7 +151,7 @@ window.SITE.sysdesign.push(
 },
 {
   id: 'sd-news-feed',
-  title: 'Case study: news feed (like Instagram or X)',
+  title: 'Case study: news feed',
   category: 'case-study',
   summary: 'Show each user a ranked feed of posts from accounts they follow. The core trade-off is fan-out on write (precompute feeds) vs fan-out on read (assemble at request time), with a hybrid for celebrities.',
   body: [
@@ -202,7 +202,7 @@ window.SITE.sysdesign.push(
 },
 {
   id: 'sd-ride-hailing',
-  title: 'Case study: ride-hailing (like Ola or Uber)',
+  title: 'Case study: ride-hailing (Ola/Uber)',
   category: 'case-study',
   summary: 'Match riders with nearby drivers in seconds. The hard parts are ingesting a flood of driver location updates, fast geospatial search, a reliable trip state machine and surge pricing.',
   body: [
@@ -279,7 +279,7 @@ window.SITE.sysdesign.push(
 },
 {
   id: 'sd-search-autocomplete',
-  title: 'Case study: search autocomplete (typeahead)',
+  title: 'Case study: search autocomplete',
   category: 'case-study',
   summary: 'Return the top suggestions for a typed prefix within about 100 ms. Precompute top-k completions per prefix offline, serve them from memory, and update them as query trends change.',
   body: [
@@ -302,7 +302,7 @@ window.SITE.sysdesign.push(
 },
 {
   id: 'sd-video-streaming',
-  title: 'Case study: live video streaming at cricket scale (like Hotstar)',
+  title: 'Case study: live cricket streaming',
   category: 'case-study',
   summary: 'Stream a live match to crores of concurrent viewers. Video is encoded into adaptive bitrate segments and pushed through CDNs; the backend must survive sudden spikes of logins and API calls when a wicket falls.',
   body: [
@@ -327,7 +327,7 @@ window.SITE.sysdesign.push(
 },
 {
   id: 'sd-distributed-cache',
-  title: 'Case study: distributed cache (like Redis Cluster or Memcached)',
+  title: 'Case study: distributed cache',
   category: 'case-study',
   summary: 'Build an in-memory key-value cache spread over many nodes: partition keys with consistent hashing, evict with LRU, replicate for availability, and handle hot keys and node failures.',
   viz: 'consistent-hashing',

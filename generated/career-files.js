@@ -2,10 +2,12 @@
 window.SITE_FILES = {
  "data": [
   "data/career/checklists-1.js",
+  "data/career/guides-1.js",
   "data/career/questions-dsa-2.js",
   "data/career/questions-dsa.js",
   "data/career/questions-java.js",
   "data/career/questions-python-js.js",
+  "data/career/questions-sql-db.js",
   "data/career/roadmaps-1.js",
   "data/career/sysdesign-1.js",
   "data/career/sysdesign-2.js"
@@ -24,6 +26,8 @@ window.SITE_FILES = {
   "viz/computing/public-key-crypto.js",
   "viz/computing/raft-election.js",
   "viz/computing/tcp-handshake.js",
-  "viz/computing/tls-handshake.js"
+  "viz/computing/tls-handshake.js",
+  "viz/career/big-o-growth.js",
+  "viz/career/token-bucket.js"
  ]
 };

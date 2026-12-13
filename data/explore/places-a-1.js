@@ -408,21 +408,22 @@ window.SITE.places.push({
     'Rural roads after Mulbagal are narrow; avoid driving fast in the dark.'
   ],
   highlights: [
-    'Monolithic Ganesha about 4 m (13–14 ft) tall',
+    'Monolithic Ganesha about 4 m (13.5 ft) tall',
     'Nearby Someshwara temple, an older carved Shiva temple',
     'Easy add-on to Avani and Mulbagal'
   ],
   summary: 'A village temple near Mulbagal with a tall monolithic Ganesha, believed to be one of the largest in South India, and a nearby carved Someshwara temple.',
   body: [
-    'Kurudumale’s Ganesha is carved from a single stone and stands roughly 13–14 feet high. Local legend says the gods installed it before Shiva set out to destroy the demon Tripurasura, and that the Vijayanagara rulers later built the shrine around it.',
-    'Close by is the Someshwara temple, a Vijayanagara-era structure with carved pillars. Both are working temples in a quiet village setting.',
+    'Kurudumale’s Ganesha is carved from a single stone and stands about 13.5 feet high. Local legend says the gods installed it before Shiva set out to destroy the demon Tripurasura; the shrine around it is generally attributed to the Vijayanagara period.',
+    'Close by is the Someshwara temple, a Shiva temple with carved pillars that is said to be older than the Ganesha shrine (sources variously credit the Cholas or later rulers). Both are working temples in a quiet village setting.',
     'Combine Kurudumale with Avani and the Mulbagal Anjaneya temple for a half-day temple circuit on the Kolar side.'
   ],
   tags: ['temple', 'ganesha', 'vijayanagara'],
   related: ['avani-kolar', 'kolaramma-temple'],
+  checked: '2026-12',
   sources: [
     { t: 'Kurudumale — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kurudumale', k: 'wiki' },
-    { t: 'Mulbagal — Wikipedia', u: 'https://en.wikipedia.org/wiki/Mulbagal', k: 'wiki' }
+    { t: 'Mulbagal — Wikipedia', u: 'https://en.wikipedia.org/wiki/Mulbagal', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'avani-kolar',
@@ -445,24 +446,27 @@ window.SITE.places.push({
   safety: [
     'The hill path is steep and rocky in places; wear sturdy shoes.',
     'Little shade on the hill — start early and carry water.',
-    'Large fair crowds during the annual Avani jatre (around February–March).'
+    'Large crowds during the annual Ramalingeshwara jatre, held around Maha Shivaratri (usually February–March).'
   ],
   highlights: [
-    'Ramalingeshwara group of temples from the Nolamba period, later added to by the Cholas and Vijayanagara',
+    'Ramalingeshwara group of temples, built in the 10th century under the Nolambas and protected by the Archaeological Survey of India',
     'Hill associated in legend with the sage Valmiki, Sita and the birth of Lava and Kusha',
-    'Quiet village setting and a large annual cattle and temple fair'
+    'Quiet village setting and a large annual temple fair (jatre)'
   ],
   summary: 'A village with a 10th-century Ramalingeshwara temple group and a boulder hill linked by legend to Valmiki and the Ramayana.',
   body: [
-    'Avani was an important religious centre from at least the Nolamba period (around the 9th–10th centuries). The Ramalingeshwara complex contains several shrines said to have been consecrated by Rama, Lakshmana, Bharata and Shatrughna, with good early stone carving.',
+    'Avani was an important religious centre from at least the Nolamba period; the Archaeological Survey of India dates the Ramalingeshwara temples to the 10th century CE. The walled complex contains shrines named for Rama, Lakshmana, Bharata and Shatrughna (Ramalingeshwara, Lakshmanalingeshwara, Bharateshwara and Shatrughneshwara), which legend says the brothers consecrated, with good early stone carving.',
     'Above the village rises a granite hill that local tradition identifies as the place where Valmiki had his hermitage and where Sita gave birth to Lava and Kusha. A steep path leads up to small shrines and views over the Kolar plains.',
     'Visit early to see the temples and climb the hill before the heat; combine with Kurudumale and Mulbagal.'
   ],
   tags: ['temple', 'heritage', 'ramayana', 'short-hike'],
   related: ['kurudumale-ganesha-temple'],
+  checked: '2026-12',
   sources: [
-    { t: 'Mulbagal — Wikipedia', u: 'https://en.wikipedia.org/wiki/Mulbagal', k: 'wiki' },
-    { t: 'Kolar district website', u: 'https://kolar.nic.in/', k: 'gov' }
+    { t: 'Mulbagal — Wikipedia', u: 'https://en.wikipedia.org/wiki/Mulbagal', k: 'wiki', unverified: true },
+    { t: 'Kolar district website', u: 'https://kolar.nic.in/', k: 'gov' },
+    { t: 'Ramalingeshwara group of temples, Avani — Wikipedia', u: 'https://en.wikipedia.org/wiki/Ramalingeshwara_group_of_temples,_Avani', k: 'wiki' },
+    { t: 'Avani, Kolar — Wikipedia', u: 'https://en.wikipedia.org/wiki/Avani,_Kolar', k: 'wiki' }
   ]
 }, {
   id: 'kolaramma-temple',
@@ -487,21 +491,24 @@ window.SITE.places.push({
     'Festival crowds during Navaratri.'
   ],
   highlights: [
-    'Chola-period granite temple to the goddess Kolaramma (a form of Durga)',
+    'Chola-period granite temple to the goddess Kolaramma (a form of Parvati/Durga)',
     'Shrine of Chelamma, the scorpion goddess, believed to protect against scorpion stings',
-    'Chola inscriptions on the walls'
+    'Chola inscriptions on the walls, including some of Rajendra Chola I'
   ],
-  summary: 'The presiding goddess temple of Kolar town, built in the Chola style around the 11th century, with an unusual shrine to the scorpion goddess Chelamma.',
+  summary: 'The presiding goddess temple of Kolar town, a Chola-period temple with inscriptions from around the early 11th century and an unusual shrine to the scorpion goddess Chelamma.',
   body: [
-    'Kolaramma temple is a granite structure from the Chola period (generally dated to the 11th century) with later additions. The goddess Kolaramma has been the patron deity of Kolar for centuries, and royal families in Mysore are said to have worshipped here.',
+    'Kolaramma temple is a granite structure from the Chola period, with later additions (including in the Vijayanagara period). Its exact date is not settled; inscriptions on its walls go back to around the early 11th century. The goddess Kolaramma has been the presiding deity of Kolar for centuries.',
     'Inside, a separate shrine to Chelamma, the scorpion goddess, draws people who believe she protects against scorpion stings. Inscriptions on the walls record grants from Chola times.',
     'It is a short stop that pairs well with Antharagange, 10 minutes away.'
   ],
   tags: ['temple', 'chola', 'heritage'],
   related: ['antharagange', 'kotilingeshwara-temple'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Kolaramma Temple — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kolaramma_Temple', k: 'wiki' },
-    { t: 'Kolar — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kolar', k: 'wiki' }
+    { t: 'Kolaramma Temple — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kolaramma_Temple', k: 'wiki', unverified: true },
+    { t: 'Kolaramma — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kolaramma', k: 'wiki' },
+    { t: 'Kolar — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kolar', k: 'wiki', unverified: true },
+    { t: 'Places of interest — Kolar district', u: 'https://kolar.nic.in/en/places-of-interest/', k: 'gov' }
   ]
 }, {
   id: 'devanahalli-fort',
@@ -526,21 +533,23 @@ window.SITE.places.push({
     'Busy town roads around the fort; park carefully.'
   ],
   highlights: [
-    'Oval stone fort with a dozen semicircular bastions',
-    'Birthplace memorial of Tipu Sultan (Tipu’s birthplace monument)',
+    'Oval stone fort with 12 semicircular bastions',
+    'Birthplace memorial of Tipu Sultan, just outside the fort walls',
     'Venugopalaswamy temple inside the walls'
   ],
   summary: 'A mud-and-stone fort in the town where Tipu Sultan was born, 40 km north of the city and easy to pair with Nandi Hills.',
   body: [
-    'The first fort here was built in mud by Mallabairegowda in 1501. It later passed to the Mysore kingdom, and Hyder Ali rebuilt it in stone; his son Tipu Sultan was born in Devanahalli in 1750. The British took the fort in 1791.',
-    'Large stretches of the oval wall with its round bastions survive, and the old town lies inside. Look for the small memorial marking Tipu’s birthplace and the Venugopalaswamy temple.',
+    'The first fort here was built in mud by Malla Byre Gowda in 1501, and his family held it for over two centuries. In 1749 it was taken by the Mysore kingdom, and under Hyder Ali it was rebuilt in stone; his son Tipu Sultan was born in Devanahalli (sources give 1750 or 1751). The British under Lord Cornwallis took the fort in 1791, during the Third Anglo-Mysore War.',
+    'Large stretches of the oval wall with its round bastions survive, and the old town lies inside. Look for the Venugopalaswamy temple inside the walls and the small memorial marking Tipu’s birthplace, about 150 m outside them.',
     'Allow an hour. It makes a good breakfast stop on the way back from Nandi Hills.'
   ],
   tags: ['fort', 'heritage', 'tipu-sultan', 'short-trip'],
   related: ['nandi-hills'],
+  checked: '2026-12',
   sources: [
     { t: 'Devanahalli Fort — Wikipedia', u: 'https://en.wikipedia.org/wiki/Devanahalli_Fort', k: 'wiki' },
-    { t: 'Archaeological Survey of India', u: 'https://asi.nic.in/', k: 'gov' }
+    { t: 'Archaeological Survey of India', u: 'https://asi.nic.in/', k: 'gov', unverified: true },
+    { t: 'Devanahalli Fort — Incredible India', u: 'https://www.incredibleindia.gov.in/en/karnataka/bengaluru/devanahalli-fort', k: 'gov' }
   ]
 }, {
   id: 'ghati-subramanya-temple',
@@ -561,7 +570,7 @@ window.SITE.places.push({
     'Buses from Bengaluru to Doddaballapura, then local buses to Ghati.'
   ],
   safety: [
-    'Very large crowds on Subramanya Shashti (around December) and festival weekends.',
+    'Very large crowds at the Brahmarathotsava on Pushya Shuddha Shashti (around December–January), during the December cattle fair and on festival weekends.',
     'Keep belongings secure in queues.'
   ],
   highlights: [
@@ -571,15 +580,17 @@ window.SITE.places.push({
   ],
   summary: 'An important Subramanya temple near Doddaballapura where Subramanya and Narasimha are believed to appear in a single idol.',
   body: [
-    'The temple is said to be over 600 years old and was patronised by the Ghorpade rulers of Sandur. The main idol shows Subramanya facing east in the form of a serpent, with Narasimha facing west on the same stone; a mirror lets devotees see both.',
-    'Many families come to fulfil vows related to snakes and childbirth, and stone snake tablets fill the grounds. A large cattle fair is held around the December festival.',
+    'The temple has a recorded history of more than 600 years and was first developed by the Ghorpade rulers of Sandur. The main idol shows Subramanya facing east in the form of a seven-hooded serpent, with Narasimha facing west on the same stone; a large mirror behind the sanctum lets devotees see both.',
+    'It is an important centre of snake worship: many families come to fulfil vows related to snakes and childbirth, and stone snake tablets fill the grounds. A large cattle fair, drawing farmers from Karnataka and neighbouring states, is held every December.',
     'Makalidurga, a popular trek, is only a few kilometres away, so the two are often combined.'
   ],
   tags: ['temple', 'pilgrimage'],
   related: ['makalidurga'],
+  checked: '2026-12',
   sources: [
     { t: 'Ghati Subramanya — Wikipedia', u: 'https://en.wikipedia.org/wiki/Ghati_Subramanya', k: 'wiki' },
-    { t: 'Bengaluru Rural district website', u: 'https://bangalorerural.nic.in/', k: 'gov' }
+    { t: 'Bengaluru Rural district website', u: 'https://bangalorerural.nic.in/', k: 'gov' },
+    { t: 'Ghati Subramanya — Bengaluru Rural district', u: 'https://bangalorerural.nic.in/en/tourist-place/ghati-subramanya/', k: 'gov' }
   ]
 }, {
   id: 'hesaraghatta-lake',
@@ -593,7 +604,7 @@ window.SITE.places.push({
   difficulty: 'none',
   bestMonths: [8, 9, 10, 11, 12, 1, 2],
   fees: 'Free.',
-  permits: 'The grasslands are a notified conservation reserve; do not drive off-road, and follow any forest department rules on entry.',
+  permits: 'The grasslands are part of the Greater Hesaraghatta Grassland Conservation Reserve (notified in February 2025); do not drive off-road, and follow any forest department rules on entry.',
   timings: 'Daylight hours; early morning is best for birds.',
   howToReach: [
     'Drive via Yeshwanthpur and Jalahalli or Yelahanka to Hesaraghatta village on the Hesaraghatta main road. The lake bund is beside the village.',
@@ -611,15 +622,18 @@ window.SITE.places.push({
   ],
   summary: 'A man-made lake on the Arkavathi with surrounding grasslands — one of the last open grassland habitats near Bengaluru and a favourite for birders.',
   body: [
-    'Hesaraghatta Lake was created in the 1890s by damming the Arkavathi to supply water to Bengaluru. Its level depends heavily on rainfall; in dry years it can be almost empty, while in good monsoons it fills completely.',
-    'The grasslands around the lake are home to birds that are rare near cities, such as harriers in winter, and in 2021 part of the area was notified as a conservation reserve. Early mornings are best for birdwatching.',
+    'Hesaraghatta Lake was created in 1894 by damming the Arkavathi to supply drinking water to Bengaluru — the city’s first planned piped-water source. Its level depends heavily on rainfall and on the health of the catchment; in dry years it can be almost empty, and after good rains in the early 2020s it filled to the brim for the first time in 28 years.',
+    'The grasslands around the lake are home to birds that are rare near cities, such as harriers in winter. After years of campaigning, the state wildlife board approved a conservation reserve in October 2024, and the Greater Hesaraghatta Grassland Conservation Reserve (about 5,678 acres) was notified in February 2025. Early mornings are best for birdwatching.',
     'Keep the visit low-impact: walk rather than drive on the grassland, carry your rubbish back and avoid playing music.'
   ],
   tags: ['lake', 'birding', 'grassland', 'short-trip'],
   related: ['thippagondanahalli-reservoir'],
+  checked: '2026-12',
   sources: [
     { t: 'Hesaraghatta Lake — Wikipedia', u: 'https://en.wikipedia.org/wiki/Hesaraghatta_Lake', k: 'wiki' },
-    { t: 'Karnataka Tourism', u: 'https://www.karnatakatourism.org/', k: 'official' }
+    { t: 'Karnataka Tourism', u: 'https://www.karnatakatourism.org/', k: 'official' },
+    { t: 'Karnataka govt notifies boundaries of Hesaraghatta grassland — Deccan Herald', u: 'https://www.deccanherald.com/dhie/news-and-trends/2025/02/26/karnataka-govt-notifies-boundaries-of-hesaraghatta-grassland', k: 'news' },
+    { t: 'A grassland gets a lifeline, offers a lesson — Mongabay India', u: 'https://india.mongabay.com/2025/10/a-grassland-gets-a-lifeline-offers-a-lesson/', k: 'news' }
   ]
 }, {
   id: 'varlakonda',
@@ -636,8 +650,8 @@ window.SITE.places.push({
   permits: 'None known.',
   timings: 'Daylight hours.',
   howToReach: [
-    'Drive north on NH 44 beyond Chikkaballapur and Peresandra; Varlakonda village lies beside the highway in the Gudibande–Bagepalli stretch. Ask locally for the path to the hilltop shrine.',
-    'Long-distance buses on NH 44 pass the village, but stops are irregular; a car is far easier.'
+    'Drive north on NH 44 beyond Chikkaballapur and Peresandra; the rocky hill is visible on the left of the highway at Varlakonda village (about 22 km from Chikkaballapur), in the Gudibande police-station area. Climbers approach it via the service road from the north; ask locally for the path to the top.',
+    'Buses from Chikkaballapur bus stand run to Varlakonda; ask the conductor to drop you at the Varlakonda exit. A car is easier.'
   ],
   safety: [
     'NH 44 traffic is fast — park well off the highway and take care crossing.',
@@ -645,20 +659,23 @@ window.SITE.places.push({
     'Little shade and hot rock after mid-morning.'
   ],
   highlights: [
-    'Rocky hill beside NH 44 with a small hilltop shrine',
-    'Views over the Gudibande–Bagepalli boulder country',
+    'Rocky hill beside NH 44 with fort remains and a small temple on a long, narrow summit plateau',
+    'Views across to Avalabetta and the surrounding boulder country',
     'Easy add-on to Gudibande Fort'
   ],
-  summary: 'A little-known granite hill beside NH 44 in northern Chikkaballapur district with a small hilltop shrine; a short, quiet stop rather than a destination.',
+  summary: 'A little-known granite hill beside NH 44 in northern Chikkaballapur district with fort remains, a small temple and a long summit plateau; a short, quiet outing rather than a major destination.',
   body: [
-    'Varlakonda is one of many boulder hills that line NH 44 as it runs north towards Andhra Pradesh. It has a small shrine on top and is mainly visited by locals and passing travellers; reliable published information about its history is scarce, so treat local stories as tradition.',
-    'Expect a short, informal climb over rock and scrub with wide views over dry farmland and other hills. It works best as a stop combined with Gudibande Fort or Avalabetta.',
+    'Varlakonda is one of many boulder hills that line NH 44 as it runs north towards Andhra Pradesh. Trek guides describe it as Varlakonda Fort, with remains on a long, narrow summit plateau almost a kilometre long and a small temple near its western end, which gives the only shade. Its rock faces are also used by climbers. Reliable published information about its history is scarce, so treat local stories as tradition.',
+    'Expect an informal climb over rock and scrub with wide views over dry farmland and other hills, including Avalabetta. It works well combined with Gudibande Fort or Avalabetta.',
     'Details here are less well documented than for other places on this site; ask in the village before setting off.'
   ],
   tags: ['hill', 'offbeat', 'short-hike'],
   related: ['gudibande-fort', 'avalabetta'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
     { t: 'Chikkaballapur district website', u: 'https://chikkaballapur.nic.in/', k: 'gov' },
-    { t: 'Karnataka Tourism', u: 'https://www.karnatakatourism.org/', k: 'official' }
+    { t: 'Karnataka Tourism', u: 'https://www.karnatakatourism.org/', k: 'official' },
+    { t: 'Varlakonda Fort Trek — Indiahikes', u: 'https://indiahikes.com/documented-trek/varlakonda-fort-trek', k: 'blog' },
+    { t: 'Varlakonda — theCrag', u: 'https://www.thecrag.com/en/climbing/india/area/2760135018', k: 'reference' }
   ]
 });

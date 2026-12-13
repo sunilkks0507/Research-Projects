@@ -3,17 +3,17 @@ window.SITE_STATS = {
  "markets": {
   "entries": 403,
   "scored": 255,
-  "checked": 14,
-  "medium": 31,
-  "pending": 210,
-  "logs": 2,
+  "checked": 35,
+  "medium": 46,
+  "pending": 174,
+  "logs": 3,
   "byCollection": {
    "cases": {
     "label": "Scams & Crises",
     "entries": 15,
-    "checked": 0,
-    "medium": 0,
-    "pending": 15,
+    "checked": 2,
+    "medium": 13,
+    "pending": 0,
     "scored": true
    },
    "concepts": {
@@ -59,20 +59,20 @@ window.SITE_STATS = {
    "timeline": {
     "label": "Timeline",
     "entries": 70,
-    "checked": 0,
-    "medium": 0,
-    "pending": 70,
+    "checked": 19,
+    "medium": 2,
+    "pending": 49,
     "scored": true
    }
   },
-  "pct": 17.6
+  "pct": 31.8
  },
  "explore": {
   "entries": 112,
   "scored": 112,
-  "checked": 5,
-  "medium": 4,
-  "pending": 103,
+  "checked": 10,
+  "medium": 6,
+  "pending": 96,
   "logs": 0,
   "byCollection": {
    "guides": {
@@ -86,13 +86,13 @@ window.SITE_STATS = {
    "places": {
     "label": "Places",
     "entries": 104,
-    "checked": 5,
-    "medium": 4,
-    "pending": 95,
+    "checked": 10,
+    "medium": 6,
+    "pending": 88,
     "scored": true
    }
   },
-  "pct": 8
+  "pct": 14.3
  },
  "research": {
   "entries": 160,
@@ -181,11 +181,11 @@ window.SITE_STATS = {
   "pct": 0
  },
  "career": {
-  "entries": 191,
-  "scored": 191,
+  "entries": 211,
+  "scored": 211,
   "checked": 0,
   "medium": 0,
-  "pending": 191,
+  "pending": 211,
   "logs": 0,
   "byCollection": {
    "checklists": {
@@ -206,10 +206,10 @@ window.SITE_STATS = {
    },
    "questions": {
     "label": "Question bank",
-    "entries": 130,
+    "entries": 150,
     "checked": 0,
     "medium": 0,
-    "pending": 130,
+    "pending": 150,
     "scored": true
    },
    "roadmaps": {

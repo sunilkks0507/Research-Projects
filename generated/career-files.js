@@ -9,6 +9,7 @@ window.SITE_FILES = {
   "data/career/questions-os-net.js",
   "data/career/questions-python-js.js",
   "data/career/questions-sql-db.js",
+  "data/career/questions-system-design.js",
   "data/career/roadmaps-1.js",
   "data/career/sysdesign-1.js",
   "data/career/sysdesign-2.js"

@@ -95,42 +95,68 @@ window.SITE_STATS = {
   "pct": 0
  },
  "research": {
-  "entries": 3,
-  "scored": 3,
+  "entries": 6,
+  "scored": 6,
   "checked": 0,
   "medium": 0,
-  "pending": 3,
+  "pending": 6,
   "logs": 0,
   "byCollection": {
    "topics": {
     "label": "Topics",
-    "entries": 3,
+    "entries": 6,
     "checked": 0,
     "medium": 0,
-    "pending": 3,
+    "pending": 6,
     "scored": true
    }
   },
   "pct": 0
  },
  "computing": {
-  "entries": 0,
-  "scored": 0,
+  "entries": 43,
+  "scored": 43,
   "checked": 0,
   "medium": 0,
-  "pending": 0,
+  "pending": 43,
   "logs": 0,
-  "byCollection": {},
+  "byCollection": {
+   "concepts": {
+    "label": "Concepts",
+    "entries": 20,
+    "checked": 0,
+    "medium": 0,
+    "pending": 20,
+    "scored": true
+   },
+   "timeline": {
+    "label": "Timeline",
+    "entries": 23,
+    "checked": 0,
+    "medium": 0,
+    "pending": 23,
+    "scored": true
+   }
+  },
   "pct": 0
  },
  "career": {
-  "entries": 0,
-  "scored": 0,
+  "entries": 10,
+  "scored": 10,
   "checked": 0,
   "medium": 0,
-  "pending": 0,
+  "pending": 10,
   "logs": 0,
-  "byCollection": {},
+  "byCollection": {
+   "roadmaps": {
+    "label": "Roadmaps",
+    "entries": 10,
+    "checked": 0,
+    "medium": 0,
+    "pending": 10,
+    "scored": true
+   }
+  },
   "pct": 0
  }
 };

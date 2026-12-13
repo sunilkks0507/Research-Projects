@@ -113,20 +113,22 @@ window.SITE.places.push({
   ],
   highlights: [
     'Overhanging “cliff-edge” rock above a sheer drop',
-    'Lakshmi Narasimha temple and a pond on the summit',
+    'Lakshminarasimhaswamy temple near the summit',
     'Quieter sunrise and sunset than Nandi Hills'
   ],
   summary: 'A quieter hill near Peresandra with a road almost to the top, a hilltop temple and a dramatic overhanging rock with wide views.',
   body: [
-    'Avalabetta rises a little over 1,300 m above the plains of northern Chikkaballapur district. It has a small Lakshmi Narasimha temple near the summit and a hilltop pond.',
+    'Avalabetta (also called Avalakonda) is a hill in Chikkaballapur taluk, near Mandikal. It has a Lakshminarasimhaswamy temple near the summit, which draws devotees at festival times; drinking water on top has been unreliable.',
     'Most visitors come for the overhanging rock slab on the edge of the hill, which looks out over a deep drop and the villages below. Sunrise and sunset are both good, and the crowds are smaller than at Nandi Hills or Skandagiri.',
     'Because you can drive most of the way up, this is a good option for families. The short walk from parking is over rock and loose ground.'
   ],
   tags: ['viewpoint', 'sunrise', 'temple', 'family'],
   related: ['skandagiri', 'gudibande-fort'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
     { t: 'Chikkaballapur district website', u: 'https://chikkaballapur.nic.in/', k: 'gov' },
-    { t: 'Karnataka Tourism', u: 'https://www.karnatakatourism.org/', k: 'official' }
+    { t: 'Karnataka Tourism', u: 'https://www.karnatakatourism.org/', k: 'official' },
+    { t: 'Avalabetta, tourists’ favourite — Deccan Herald', u: 'https://www.deccanherald.com/india/karnataka/avalabetta-tourists-favourite-2073431', k: 'news' }
   ]
 }, {
   id: 'bhoga-nandeeshwara-temple',
@@ -153,20 +155,22 @@ window.SITE.places.push({
   ],
   highlights: [
     'Twin shrines of Bhoga Nandeeshwara and Arunachaleshwara built in different eras',
-    'Finely carved black-stone pillars and the Kalyana Mantapa',
-    'Large stepped temple tank (Shringi Teertha)'
+    'Finely carved black-stone pillars of the Kalyana Mantapa',
+    'Large stepped temple tank (kalyani) behind the shrines'
   ],
   summary: 'An important early temple complex at the foot of Nandi Hills, with work from the Nolamba, Ganga, Chola, Hoysala and Vijayanagara periods.',
   body: [
-    'The Bhoga Nandeeshwara complex in Nandi village dates back to at least the 9th century, when the Banas and Nolambas were active here. Later rulers including the Cholas, Hoysalas and Vijayanagara kings added halls, shrines and carving, which makes it a compact lesson in South Indian temple styles.',
-    'The two main shrines, Arunachaleshwara and Bhoga Nandeeshwara, sit side by side and are said to represent Shiva’s youth and later life; a third shrine, to Uma Maheshwara, stands between them. Look for the ornate Vijayanagara-era Kalyana Mantapa and the deep stepped tank behind the complex.',
+    'The Bhoga Nandeeshwara complex in Nandi village dates back to at least the early 9th century: the earliest records here are inscriptions of the Nolamba ruler Nolambadiraja and the Rashtrakuta emperor Govinda III (around 806 CE) and copper plates of the Bana rulers (around 810 CE). Later rulers added halls, shrines and carving, which makes it a compact lesson in South Indian temple styles.',
+    'The two main shrines, Arunachaleshwara and Bhoga Nandeeshwara, sit side by side; by tradition they represent Shiva’s childhood and youth. A smaller Uma Maheshwara shrine between them, linked with Shiva’s marriage and popular with newly-weds, has a Kalyana Mantapa on ornate black-stone pillars (the historian George Michell dates it to the post-Vijayanagara period). Look also for the deep stepped tank behind the complex.',
     'It is a protected monument and an active temple. Dress modestly, remove footwear at the entrance and ask before photographing inside the shrines.'
   ],
   tags: ['temple', 'heritage', 'chola', 'architecture'],
   related: ['nandi-hills'],
+  checked: '2026-12',
   sources: [
-    { t: 'Bhoga Nandeeshwara Temple — Wikipedia', u: 'https://en.wikipedia.org/wiki/Bhoga_Nandeeshwara_Temple', k: 'wiki' },
-    { t: 'Archaeological Survey of India', u: 'https://asi.nic.in/', k: 'gov' }
+    { t: 'Bhoga Nandeeshwara Temple — Wikipedia', u: 'https://en.wikipedia.org/wiki/Bhoga_Nandeeshwara_Temple', k: 'wiki', unverified: true },
+    { t: 'Bhoganandishwara Temple — Wikipedia', u: 'https://en.wikipedia.org/wiki/Bhoganandishwara_Temple', k: 'wiki' },
+    { t: 'Archaeological Survey of India', u: 'https://asi.nic.in/', k: 'gov', unverified: true }
   ]
 }, {
   id: 'gudibande-fort',

@@ -34,7 +34,7 @@
     caption: 'Drag *n* to grow the input and switch the y-axis between linear and log scale: on a linear axis O(2ⁿ) and O(n²) shoot off the chart while O(log n) stays almost flat.',
     mount: function (el) {
       var U = window.VIZU;
-      var W = 420, H = 260, L = 52, R = 12, T = 14, B = 34;
+      var W = 440, H = 260, L = 52, R = 88, T = 14, B = 34;
       var n = 20, logY = false;
       var on = {}; CLASSES.forEach(function (c) { on[c.key] = true; });
 
@@ -110,13 +110,13 @@
           }
           U.svg('path', { d: pts.join(' '), fill: 'none', stroke: pal[ci], 'stroke-width': 2.2 }, g);
           var endV = c.f(n), endY = sy(endV);
-          labels.push({ c: c, ci: ci, y: endY < T ? T + 6 : Math.min(T + ph - 2, endY), off: endY < T });
+          labels.push({ c: c, ci: ci, y: endY < T ? T : Math.min(T + ph, endY), off: endY < T });
         });
         // end labels, de-overlapped
         labels.sort(function (a, b) { return a.y - b.y; });
         for (var j = 1; j < labels.length; j++) if (labels[j].y - labels[j - 1].y < 12) labels[j].y = labels[j - 1].y + 12;
         labels.forEach(function (lb) {
-          U.text(svg, L + pw - 4, lb.y, lb.c.label + (lb.off ? ' ↑ off chart' : ''), { 'font-size': 11, fill: pal[lb.ci], 'text-anchor': 'end', 'font-weight': 700 });
+          U.text(svg, L + pw + 4, lb.y + 4, lb.c.label + (lb.off ? ' ↑' : ''), { 'font-size': 11, fill: pal[lb.ci], 'font-weight': 700 });
         });
 
         // table

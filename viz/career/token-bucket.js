@@ -13,7 +13,7 @@
       var svg = U.svgRoot(el, W, H, 'Bucket fill level and a timeline of accepted and rejected requests over the last 20 seconds');
       var c1 = U.controls(el), c2 = U.controls(el), c3 = U.controls(el);
       U.slider(c1, { label: 'Capacity (max tokens)', min: 1, max: 20, value: cap, oninput: function (v) { cap = v; tokens = Math.min(tokens, cap); draw(); } });
-      U.slider(c1, { label: 'Refill rate', min: 0.5, max: 10, step: 0.5, value: rate, format: function (v) { return v + ' tokens/s'; }, oninput: function (v) { rate = v; draw(); } });
+      U.slider(c1, { label: 'Refill rate', min: 0.5, max: 10, step: 0.5, value: rate, format: function (v) { return v + (v === 1 ? ' token/s' : ' tokens/s'); }, oninput: function (v) { rate = v; draw(); } });
       U.slider(c2, { label: 'Burst size', min: 1, max: 30, value: burst, format: function (v) { return v + ' requests'; }, oninput: function (v) { burst = v; } });
       U.button(c2, 'Send burst', function () { sendMany(burst); }, true);
       U.button(c2, 'Send 1 request', function () { sendMany(1); });

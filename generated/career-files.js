@@ -8,6 +8,7 @@ window.SITE_FILES = {
   "data/career/questions-dsa-2.js",
   "data/career/questions-dsa.js",
   "data/career/questions-java.js",
+  "data/career/questions-misc.js",
   "data/career/questions-os-net.js",
   "data/career/questions-python-js.js",
   "data/career/questions-sql-db.js",

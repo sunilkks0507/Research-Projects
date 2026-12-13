@@ -181,11 +181,11 @@ window.SITE_STATS = {
   "pct": 0
  },
  "career": {
-  "entries": 250,
-  "scored": 250,
+  "entries": 275,
+  "scored": 275,
   "checked": 0,
   "medium": 0,
-  "pending": 250,
+  "pending": 275,
   "logs": 0,
   "byCollection": {
    "checklists": {
@@ -206,10 +206,10 @@ window.SITE_STATS = {
    },
    "questions": {
     "label": "Question bank",
-    "entries": 189,
+    "entries": 214,
     "checked": 0,
     "medium": 0,
-    "pending": 189,
+    "pending": 214,
     "scored": true
    },
    "roadmaps": {

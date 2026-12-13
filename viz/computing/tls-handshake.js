@@ -56,7 +56,7 @@
           var x1 = st.dir > 0 ? XC : XS, x2 = st.dir > 0 ? XS : XC, y2 = y + 18, ang = Math.atan2(y2 - y, x2 - x1), ah = 8;
           U.svg('line', { x1: x1, y1: y, x2: x2 - st.dir * 5, y2: y2 - 1, stroke: col, 'stroke-width': cur ? 3 : 2, 'stroke-dasharray': st.enc === 'plain' ? '6 4' : null, opacity: cur ? 1 : 0.7 }, svg);
           U.svg('polygon', { points: [x2, y2, x2 - ah * Math.cos(ang - 0.45), y2 - ah * Math.sin(ang - 0.45), x2 - ah * Math.cos(ang + 0.45), y2 - ah * Math.sin(ang + 0.45)].join(','), fill: col }, svg);
-          U.text(svg, (x1 + x2) / 2, (y + y2) / 2 - 4, st.label, ta);
+          U.text(svg, (x1 + x2) / 2, y - 2, st.label, ta);
         }
         if (k >= 7) { // 1-RTT bracket: ClientHello sent → server Finished received
           var yA = TOP, yB = TOP + 6 * ROW + 18, c = U.color('accent');

@@ -74,7 +74,7 @@
             var d = x2 > x1 ? 1 : -1, ang = Math.atan2(y2 - y, x2 - x1), ah = 8;
             U.svg('line', { x1: x1, y1: y, x2: x2 - d * 5, y2: y2 - 1, stroke: col, 'stroke-width': cur ? 2.5 : 1.5 }, svg);
             U.svg('polygon', { points: [x2, y2, x2 - ah * Math.cos(ang - 0.45), y2 - ah * Math.sin(ang - 0.45), x2 - ah * Math.cos(ang + 0.45), y2 - ah * Math.sin(ang + 0.45)].join(','), fill: col }, svg);
-            U.text(svg, (x1 + x2) / 2, (y + y2) / 2 - 5, st.label, tA);
+            U.text(svg, (x1 + x2) / 2, y - 2, st.label, tA);
           }
           if (st.cs) U.text(svg, XC - 7, y + 14, st.cs, { 'font-size': 11, 'text-anchor': 'end', fill: cur ? U.color('c3') : muted, 'font-weight': cur ? 700 : 400 });
           if (st.ss) U.text(svg, XS + 7, y + 14, st.ss, { 'font-size': 11, 'text-anchor': 'start', fill: cur ? U.color('c3') : muted, 'font-weight': cur ? 700 : 400 });

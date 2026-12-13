@@ -1,0 +1,642 @@
+/* data/explore/places-a-1.js — collection: places (list A: Chikkaballapur, Kolar, north Bengaluru) */
+window.SITE.places.push({
+  id: 'nandi-hills',
+  title: 'Nandi Hills',
+  type: 'hill',
+  district: 'Chikkaballapur',
+  state: 'Karnataka',
+  lat: 13.3702, lng: 77.6835,
+  distanceKm: 62,
+  driveTime: '1h 45m',
+  difficulty: 'none',
+  bestMonths: [9, 10, 11, 12, 1, 2],
+  fees: 'Entry about ₹20–30 per person plus parking roughly ₹50–150 per vehicle (approx., 2024); check before visiting.',
+  permits: 'No permit needed. Access is via a single ghat road and the gate is staffed by the Horticulture Department; on busy weekends police sometimes stop cars at the base when the top is full.',
+  timings: 'Roughly 6 am to 6 pm; no overnight stay except at the government guest house.',
+  howToReach: [
+    'Drive north on NH 44 (Ballari Road) past Kempegowda International Airport and Devanahalli, then turn left at the signed Nandi Hills cross (near Karahalli) and follow the 8 km hairpin ghat road to the top.',
+    'Public transport: KSRTC buses run from Kempegowda bus station (Majestic) to Chikkaballapur; a few buses and shared autos continue to the hill. The nearest railway station is Chikkaballapur, about 10 km away.'
+  ],
+  safety: [
+    'Weekend sunrise traffic is heavy: queues at the base gate can exceed an hour, and the ghat road has tight hairpins — drive slowly, especially in fog.',
+    'Monkeys snatch food and bags; keep snacks out of sight and do not feed them.',
+    'Morning fog can cut visibility on the ghat road to a few metres; use low beams and do not overtake.',
+    'Stay behind railings at Tipu’s Drop — the cliff is sheer.'
+  ],
+  highlights: [
+    'Sunrise above a sea of clouds, best on winter and post-monsoon mornings',
+    'Tipu’s Drop, a sheer cliff on the west side',
+    'Yoga Nandeeshwara temple and the Amrutha Sarovara stepped tank on top',
+    'Tipu Sultan’s summer retreat and old fortification walls'
+  ],
+  summary: 'The classic Bengaluru sunrise drive: a 1,478 m granite hill with a ghat road, cool mornings, a Chola-era temple and views over the plains. Expect large weekend crowds.',
+  body: [
+    'Nandi Hills (Nandidurga) is an old hill fortress about 60 km north of the city. The Gangas and later the Cholas built temples here, and in the 18th century Hyder Ali and Tipu Sultan strengthened it as a fort; the British captured it in 1791. Several rivers, including the Arkavathi, Pennar (Pinakini) and Palar, are traditionally said to rise in this hill range.',
+    'At the top you find a garden-like plateau maintained by the Horticulture Department, the Yoga Nandeeshwara temple, the Amrutha Sarovara tank, Tipu’s summer palace and the cliff known as Tipu’s Drop. On a good morning the valleys fill with low cloud and the sun rises above it.',
+    'Tip: for sunrise you need to be at the gate before it opens, which means leaving central Bengaluru around 4:30 am. Weekdays are far calmer. Combine the trip with the Bhoga Nandeeshwara temple in Nandi village at the foot of the hill.'
+  ],
+  tags: ['sunrise', 'drive', 'family', 'temple', 'fort'],
+  related: ['bhoga-nandeeshwara-temple', 'skandagiri', 'devanahalli-fort'],
+  sources: [
+    { t: 'Nandi Hills — Wikipedia', u: 'https://en.wikipedia.org/wiki/Nandi_Hills', k: 'wiki' },
+    { t: 'Karnataka Tourism', u: 'https://www.karnatakatourism.org/', k: 'official' }
+  ]
+}, {
+  id: 'skandagiri',
+  title: 'Skandagiri (Kalavara Durga)',
+  type: 'trek',
+  district: 'Chikkaballapur',
+  state: 'Karnataka',
+  lat: 13.4133, lng: 77.6800,
+  distanceKm: 70,
+  driveTime: '1h 45m',
+  difficulty: 'moderate',
+  bestMonths: [8, 9, 10, 11, 12, 1, 2],
+  fees: 'Trek booking through the Karnataka Forest Department’s Aranya Vihaara portal; roughly ₹250–500 per person (approx., 2025). Check the portal for the current fee.',
+  permits: 'Online slot booking with ID is required; walk-ins are generally turned away. Slots are released in batches and sell out for weekends. Unguided night trekking is not permitted.',
+  timings: 'Fixed early-morning batches for the sunrise slot; check the booking for the reporting time.',
+  howToReach: [
+    'Take NH 44 north past the airport and Devanahalli towards Chikkaballapur. Shortly before Chikkaballapur turn left towards Kalavara village (signposted Skandagiri / Kalavara), about 3 km off the highway. Parking is near the base and the Papagni Mutt.',
+    'Nearest railway station: Chikkaballapur (about 5 km). Buses from Majestic to Chikkaballapur, then an auto.'
+  ],
+  safety: [
+    'The trail crosses smooth granite slabs that are slippery when wet; wear shoes with good grip.',
+    'Fog and darkness at the start: carry a head torch and stay with your batch and guide.',
+    'Carry at least 2 litres of water; there are few or no vendors on the trail.',
+    'Mobile coverage is patchy on the upper slopes.'
+  ],
+  highlights: [
+    'Sunrise above the clouds, often with a view across to Nandi Hills',
+    'Ruins of Tipu-era fort walls and a small Shiva temple near the summit',
+    'Roughly 3 km one way with about 500 m of climb'
+  ],
+  summary: 'A popular sunrise trek of about 3 km one way to a 1,450 m summit with fort ruins, next to Nandi Hills. Booking through the forest department is required.',
+  body: [
+    'Skandagiri, also called Kalavara Durga, is a granite hill a few kilometres from Nandi Hills with the remains of a fort associated with Tipu Sultan. It became hugely popular for night treks to catch sunrise above the clouds, which led to overcrowding, litter and safety incidents.',
+    'After several closures, the forest department moved the trek to controlled online booking with fixed batches and guides. The route climbs from Kalavara through scrub and boulders to the summit plateau, where a small temple and broken walls remain.',
+    'Expect a 2–3 hour climb at an easy pace. The cloud inversion is most likely between August and January after rain; in summer the hill is hot and hazy.'
+  ],
+  tags: ['sunrise', 'trek', 'fort', 'forest-booking'],
+  related: ['nandi-hills', 'avalabetta'],
+  sources: [
+    { t: 'Skandagiri — Wikipedia', u: 'https://en.wikipedia.org/wiki/Skandagiri', k: 'wiki' },
+    { t: 'Aranya Vihaara — Karnataka Forest Department eco-tourism booking', u: 'https://aranyavihaara.karnataka.gov.in/', k: 'official' }
+  ]
+}, {
+  id: 'avalabetta',
+  title: 'Avalabetta',
+  type: 'viewpoint',
+  district: 'Chikkaballapur',
+  state: 'Karnataka',
+  lat: 13.5760, lng: 77.7530,
+  distanceKm: 92,
+  driveTime: '2h 15m',
+  difficulty: 'easy',
+  bestMonths: [8, 9, 10, 11, 12, 1, 2],
+  fees: 'Free entry as of the last known reports; there may be a small parking charge. Check locally.',
+  permits: 'No permit is normally needed for the road-accessible viewpoint.',
+  timings: 'Daylight hours; the hill has no lighting.',
+  howToReach: [
+    'Drive north on NH 44 past Chikkaballapur and Peresandra, then turn left on the road towards Gudibande / Avalabetta and follow signs to the hill. A road climbs most of the way; the last stretch is a short walk to the viewpoint.',
+    'Public transport is sparse: bus to Chikkaballapur or Peresandra, then a hired auto or taxi.'
+  ],
+  safety: [
+    'The famous overhanging rock has a sheer drop below — do not climb out onto the edge for photos.',
+    'The hill road is narrow with steep bends; drive carefully, especially at dawn.',
+    'No food or water vendors on top on most days; carry your own.'
+  ],
+  highlights: [
+    'Overhanging “cliff-edge” rock above a sheer drop',
+    'Lakshmi Narasimha temple and a pond on the summit',
+    'Quieter sunrise and sunset than Nandi Hills'
+  ],
+  summary: 'A quieter hill near Peresandra with a road almost to the top, a hilltop temple and a dramatic overhanging rock with wide views.',
+  body: [
+    'Avalabetta rises a little over 1,300 m above the plains of northern Chikkaballapur district. It has a small Lakshmi Narasimha temple near the summit and a hilltop pond.',
+    'Most visitors come for the overhanging rock slab on the edge of the hill, which looks out over a deep drop and the villages below. Sunrise and sunset are both good, and the crowds are smaller than at Nandi Hills or Skandagiri.',
+    'Because you can drive most of the way up, this is a good option for families. The short walk from parking is over rock and loose ground.'
+  ],
+  tags: ['viewpoint', 'sunrise', 'temple', 'family'],
+  related: ['skandagiri', 'gudibande-fort'],
+  sources: [
+    { t: 'Chikkaballapur district website', u: 'https://chikkaballapur.nic.in/', k: 'gov' },
+    { t: 'Karnataka Tourism', u: 'https://www.karnatakatourism.org/', k: 'official' }
+  ]
+}, {
+  id: 'bhoga-nandeeshwara-temple',
+  title: 'Bhoga Nandeeshwara Temple (Nandi village)',
+  type: 'temple',
+  district: 'Chikkaballapur',
+  state: 'Karnataka',
+  lat: 13.3880, lng: 77.7020,
+  distanceKm: 60,
+  driveTime: '1h 30m',
+  difficulty: 'none',
+  bestMonths: [1, 2, 3, 6, 7, 8, 9, 10, 11, 12],
+  fees: 'Free entry (temple; protected monument).',
+  permits: 'None. Follow temple dress norms and photography rules at the sanctum.',
+  timings: 'Roughly 6 am to 12:30 pm and 4 pm to 8 pm (temple hours vary; approximate).',
+  howToReach: [
+    'Take NH 44 north past Devanahalli; at the Nandi Hills cross continue towards Nandi village at the north-eastern foot of the hill instead of climbing the ghat road. Chikkaballapur railway station is about 6 km away.',
+    'Easy to combine with Nandi Hills: drive down the ghat road and follow signs to Nandi village.'
+  ],
+  safety: [
+    'Stone floors get very hot in the afternoon sun; you walk barefoot inside, so go early or late.',
+    'Crowds and parking congestion on Shivaratri and festival days.',
+    'Watch for monkeys in the courtyard.'
+  ],
+  highlights: [
+    'Twin shrines of Bhoga Nandeeshwara and Arunachaleshwara built in different eras',
+    'Finely carved black-stone pillars and the Kalyana Mantapa',
+    'Large stepped temple tank (Shringi Teertha)'
+  ],
+  summary: 'An important early temple complex at the foot of Nandi Hills, with work from the Nolamba, Ganga, Chola, Hoysala and Vijayanagara periods.',
+  body: [
+    'The Bhoga Nandeeshwara complex in Nandi village dates back to at least the 9th century, when the Banas and Nolambas were active here. Later rulers including the Cholas, Hoysalas and Vijayanagara kings added halls, shrines and carving, which makes it a compact lesson in South Indian temple styles.',
+    'The two main shrines, Arunachaleshwara and Bhoga Nandeeshwara, sit side by side and are said to represent Shiva’s youth and later life; a third shrine, to Uma Maheshwara, stands between them. Look for the ornate Vijayanagara-era Kalyana Mantapa and the deep stepped tank behind the complex.',
+    'It is a protected monument and an active temple. Dress modestly, remove footwear at the entrance and ask before photographing inside the shrines.'
+  ],
+  tags: ['temple', 'heritage', 'chola', 'architecture'],
+  related: ['nandi-hills'],
+  sources: [
+    { t: 'Bhoga Nandeeshwara Temple — Wikipedia', u: 'https://en.wikipedia.org/wiki/Bhoga_Nandeeshwara_Temple', k: 'wiki' },
+    { t: 'Archaeological Survey of India', u: 'https://asi.nic.in/', k: 'gov' }
+  ]
+}, {
+  id: 'gudibande-fort',
+  title: 'Gudibande Fort',
+  type: 'fort',
+  district: 'Chikkaballapur',
+  state: 'Karnataka',
+  lat: 13.6716, lng: 77.6975,
+  distanceKm: 98,
+  driveTime: '2h 15m',
+  difficulty: 'moderate',
+  bestMonths: [10, 11, 12, 1, 2],
+  fees: 'Free.',
+  permits: 'None known.',
+  timings: 'Daylight hours.',
+  howToReach: [
+    'Drive north on NH 44 past Chikkaballapur and Peresandra, then turn left towards Gudibande town. The fort hill rises directly above the town and the climb starts from the edge of town near the lake.',
+    'KSRTC buses run from Bengaluru and Chikkaballapur to Gudibande.'
+  ],
+  safety: [
+    'Steps are steep, uneven and unrailed in places; take care on the descent.',
+    'The rock radiates heat by late morning — start early and carry water.',
+    'Rock-cut water cisterns on the way up are deep; keep children away from the edges.'
+  ],
+  highlights: [
+    'Layered fort walls winding up a single granite hill',
+    'Around a dozen rock-cut water ponds along the route',
+    'Small Shiva temple at the summit and views over Gudibande lake'
+  ],
+  summary: 'A compact hill fort above Gudibande town with walls, gateways and rock-cut ponds climbing a single granite boulder hill. A good short climb with few crowds.',
+  body: [
+    'Gudibande Fort is generally attributed to a 17th-century local chieftain, Byre Gowda, who built a series of walls and gateways up the hill along with rock-cut cisterns to store rainwater. A small Shiva (Rameshwara) temple sits near the top.',
+    'The climb is short — usually under an hour — on stone steps and rock with fort walls on both sides. The summit gives views over the town, the lake (Amaanikere) below and the surrounding boulder country.',
+    'Because it is far from the city, Gudibande stays quiet even on weekends. Combine it with Avalabetta or the drive up NH 44 to Lepakshi.'
+  ],
+  tags: ['fort', 'short-hike', 'heritage', 'offbeat'],
+  related: ['avalabetta', 'varlakonda'],
+  sources: [
+    { t: 'Gudibande — Wikipedia', u: 'https://en.wikipedia.org/wiki/Gudibande', k: 'wiki' },
+    { t: 'Chikkaballapur district website', u: 'https://chikkaballapur.nic.in/', k: 'gov' }
+  ]
+}, {
+  id: 'kaiwara',
+  title: 'Kaiwara (Kaivara Betta and caves)',
+  type: 'hill',
+  district: 'Chikkaballapur',
+  state: 'Karnataka',
+  lat: 13.3470, lng: 78.0260,
+  distanceKm: 78,
+  driveTime: '2h',
+  difficulty: 'easy',
+  bestMonths: [9, 10, 11, 12, 1, 2],
+  fees: 'Free (temple and hill).',
+  permits: 'None.',
+  timings: 'Temples roughly 6 am to 8 pm with a midday break (approx.); the hill walk is best in daylight.',
+  howToReach: [
+    'Take Old Madras Road (NH 75) to Hoskote, then the Hoskote–Chintamani road; turn off before Chintamani towards Kaiwara (signposted). Total about 75–80 km.',
+    'Buses run from Bengaluru to Chintamani; Kaiwara is about 15 km from Chintamani by local bus or auto.'
+  ],
+  safety: [
+    'The cave approach involves scrambling over boulders; wear proper shoes and avoid it after rain.',
+    'Heat on exposed rock from late morning; carry water.',
+    'Monkeys around the temple and hill.'
+  ],
+  highlights: [
+    'Kaiwara Betta with caves linked by legend to the Pandavas',
+    'Amaranarayana temple and the shrine of the saint-poet Yogi Narayana (Kaiwara Thatayya)',
+    'Boulder scramble with views over Chintamani taluk'
+  ],
+  summary: 'A temple town and boulder hill linked with the Mahabharata and the 18th-century saint Yogi Narayana, with caves you can reach by a short scramble.',
+  body: [
+    'Kaiwara is traditionally identified with Ekachakrapura of the Mahabharata, where the Pandavas stayed during their exile and Bhima killed the demon Bakasura. Caves on the hill (Kaiwara Betta) are pointed out as places the Pandavas lived. The town is also famous as the home of Yogi Narayana (Kaiwara Thatayya), an 18th-century saint who wrote devotional and philosophical verse in Kannada and Telugu.',
+    'Visitors usually see the Amaranarayana temple and Yogi Narayana’s mutt in town, then climb the hill for the caves and the view. The walk is short but involves some rock scrambling.',
+    'Ambajidurga, a fort-topped hill, is a short drive away and makes a good pairing for a half-day trip.'
+  ],
+  tags: ['temple', 'cave', 'mythology', 'short-hike'],
+  related: ['ambajidurga'],
+  sources: [
+    { t: 'Kaiwara — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kaiwara', k: 'wiki' },
+    { t: 'Chikkaballapur district website', u: 'https://chikkaballapur.nic.in/', k: 'gov' }
+  ]
+}, {
+  id: 'ambajidurga',
+  title: 'Ambajidurga',
+  type: 'trek',
+  district: 'Chikkaballapur',
+  state: 'Karnataka',
+  lat: 13.3900, lng: 77.9950,
+  distanceKm: 80,
+  driveTime: '2h',
+  difficulty: 'moderate',
+  bestMonths: [9, 10, 11, 12, 1, 2],
+  fees: 'Free as of the last known reports. Check locally whether the forest department has introduced booking.',
+  permits: 'None known; the hill is forested, so follow any forest department notices at the base.',
+  timings: 'Daylight hours.',
+  howToReach: [
+    'Take NH 75 to Hoskote and the Hoskote–Chintamani road; the hill lies between Kaiwara and Chintamani, about 7–10 km from Chintamani. Ask locally for the trail start near the base village.',
+    'Bus to Chintamani, then an auto to the base.'
+  ],
+  safety: [
+    'Trail markings are poor; go with someone who knows the route or use an offline map.',
+    'Thorny scrub and loose rock — wear long trousers and sturdy shoes.',
+    'No water on the hill; carry at least 2 litres.',
+    'Weak mobile signal in places.'
+  ],
+  highlights: [
+    'Fort ruins and a Hanuman/Ambaji shrine at the top',
+    'Views towards Kaiwara and the Chintamani plains',
+    'Far fewer people than the Nandi Hills cluster'
+  ],
+  summary: 'An offbeat fort-topped hill near Chintamani with a short but steep climb through scrub to ruined walls and a hilltop shrine.',
+  body: [
+    'Ambajidurga is a granite hill with the remains of fortifications, believed to have been used in the Maratha and Mysore periods; locally it is associated with a shrine to the goddess Ambaji. Information about its history is patchy, and much of what circulates online is local tradition.',
+    'The climb takes about 1–1.5 hours each way through scrub and over rock, with fort walls appearing near the top. It sees few visitors, so it suits people looking for a quiet morning hike.',
+    'Pair it with Kaiwara, a few kilometres away, for temples and caves.'
+  ],
+  tags: ['trek', 'fort', 'offbeat'],
+  related: ['kaiwara'],
+  sources: [
+    { t: 'Chintamani, Karnataka — Wikipedia', u: 'https://en.wikipedia.org/wiki/Chintamani,_Karnataka', k: 'wiki' },
+    { t: 'Chikkaballapur district website', u: 'https://chikkaballapur.nic.in/', k: 'gov' }
+  ]
+}, {
+  id: 'antharagange',
+  title: 'Antharagange',
+  type: 'trek',
+  district: 'Kolar',
+  state: 'Karnataka',
+  lat: 13.1460, lng: 78.1470,
+  distanceKm: 72,
+  driveTime: '1h 45m',
+  difficulty: 'easy',
+  bestMonths: [8, 9, 10, 11, 12, 1, 2],
+  fees: 'Free to visit the temple and hill as of the last known reports; guided night treks and cave walks are run by private operators for a fee. Check locally.',
+  permits: 'None for the temple; follow forest notices on the hill. Venturing deep into the boulder caves without a guide is not advised.',
+  timings: 'Temple in daylight hours; the hill is best visited in daylight.',
+  howToReach: [
+    'Drive Old Madras Road (NH 75) through Hoskote to Kolar town, then follow signs about 4 km to Antharagange. A road leads to the temple at the base of the steps.',
+    'Kolar is served by frequent KSRTC buses; the nearest railway station is Kolar (limited trains) or Bangarapet Junction (about 20 km).'
+  ],
+  safety: [
+    'Boulder caves have narrow, dark squeezes — go only with an experienced local guide and a torch.',
+    'Large troops of monkeys near the temple; keep food and bags closed.',
+    'Rocks become very slippery after rain.'
+  ],
+  highlights: [
+    'Kashi Vishweshwara temple with a perennial spring flowing from a stone bull’s mouth',
+    'Boulder-strewn Shathashrunga hills with natural caves',
+    'Popular short sunrise and night-camping spot (with operators)'
+  ],
+  summary: 'A spring-fed temple and a boulder-covered hill just outside Kolar, known for its caves and short hikes.',
+  body: [
+    'Antharagange means “Ganga from deep within”: a small spring at the Kashi Vishweshwara temple pours water from the mouth of a stone Nandi (bull) all year round, and pilgrims believe it is sacred. The temple sits at the foot of the Shathashrunga range, a jumble of huge granite boulders.',
+    'Above the temple, paths lead to villages on the plateau and to a maze of boulder caves. Many people come for sunrise or for organised night treks and caving, run by private groups.',
+    'Climb the steps from the temple for the views; for caving, use a reputed operator. Kolaramma temple in Kolar town is 10 minutes away.'
+  ],
+  tags: ['temple', 'cave', 'short-hike', 'sunrise'],
+  related: ['kolaramma-temple', 'kotilingeshwara-temple'],
+  sources: [
+    { t: 'Antara Gange — Wikipedia', u: 'https://en.wikipedia.org/wiki/Antara_Gange', k: 'wiki' },
+    { t: 'Kolar district website', u: 'https://kolar.nic.in/', k: 'gov' }
+  ]
+}, {
+  id: 'kotilingeshwara-temple',
+  title: 'Kotilingeshwara Temple (Kammasandra)',
+  type: 'temple',
+  district: 'Kolar',
+  state: 'Karnataka',
+  lat: 13.0010, lng: 78.2930,
+  distanceKm: 95,
+  driveTime: '2h 15m',
+  difficulty: 'none',
+  bestMonths: [1, 2, 3, 6, 7, 8, 9, 10, 11, 12],
+  fees: 'Small entry ticket of roughly ₹20 per person and extra for camera (approx.); pujas and installing a linga are charged separately. Check at the counter.',
+  permits: 'None.',
+  timings: 'Roughly 6 am to 9 pm (approximate).',
+  howToReach: [
+    'Drive NH 75 through Hoskote to Kolar, then continue towards Bangarapet / Kolar Gold Fields (KGF); Kammasandra village is off the Kolar–KGF road. Alternatively reach via Bangarapet.',
+    'Nearest railway station: Bangarapet Junction or KGF (Marikuppam branch line stations); then auto.'
+  ],
+  safety: [
+    'Huge crowds on Maha Shivaratri; plan for long queues and parking.',
+    'Open, unshaded grounds — carry water and a hat in summer.',
+    'Watch your belongings in crowds.'
+  ],
+  highlights: [
+    'Giant 108-foot Shiva linga and a 35-foot Nandi',
+    'Grounds packed with lakhs of smaller lingas installed by devotees',
+    'Several smaller shrines to other deities around the complex'
+  ],
+  summary: 'A modern pilgrimage complex near KGF famous for one of the world’s largest Shiva lingas and a vast field of smaller lingas.',
+  body: [
+    'Kotilingeshwara was founded in 1980 by Swami Sambha Shiva Murthy with the aim of installing one crore (ten million) lingas. A giant linga about 33 m (108 ft) tall and a large Nandi dominate the complex.',
+    'Devotees pay to install their own small lingas, so the grounds are covered with rows of them. There are also shrines to Vishnu, Brahma, Annapoorneshwari, Rama and others.',
+    'It is a modern site rather than a historic monument. Visit on a weekday morning to avoid crowds and heat.'
+  ],
+  tags: ['temple', 'pilgrimage', 'family'],
+  related: ['antharagange', 'kolaramma-temple'],
+  sources: [
+    { t: 'Kotilingeshwara — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kotilingeshwara', k: 'wiki' },
+    { t: 'Kolar district website', u: 'https://kolar.nic.in/', k: 'gov' }
+  ]
+}, {
+  id: 'kurudumale-ganesha-temple',
+  title: 'Kurudumale Ganesha Temple',
+  type: 'temple',
+  district: 'Kolar',
+  state: 'Karnataka',
+  lat: 13.2150, lng: 78.3540,
+  distanceKm: 105,
+  driveTime: '2h 15m',
+  difficulty: 'none',
+  bestMonths: [1, 2, 3, 6, 7, 8, 9, 10, 11, 12],
+  fees: 'Free entry.',
+  permits: 'None.',
+  timings: 'Roughly 6 am to 1 pm and 4 pm to 8 pm (approximate).',
+  howToReach: [
+    'Drive NH 75 (Old Madras Road) via Hoskote and Kolar to Mulbagal, then take the local road about 10 km to Kurudumale village.',
+    'Buses run from Bengaluru to Mulbagal; local buses and autos go on to Kurudumale.'
+  ],
+  safety: [
+    'Crowds on Sankashti Chaturthi and Ganesha Chaturthi.',
+    'Rural roads after Mulbagal are narrow; avoid driving fast in the dark.'
+  ],
+  highlights: [
+    'Monolithic Ganesha about 4 m (13–14 ft) tall',
+    'Nearby Someshwara temple with Vijayanagara-style carving',
+    'Easy add-on to Avani and Mulbagal'
+  ],
+  summary: 'A village temple near Mulbagal with a tall monolithic Ganesha, believed to be one of the largest in South India, and a nearby carved Someshwara temple.',
+  body: [
+    'Kurudumale’s Ganesha is carved from a single stone and stands roughly 13–14 feet high. Local legend says the gods installed it before Shiva set out to destroy the demon Tripurasura, and that the Vijayanagara rulers later built the shrine around it.',
+    'Close by is the Someshwara temple, a Vijayanagara-era structure with carved pillars. Both are working temples in a quiet village setting.',
+    'Combine Kurudumale with Avani and the Mulbagal Anjaneya temple for a half-day temple circuit on the Kolar side.'
+  ],
+  tags: ['temple', 'ganesha', 'vijayanagara'],
+  related: ['avani-kolar', 'kolaramma-temple'],
+  sources: [
+    { t: 'Kurudumale — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kurudumale', k: 'wiki' },
+    { t: 'Mulbagal — Wikipedia', u: 'https://en.wikipedia.org/wiki/Mulbagal', k: 'wiki' }
+  ]
+}, {
+  id: 'avani-kolar',
+  title: 'Avani (Ramalingeshwara temples and Valmiki hill)',
+  type: 'heritage',
+  district: 'Kolar',
+  state: 'Karnataka',
+  lat: 13.1050, lng: 78.3240,
+  distanceKm: 95,
+  driveTime: '2h 15m',
+  difficulty: 'easy',
+  bestMonths: [10, 11, 12, 1, 2],
+  fees: 'Free (temple complex is a protected monument).',
+  permits: 'None.',
+  timings: 'Temple roughly 7 am to 12 noon and 4 pm to 7 pm (approximate); the hill in daylight.',
+  howToReach: [
+    'Drive NH 75 via Hoskote and Kolar; shortly before Mulbagal turn off to Avani village (about 10 km from Mulbagal).',
+    'Buses to Mulbagal, then a local bus or auto.'
+  ],
+  safety: [
+    'The hill path is steep and rocky in places; wear sturdy shoes.',
+    'Little shade on the hill — start early and carry water.',
+    'Large fair crowds during the annual Avani jatre (around February–March).'
+  ],
+  highlights: [
+    'Ramalingeshwara group of temples from the Nolamba period, later added to by the Cholas and Vijayanagara',
+    'Hill associated in legend with the sage Valmiki, Sita and the birth of Lava and Kusha',
+    'Quiet village setting and a large annual cattle and temple fair'
+  ],
+  summary: 'A village with a 10th-century Ramalingeshwara temple group and a boulder hill linked by legend to Valmiki and the Ramayana.',
+  body: [
+    'Avani was an important religious centre from at least the Nolamba period (around the 9th–10th centuries). The Ramalingeshwara complex contains several shrines said to have been consecrated by Rama, Lakshmana, Bharata and Shatrughna, with good early stone carving.',
+    'Above the village rises a granite hill that local tradition identifies as the place where Valmiki had his hermitage and where Sita gave birth to Lava and Kusha. A steep path leads up to small shrines and views over the Kolar plains.',
+    'Visit early to see the temples and climb the hill before the heat; combine with Kurudumale and Mulbagal.'
+  ],
+  tags: ['temple', 'heritage', 'ramayana', 'short-hike'],
+  related: ['kurudumale-ganesha-temple'],
+  sources: [
+    { t: 'Mulbagal — Wikipedia', u: 'https://en.wikipedia.org/wiki/Mulbagal', k: 'wiki' },
+    { t: 'Kolar district website', u: 'https://kolar.nic.in/', k: 'gov' }
+  ]
+}, {
+  id: 'kolaramma-temple',
+  title: 'Kolaramma Temple (Kolar)',
+  type: 'temple',
+  district: 'Kolar',
+  state: 'Karnataka',
+  lat: 13.1360, lng: 78.1310,
+  distanceKm: 68,
+  driveTime: '1h 45m',
+  difficulty: 'none',
+  bestMonths: [1, 2, 3, 6, 7, 8, 9, 10, 11, 12],
+  fees: 'Free entry.',
+  permits: 'None. Photography inside the sanctum is not allowed.',
+  timings: 'Roughly 6 am to 1 pm and 4 pm to 8 pm (approximate).',
+  howToReach: [
+    'Drive Old Madras Road (NH 75) through Hoskote to Kolar town; the temple is in the town near the old fort area.',
+    'Frequent KSRTC buses from Bengaluru to Kolar; Kolar also has a railway station on the Bangarapet branch.'
+  ],
+  safety: [
+    'Town traffic and narrow lanes; park a little away and walk.',
+    'Festival crowds during Navaratri.'
+  ],
+  highlights: [
+    'Chola-period granite temple to the goddess Kolaramma (a form of Durga)',
+    'Shrine of Chelamma, the scorpion goddess, believed to protect against scorpion stings',
+    'Chola inscriptions on the walls'
+  ],
+  summary: 'The presiding goddess temple of Kolar town, built in the Chola style around the 11th century, with an unusual shrine to the scorpion goddess Chelamma.',
+  body: [
+    'Kolaramma temple is a granite structure from the Chola period (generally dated to the 11th century) with later additions. The goddess Kolaramma has been the patron deity of Kolar for centuries, and royal families in Mysore are said to have worshipped here.',
+    'Inside, a separate shrine to Chelamma, the scorpion goddess, draws people who believe she protects against scorpion stings. Inscriptions on the walls record grants from Chola times.',
+    'It is a short stop that pairs well with Antharagange, 10 minutes away.'
+  ],
+  tags: ['temple', 'chola', 'heritage'],
+  related: ['antharagange', 'kotilingeshwara-temple'],
+  sources: [
+    { t: 'Kolaramma Temple — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kolaramma_Temple', k: 'wiki' },
+    { t: 'Kolar — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kolar', k: 'wiki' }
+  ]
+}, {
+  id: 'devanahalli-fort',
+  title: 'Devanahalli Fort',
+  type: 'fort',
+  district: 'Bengaluru Rural',
+  state: 'Karnataka',
+  lat: 13.2470, lng: 77.7120,
+  distanceKm: 40,
+  driveTime: '1h',
+  difficulty: 'none',
+  bestMonths: [10, 11, 12, 1, 2, 3],
+  fees: 'Free.',
+  permits: 'None. It is a protected monument; do not climb on the walls.',
+  timings: 'Open area; visit in daylight.',
+  howToReach: [
+    'Drive north on NH 44 (Ballari Road) towards the airport and take the Devanahalli town exit; the fort is in the old town.',
+    'BMTC and KSRTC buses run to Devanahalli; Devanahalli Halt station has a few trains.'
+  ],
+  safety: [
+    'The walls are unrailed — keep children away from the edges.',
+    'Busy town roads around the fort; park carefully.'
+  ],
+  highlights: [
+    'Oval stone fort with a dozen semicircular bastions',
+    'Birthplace memorial of Tipu Sultan (Tipu’s birthplace monument)',
+    'Venugopalaswamy temple inside the walls'
+  ],
+  summary: 'A mud-and-stone fort in the town where Tipu Sultan was born, 40 km north of the city and easy to pair with Nandi Hills.',
+  body: [
+    'The first fort here was built in mud by Mallabairegowda in 1501. It later passed to the Mysore kingdom, and Hyder Ali rebuilt it in stone; his son Tipu Sultan was born in Devanahalli in 1750. The British took the fort in 1791.',
+    'Large stretches of the oval wall with its round bastions survive, and the old town lies inside. Look for the small memorial marking Tipu’s birthplace and the Venugopalaswamy temple.',
+    'Allow an hour. It makes a good breakfast stop on the way back from Nandi Hills.'
+  ],
+  tags: ['fort', 'heritage', 'tipu-sultan', 'short-trip'],
+  related: ['nandi-hills'],
+  sources: [
+    { t: 'Devanahalli Fort — Wikipedia', u: 'https://en.wikipedia.org/wiki/Devanahalli_Fort', k: 'wiki' },
+    { t: 'Archaeological Survey of India', u: 'https://asi.nic.in/', k: 'gov' }
+  ]
+}, {
+  id: 'ghati-subramanya-temple',
+  title: 'Ghati Subramanya Temple',
+  type: 'temple',
+  district: 'Bengaluru Rural',
+  state: 'Karnataka',
+  lat: 13.4040, lng: 77.4780,
+  distanceKm: 60,
+  driveTime: '1h 30m',
+  difficulty: 'none',
+  bestMonths: [1, 2, 3, 6, 7, 8, 9, 10, 11, 12],
+  fees: 'Free entry; special darshan tickets and sevas cost extra.',
+  permits: 'None.',
+  timings: 'Roughly 7 am to 1 pm and 4 pm to 8 pm (approximate; longer on festival days).',
+  howToReach: [
+    'Drive via Yelahanka and Doddaballapura on the Doddaballapura road (SH 9); Ghati is about 15 km beyond Doddaballapura town.',
+    'Buses from Bengaluru to Doddaballapura, then local buses to Ghati.'
+  ],
+  safety: [
+    'Very large crowds on Subramanya Shashti (around December) and festival weekends.',
+    'Keep belongings secure in queues.'
+  ],
+  highlights: [
+    'Single idol showing Subramanya (as a seven-hooded serpent) and Narasimha together',
+    'A mirror behind the idol lets you see the Narasimha face',
+    'Famous for snake-related vows (naga pratishthe)'
+  ],
+  summary: 'An important Subramanya temple near Doddaballapura where Subramanya and Narasimha are believed to appear in a single idol.',
+  body: [
+    'The temple is said to be over 600 years old and was patronised by the Ghorpade rulers of Sandur. The main idol shows Subramanya facing east in the form of a serpent, with Narasimha facing west on the same stone; a mirror lets devotees see both.',
+    'Many families come to fulfil vows related to snakes and childbirth, and stone snake tablets fill the grounds. A large cattle fair is held around the December festival.',
+    'Makalidurga, a popular trek, is only a few kilometres away, so the two are often combined.'
+  ],
+  tags: ['temple', 'pilgrimage'],
+  related: ['makalidurga'],
+  sources: [
+    { t: 'Ghati Subramanya — Wikipedia', u: 'https://en.wikipedia.org/wiki/Ghati_Subramanya', k: 'wiki' },
+    { t: 'Bengaluru Rural district website', u: 'https://bangalorerural.nic.in/', k: 'gov' }
+  ]
+}, {
+  id: 'hesaraghatta-lake',
+  title: 'Hesaraghatta Lake and grasslands',
+  type: 'lake',
+  district: 'Bengaluru Urban',
+  state: 'Karnataka',
+  lat: 13.1430, lng: 77.4860,
+  distanceKm: 32,
+  driveTime: '1h',
+  difficulty: 'none',
+  bestMonths: [8, 9, 10, 11, 12, 1, 2],
+  fees: 'Free.',
+  permits: 'The grasslands are a notified conservation reserve; do not drive off-road, and follow any forest department rules on entry.',
+  timings: 'Daylight hours; early morning is best for birds.',
+  howToReach: [
+    'Drive via Yeshwanthpur and Jalahalli or Yelahanka to Hesaraghatta village on the Hesaraghatta main road. The lake bund is beside the village.',
+    'BMTC buses run from Majestic and Yelahanka to Hesaraghatta.'
+  ],
+  safety: [
+    'Do not swim or wade — the lake bed is uneven and the water can be deep after good rains.',
+    'Stay on paths in the grasslands to avoid disturbing ground-nesting birds and to avoid snakes.',
+    'Carry water and sun protection; there is little shade.'
+  ],
+  highlights: [
+    'Open grasslands with harriers, larks and other grassland birds in winter',
+    'Sunrise over the reservoir when it holds water',
+    'Nearby Nrityagram dance village (open on certain days)'
+  ],
+  summary: 'A man-made lake on the Arkavathi with surrounding grasslands — one of the last open grassland habitats near Bengaluru and a favourite for birders.',
+  body: [
+    'Hesaraghatta Lake was created in the 1890s by damming the Arkavathi to supply water to Bengaluru. Its level depends heavily on rainfall; in dry years it can be almost empty, while in good monsoons it fills completely.',
+    'The grasslands around the lake are home to birds that are rare near cities, such as harriers in winter, and in 2021 part of the area was notified as a conservation reserve. Early mornings are best for birdwatching.',
+    'Keep the visit low-impact: walk rather than drive on the grassland, carry your rubbish back and avoid playing music.'
+  ],
+  tags: ['lake', 'birding', 'grassland', 'short-trip'],
+  related: ['thippagondanahalli-reservoir'],
+  sources: [
+    { t: 'Hesaraghatta Lake — Wikipedia', u: 'https://en.wikipedia.org/wiki/Hesaraghatta_Lake', k: 'wiki' },
+    { t: 'Karnataka Tourism', u: 'https://www.karnatakatourism.org/', k: 'official' }
+  ]
+}, {
+  id: 'varlakonda',
+  title: 'Varlakonda',
+  type: 'hill',
+  district: 'Chikkaballapur',
+  state: 'Karnataka',
+  lat: 13.6230, lng: 77.7890,
+  distanceKm: 100,
+  driveTime: '1h 50m',
+  difficulty: 'easy',
+  bestMonths: [9, 10, 11, 12, 1, 2],
+  fees: 'Free as far as known; check locally.',
+  permits: 'None known.',
+  timings: 'Daylight hours.',
+  howToReach: [
+    'Drive north on NH 44 beyond Chikkaballapur and Peresandra; Varlakonda village lies beside the highway in the Gudibande–Bagepalli stretch. Ask locally for the path to the hilltop shrine.',
+    'Long-distance buses on NH 44 pass the village, but stops are irregular; a car is far easier.'
+  ],
+  safety: [
+    'NH 44 traffic is fast — park well off the highway and take care crossing.',
+    'Paths are informal and unmarked; carry an offline map and water.',
+    'Little shade and hot rock after mid-morning.'
+  ],
+  highlights: [
+    'Rocky hill beside NH 44 with a small hilltop shrine',
+    'Views over the Gudibande–Bagepalli boulder country',
+    'Easy add-on to Gudibande Fort'
+  ],
+  summary: 'A little-known granite hill beside NH 44 in northern Chikkaballapur district with a small hilltop shrine; a short, quiet stop rather than a destination.',
+  body: [
+    'Varlakonda is one of many boulder hills that line NH 44 as it runs north towards Andhra Pradesh. It has a small shrine on top and is mainly visited by locals and passing travellers; reliable published information about its history is scarce, so treat local stories as tradition.',
+    'Expect a short, informal climb over rock and scrub with wide views over dry farmland and other hills. It works best as a stop combined with Gudibande Fort or Avalabetta.',
+    'Details here are less well documented than for other places on this site; ask in the village before setting off.'
+  ],
+  tags: ['hill', 'offbeat', 'short-hike'],
+  related: ['gudibande-fort', 'avalabetta'],
+  sources: [
+    { t: 'Chikkaballapur district website', u: 'https://chikkaballapur.nic.in/', k: 'gov' },
+    { t: 'Karnataka Tourism', u: 'https://www.karnatakatourism.org/', k: 'official' }
+  ]
+});

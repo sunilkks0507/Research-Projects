@@ -199,3 +199,4 @@ details.log summary { cursor: pointer; font-weight: 600; }
 @media print { .top, .nav, footer.foot, .icon-btn { display: none; } }
 main h1[tabindex="-1"]:focus { outline: none; }
 input[type=range], input[type=checkbox] { accent-color: var(--accent); }
+ul.row .pill, .results .pill { white-space: normal; max-width: 100%; overflow-wrap: anywhere; }

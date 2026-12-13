@@ -158,7 +158,7 @@ window.SITE.places.push({
     'Finely carved black-stone pillars of the Kalyana Mantapa',
     'Large stepped temple tank (kalyani) behind the shrines'
   ],
-  summary: 'An important early temple complex at the foot of Nandi Hills, with work from the Nolamba, Ganga, Chola, Hoysala and Vijayanagara periods.',
+  summary: 'An important early temple complex at the foot of Nandi Hills, with records from the early 9th century and later additions by several dynasties.',
   body: [
     'The Bhoga Nandeeshwara complex in Nandi village dates back to at least the early 9th century: the earliest records here are inscriptions of the Nolamba ruler Nolambadiraja and the Rashtrakuta emperor Govinda III (around 806 CE) and copper plates of the Bana rulers (around 810 CE). Later rulers added halls, shrines and carving, which makes it a compact lesson in South Indian temple styles.',
     'The two main shrines, Arunachaleshwara and Bhoga Nandeeshwara, sit side by side; by tradition they represent Shiva’s childhood and youth. A smaller Uma Maheshwara shrine between them, linked with Shiva’s marriage and popular with newly-weds, has a Kalyana Mantapa on ornate black-stone pillars (the historian George Michell dates it to the post-Vijayanagara period). Look also for the deep stepped tank behind the complex.',
@@ -197,20 +197,22 @@ window.SITE.places.push({
   ],
   highlights: [
     'Layered fort walls winding up a single granite hill',
-    'Around a dozen rock-cut water ponds along the route',
-    'Small Shiva temple at the summit and views over Gudibande lake'
+    'More than a dozen rock-cut water ponds along the route (sources give 13 to 19), linked by channels',
+    'Small Shiva (Rameshwara) temple at the summit and views over the Byrasagara lake'
   ],
   summary: 'A compact hill fort above Gudibande town with walls, gateways and rock-cut ponds climbing a single granite boulder hill. A good short climb with few crowds.',
   body: [
     'Gudibande Fort is generally attributed to a 17th-century local chieftain, Byre Gowda, who built a series of walls and gateways up the hill along with rock-cut cisterns to store rainwater. A small Shiva (Rameshwara) temple sits near the top.',
-    'The climb is short — usually under an hour — on stone steps and rock with fort walls on both sides. The summit gives views over the town, the lake (Amaanikere) below and the surrounding boulder country.',
+    'The climb is short — usually under an hour — on stone steps and rock with fort walls on both sides. The summit gives views over the town, the Amani Byrasagara lake below and the surrounding boulder country.',
     'Because it is far from the city, Gudibande stays quiet even on weekends. Combine it with Avalabetta or the drive up NH 44 to Lepakshi.'
   ],
   tags: ['fort', 'short-hike', 'heritage', 'offbeat'],
   related: ['avalabetta', 'varlakonda'],
+  checked: '2026-12',
   sources: [
     { t: 'Gudibande — Wikipedia', u: 'https://en.wikipedia.org/wiki/Gudibande', k: 'wiki' },
-    { t: 'Chikkaballapur district website', u: 'https://chikkaballapur.nic.in/', k: 'gov' }
+    { t: 'Chikkaballapur district website', u: 'https://chikkaballapur.nic.in/', k: 'gov' },
+    { t: 'Gudibande — Karnataka Tourism', u: 'https://karnatakatourism.org/tour-item/gudibande/', k: 'official' }
   ]
 }, {
   id: 'kaiwara',
@@ -228,7 +230,7 @@ window.SITE.places.push({
   timings: 'Temples roughly 6 am to 8 pm with a midday break (approx.); the hill walk is best in daylight.',
   howToReach: [
     'Take Old Madras Road (NH 75) to Hoskote, then the Hoskote–Chintamani road; turn off before Chintamani towards Kaiwara (signposted). Total about 75–80 km.',
-    'Buses run from Bengaluru to Chintamani; Kaiwara is about 15 km from Chintamani by local bus or auto.'
+    'Buses run from Bengaluru to Chintamani; Kaiwara is about 12 km from Chintamani by local bus or auto.'
   ],
   safety: [
     'The cave approach involves scrambling over boulders; wear proper shoes and avoid it after rain.',
@@ -240,17 +242,20 @@ window.SITE.places.push({
     'Amaranarayana temple and the shrine of the saint-poet Yogi Narayana (Kaiwara Thatayya)',
     'Boulder scramble with views over Chintamani taluk'
   ],
-  summary: 'A temple town and boulder hill linked with the Mahabharata and the 18th-century saint Yogi Narayana, with caves you can reach by a short scramble.',
+  summary: 'A temple town and boulder hill linked with the Mahabharata and the saint Yogi Narayana (Kaiwara Thatayya), with caves you can reach by a short scramble.',
   body: [
-    'Kaiwara is traditionally identified with Ekachakrapura of the Mahabharata, where the Pandavas stayed during their exile and Bhima killed the demon Bakasura. Caves on the hill (Kaiwara Betta) are pointed out as places the Pandavas lived. The town is also famous as the home of Yogi Narayana (Kaiwara Thatayya), an 18th-century saint who wrote devotional and philosophical verse in Kannada and Telugu.',
+    'Kaiwara is traditionally identified with Ekachakrapura of the Mahabharata, where the Pandavas stayed during their exile and Bhima killed the demon Bakasura (a nearby Bheemalingeshwara temple is linked to the story). Caves on the hill (Kaiwara Betta) are pointed out as places the Pandavas lived. The town is also famous as the birthplace of Yogi Narayana (Kaiwara Thatayya), a saint-poet of the 18th and early 19th centuries (sources give his dates as about 1726–1836 or 1730–1840), who took jeeva samadhi here.',
     'Visitors usually see the Amaranarayana temple and Yogi Narayana’s mutt in town, then climb the hill for the caves and the view. The walk is short but involves some rock scrambling.',
     'Ambajidurga, a fort-topped hill, is a short drive away and makes a good pairing for a half-day trip.'
   ],
   tags: ['temple', 'cave', 'mythology', 'short-hike'],
   related: ['ambajidurga'],
+  checked: '2026-12',
   sources: [
-    { t: 'Kaiwara — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kaiwara', k: 'wiki' },
-    { t: 'Chikkaballapur district website', u: 'https://chikkaballapur.nic.in/', k: 'gov' }
+    { t: 'Kaiwara — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kaiwara', k: 'wiki', unverified: true },
+    { t: 'Kaivara — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kaivara', k: 'wiki' },
+    { t: 'Chikkaballapur district website', u: 'https://chikkaballapur.nic.in/', k: 'gov' },
+    { t: 'Kaivara — Chikkaballapur district (tourist places)', u: 'https://chikkaballapur.nic.in/en/tourist-place/kaivara/', k: 'gov' }
   ]
 }, {
   id: 'ambajidurga',
@@ -267,7 +272,7 @@ window.SITE.places.push({
   permits: 'None known; the hill is forested, so follow any forest department notices at the base.',
   timings: 'Daylight hours.',
   howToReach: [
-    'Take NH 75 to Hoskote and the Hoskote–Chintamani road; the hill lies between Kaiwara and Chintamani, about 7–10 km from Chintamani. Ask locally for the trail start near the base village.',
+    'Take NH 75 to Hoskote and the Hoskote–Chintamani road; the hill lies between Kaiwara and Chintamani, close to the highway. Trek guides describe the trail starting from an open ground near Konappalli village at the base; ask locally.',
     'Bus to Chintamani, then an auto to the base.'
   ],
   safety: [
@@ -277,21 +282,23 @@ window.SITE.places.push({
     'Weak mobile signal in places.'
   ],
   highlights: [
-    'Fort ruins and a Hanuman/Ambaji shrine at the top',
+    'Fort ruins, water tanks and small hilltop shrines (trek guides mention Anjaneya and Shiva shrines)',
     'Views towards Kaiwara and the Chintamani plains',
     'Far fewer people than the Nandi Hills cluster'
   ],
-  summary: 'An offbeat fort-topped hill near Chintamani with a short but steep climb through scrub to ruined walls and a hilltop shrine.',
+  summary: 'An offbeat fort-topped hill near Chintamani with a climb through farmland and scrub to ruined walls and small hilltop shrines.',
   body: [
-    'Ambajidurga is a granite hill with the remains of fortifications, believed to have been used in the Maratha and Mysore periods; locally it is associated with a shrine to the goddess Ambaji. Information about its history is patchy, and much of what circulates online is local tradition.',
-    'The climb takes about 1–1.5 hours each way through scrub and over rock, with fort walls appearing near the top. It sees few visitors, so it suits people looking for a quiet morning hike.',
+    'Ambajidurga is a granite hill with the remains of fortifications; trek guides attribute the fort to the Marathas, but no documented construction history was found. Information about its history is patchy, and much of what circulates online is local tradition.',
+    'The climb runs through farmland, scrub and over rock, with fort walls appearing near the top; one guide gives the full trek as about 8.5 km. Access has been restricted by temple authorities in the past, so check locally before going. It sees few visitors, so it suits people looking for a quiet morning hike.',
     'Pair it with Kaiwara, a few kilometres away, for temples and caves.'
   ],
   tags: ['trek', 'fort', 'offbeat'],
   related: ['kaiwara'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
     { t: 'Chintamani, Karnataka — Wikipedia', u: 'https://en.wikipedia.org/wiki/Chintamani,_Karnataka', k: 'wiki' },
-    { t: 'Chikkaballapur district website', u: 'https://chikkaballapur.nic.in/', k: 'gov' }
+    { t: 'Chikkaballapur district website', u: 'https://chikkaballapur.nic.in/', k: 'gov' },
+    { t: 'Ambaji Durga Trek — Indiahikes', u: 'https://indiahikes.com/documented-trek/ambaji-durga-trek', k: 'blog' }
   ]
 }, {
   id: 'antharagange',
@@ -304,9 +311,9 @@ window.SITE.places.push({
   driveTime: '1h 45m',
   difficulty: 'easy',
   bestMonths: [8, 9, 10, 11, 12, 1, 2],
-  fees: 'Free to visit the temple and hill as of the last known reports; guided night treks and cave walks are run by private operators for a fee. Check locally.',
-  permits: 'None for the temple; follow forest notices on the hill. Venturing deep into the boulder caves without a guide is not advised.',
-  timings: 'Temple in daylight hours; the hill is best visited in daylight.',
+  fees: 'Free to visit the temple as of the last known reports; organised treks and cave walks by permitted groups charge a fee. Check locally.',
+  permits: 'None for the temple. The hills are part of the Antara Gange state forest: entering or camping without Forest Department permission is illegal, and the department has booked trespass cases against groups (including one of about 80 people) under the Karnataka Forest Act. Only authorised groups with forest permission and local guides run treks; check current rules with the Kolar forest division.',
+  timings: 'Temple in daylight hours. Independent night trekking is banned; visit the hill in daylight or with an authorised group.',
   howToReach: [
     'Drive Old Madras Road (NH 75) through Hoskote to Kolar town, then follow signs about 4 km to Antharagange. A road leads to the temple at the base of the steps.',
     'Kolar is served by frequent KSRTC buses; the nearest railway station is Kolar (limited trains) or Bangarapet Junction (about 20 km).'
@@ -319,13 +326,13 @@ window.SITE.places.push({
   highlights: [
     'Kashi Vishweshwara temple with a perennial spring flowing from a stone bull’s mouth',
     'Boulder-strewn Shathashrunga hills with natural caves',
-    'Popular short sunrise and night-camping spot (with operators)'
+    'Popular short sunrise hike; night treks only with authorised groups'
   ],
   summary: 'A spring-fed temple and a boulder-covered hill just outside Kolar, known for its caves and short hikes.',
   body: [
-    'Antharagange means “Ganga from deep within”: a small spring at the Kashi Vishweshwara temple pours water from the mouth of a stone Nandi (bull) all year round, and pilgrims believe it is sacred. The temple sits at the foot of the Shathashrunga range, a jumble of huge granite boulders.',
-    'Above the temple, paths lead to villages on the plateau and to a maze of boulder caves. Many people come for sunrise or for organised night treks and caving, run by private groups.',
-    'Climb the steps from the temple for the views; for caving, use a reputed operator. Kolaramma temple in Kolar town is 10 minutes away.'
+    'Antharagange means “Ganga from deep within”: at the Kashi Vishweshwara temple (called the “Kashi of the South”), a pond receives a continuous flow of underground water from the mouth of a stone bull (Basava), and pilgrims believe the water is purifying. The temple sits at the foot of the Shathashrunga range, a jumble of huge granite boulders.',
+    'Above the temple, paths lead to villages on the plateau and to a maze of boulder caves. Many people come for sunrise. Night trekking was officially banned after unregulated groups began camping in the forest at night; the Forest Department has since booked trekkers for entering without permission.',
+    'Climb the steps from the temple for the views; for caving, go only with an authorised group that has forest permission. Kolaramma temple in Kolar town is 10 minutes away.'
   ],
   tags: ['temple', 'cave', 'short-hike', 'sunrise'],
   related: ['kolaramma-temple', 'kotilingeshwara-temple'],

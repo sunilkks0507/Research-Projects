@@ -6,6 +6,7 @@ window.SITE_FILES = {
   "data/computing/concepts-3.js",
   "data/computing/glossary-1.js",
   "data/computing/learnmore-1.js",
+  "data/computing/learnmore-2.js",
   "data/computing/orgs-1.js",
   "data/computing/orgs-2.js",
   "data/computing/people-1.js",

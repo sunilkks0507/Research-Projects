@@ -122,11 +122,11 @@ window.SITE_STATS = {
   "pct": 0
  },
  "computing": {
-  "entries": 383,
-  "scored": 233,
+  "entries": 403,
+  "scored": 253,
   "checked": 0,
   "medium": 0,
-  "pending": 233,
+  "pending": 253,
   "logs": 0,
   "byCollection": {
    "concepts": {
@@ -147,10 +147,10 @@ window.SITE_STATS = {
    },
    "learnmore": {
     "label": "Learn more",
-    "entries": 20,
+    "entries": 40,
     "checked": 0,
     "medium": 0,
-    "pending": 20,
+    "pending": 40,
     "scored": true
    },
    "orgs": {

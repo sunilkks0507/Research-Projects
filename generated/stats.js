@@ -122,7 +122,7 @@ window.SITE_STATS = {
   "pct": 0
  },
  "computing": {
-  "entries": 372,
+  "entries": 347,
   "scored": 197,
   "checked": 0,
   "medium": 0,
@@ -139,10 +139,10 @@ window.SITE_STATS = {
    },
    "glossary": {
     "label": "Glossary",
-    "entries": 175,
+    "entries": 150,
     "checked": 0,
     "medium": 0,
-    "pending": 175,
+    "pending": 150,
     "scored": false
    },
    "orgs": {

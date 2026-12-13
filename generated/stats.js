@@ -6,7 +6,7 @@ window.SITE_STATS = {
   "checked": 35,
   "medium": 46,
   "pending": 174,
-  "logs": 3,
+  "logs": 4,
   "byCollection": {
    "cases": {
     "label": "Scams & Crises",
@@ -73,7 +73,7 @@ window.SITE_STATS = {
   "checked": 10,
   "medium": 6,
   "pending": 96,
-  "logs": 0,
+  "logs": 1,
   "byCollection": {
    "guides": {
     "label": "Guides",

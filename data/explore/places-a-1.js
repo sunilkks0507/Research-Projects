@@ -37,9 +37,12 @@ window.SITE.places.push({
   ],
   tags: ['sunrise', 'drive', 'family', 'temple', 'fort'],
   related: ['bhoga-nandeeshwara-temple', 'skandagiri', 'devanahalli-fort'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Nandi Hills — Wikipedia', u: 'https://en.wikipedia.org/wiki/Nandi_Hills', k: 'wiki' },
-    { t: 'Karnataka Tourism', u: 'https://www.karnatakatourism.org/', k: 'official' }
+    { t: 'Nandi Hills — Wikipedia', u: 'https://en.wikipedia.org/wiki/Nandi_Hills', k: 'wiki', unverified: true },
+    { t: 'Nandi Hills, India — Wikipedia', u: 'https://en.wikipedia.org/wiki/Nandi_Hills,_India', k: 'wiki' },
+    { t: 'Karnataka Tourism', u: 'https://www.karnatakatourism.org/', k: 'official' },
+    { t: 'Nandi Hills — Karnataka Tourism', u: 'https://www.karnatakatourism.org/tour-item/nandi-hills/', k: 'official' }
   ]
 }, {
   id: 'skandagiri',
@@ -52,12 +55,12 @@ window.SITE.places.push({
   driveTime: '1h 45m',
   difficulty: 'moderate',
   bestMonths: [8, 9, 10, 11, 12, 1, 2],
-  fees: 'Trek booking through the Karnataka Forest Department’s Aranya Vihaara portal; roughly ₹250–500 per person (approx., 2025). Check the portal for the current fee.',
-  permits: 'Online slot booking with ID is required; walk-ins are generally turned away. Slots are released in batches and sell out for weekends. Unguided night trekking is not permitted.',
+  fees: 'Trek booking through the Karnataka Forest Department’s Aranya Vihaara portal; reported fees range from about ₹250 to ₹450 per person, plus parking at Kalavara village. Check the portal for the current fee.',
+  permits: 'Online slot booking on Aranya Vihaara with ID (PAN, voter ID or driving licence) is required; walk-ins are generally turned away. Slots are released in batches and sell out for weekends. Night trekking is not permitted.',
   timings: 'Fixed early-morning batches for the sunrise slot; check the booking for the reporting time.',
   howToReach: [
     'Take NH 44 north past the airport and Devanahalli towards Chikkaballapur. Shortly before Chikkaballapur turn left towards Kalavara village (signposted Skandagiri / Kalavara), about 3 km off the highway. Parking is near the base and the Papagni Mutt.',
-    'Nearest railway station: Chikkaballapur (about 5 km). Buses from Majestic to Chikkaballapur, then an auto.'
+    'Nearest railway station: Chikkaballapur; the Papagni Mutt base is a few kilometres from town. Buses from Majestic to Chikkaballapur, then an auto.'
   ],
   safety: [
     'The trail crosses smooth granite slabs that are slippery when wet; wear shoes with good grip.',
@@ -68,9 +71,9 @@ window.SITE.places.push({
   highlights: [
     'Sunrise above the clouds, often with a view across to Nandi Hills',
     'Ruins of Tipu-era fort walls and a small Shiva temple near the summit',
-    'Roughly 3 km one way with about 500 m of climb'
+    'Roughly 3 km one way from the Papagni Mutt (about 5.6 km round trip per Indiahikes)'
   ],
-  summary: 'A popular sunrise trek of about 3 km one way to a 1,450 m summit with fort ruins, next to Nandi Hills. Booking through the forest department is required.',
+  summary: 'A popular sunrise trek of about 3 km one way to a summit of roughly 1,350–1,450 m (sources differ) with fort ruins, next to Nandi Hills. Booking through the forest department is required.',
   body: [
     'Skandagiri, also called Kalavara Durga, is a granite hill a few kilometres from Nandi Hills with the remains of a fort associated with Tipu Sultan. It became hugely popular for night treks to catch sunrise above the clouds, which led to overcrowding, litter and safety incidents.',
     'After several closures, the forest department moved the trek to controlled online booking with fixed batches and guides. The route climbs from Kalavara through scrub and boulders to the summit plateau, where a small temple and broken walls remain.',
@@ -78,9 +81,12 @@ window.SITE.places.push({
   ],
   tags: ['sunrise', 'trek', 'fort', 'forest-booking'],
   related: ['nandi-hills', 'avalabetta'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
     { t: 'Skandagiri — Wikipedia', u: 'https://en.wikipedia.org/wiki/Skandagiri', k: 'wiki' },
-    { t: 'Aranya Vihaara — Karnataka Forest Department eco-tourism booking', u: 'https://aranyavihaara.karnataka.gov.in/', k: 'official' }
+    { t: 'Aranya Vihaara — Karnataka Forest Department eco-tourism booking', u: 'https://aranyavihaara.karnataka.gov.in/', k: 'official' },
+    { t: 'Skandagiri Trek — Karnataka Tourism', u: 'https://www.karnatakatourism.org/skandagiri-trek/', k: 'official' },
+    { t: 'The Complete Guide to Skandagiri Trek — Indiahikes', u: 'https://indiahikes.com/documented-trek/skandagiri-trek', k: 'blog' }
   ]
 }, {
   id: 'avalabetta',
@@ -97,8 +103,8 @@ window.SITE.places.push({
   permits: 'No permit is normally needed for the road-accessible viewpoint.',
   timings: 'Daylight hours; the hill has no lighting.',
   howToReach: [
-    'Drive north on NH 44 past Chikkaballapur and Peresandra, then turn left on the road towards Gudibande / Avalabetta and follow signs to the hill. A road climbs most of the way; the last stretch is a short walk to the viewpoint.',
-    'Public transport is sparse: bus to Chikkaballapur or Peresandra, then a hired auto or taxi.'
+    'Drive north on NH 44 to Peresandra, then turn left towards Mandikal; the hill is a few kilometres beyond Mandikal (about 6 km per Deccan Herald). A concrete road climbs to the temple, and there are also steps; the last stretch to the viewpoint is a short walk.',
+    'Public transport is sparse (buses run mainly during festivals): bus to Chikkaballapur or Peresandra, then a hired auto or taxi.'
   ],
   safety: [
     'The famous overhanging rock has a sheer drop below — do not climb out onto the edge for photos.',

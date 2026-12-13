@@ -6,7 +6,7 @@ window.SITE_STATS = {
   "checked": 14,
   "medium": 31,
   "pending": 210,
-  "logs": 1,
+  "logs": 2,
   "byCollection": {
    "cases": {
     "label": "Scams & Crises",
@@ -71,8 +71,8 @@ window.SITE_STATS = {
   "entries": 112,
   "scored": 112,
   "checked": 0,
-  "medium": 0,
-  "pending": 112,
+  "medium": 2,
+  "pending": 110,
   "logs": 0,
   "byCollection": {
    "guides": {
@@ -87,12 +87,12 @@ window.SITE_STATS = {
     "label": "Places",
     "entries": 104,
     "checked": 0,
-    "medium": 0,
-    "pending": 104,
+    "medium": 2,
+    "pending": 102,
     "scored": true
    }
   },
-  "pct": 0
+  "pct": 1.8
  },
  "research": {
   "entries": 160,

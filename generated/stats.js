@@ -95,65 +95,97 @@ window.SITE_STATS = {
   "pct": 0
  },
  "research": {
-  "entries": 6,
-  "scored": 6,
+  "entries": 90,
+  "scored": 20,
   "checked": 0,
   "medium": 0,
-  "pending": 6,
+  "pending": 20,
   "logs": 0,
   "byCollection": {
-   "topics": {
-    "label": "Topics",
-    "entries": 6,
+   "glossary": {
+    "label": "Glossary",
+    "entries": 70,
     "checked": 0,
     "medium": 0,
-    "pending": 6,
+    "pending": 70,
+    "scored": false
+   },
+   "topics": {
+    "label": "Topics",
+    "entries": 20,
+    "checked": 0,
+    "medium": 0,
+    "pending": 20,
     "scored": true
    }
   },
   "pct": 0
  },
  "computing": {
-  "entries": 43,
-  "scored": 43,
+  "entries": 180,
+  "scored": 180,
   "checked": 0,
   "medium": 0,
-  "pending": 43,
+  "pending": 180,
   "logs": 0,
   "byCollection": {
    "concepts": {
     "label": "Concepts",
-    "entries": 20,
+    "entries": 60,
     "checked": 0,
     "medium": 0,
-    "pending": 20,
+    "pending": 60,
+    "scored": true
+   },
+   "people": {
+    "label": "People",
+    "entries": 50,
+    "checked": 0,
+    "medium": 0,
+    "pending": 50,
     "scored": true
    },
    "timeline": {
     "label": "Timeline",
-    "entries": 23,
+    "entries": 70,
     "checked": 0,
     "medium": 0,
-    "pending": 23,
+    "pending": 70,
     "scored": true
    }
   },
   "pct": 0
  },
  "career": {
-  "entries": 10,
-  "scored": 10,
+  "entries": 109,
+  "scored": 109,
   "checked": 0,
   "medium": 0,
-  "pending": 10,
+  "pending": 109,
   "logs": 0,
   "byCollection": {
+   "questions": {
+    "label": "Question bank",
+    "entries": 69,
+    "checked": 0,
+    "medium": 0,
+    "pending": 69,
+    "scored": true
+   },
    "roadmaps": {
     "label": "Roadmaps",
     "entries": 10,
     "checked": 0,
     "medium": 0,
     "pending": 10,
+    "scored": true
+   },
+   "sysdesign": {
+    "label": "System design",
+    "entries": 30,
+    "checked": 0,
+    "medium": 0,
+    "pending": 30,
     "scored": true
    }
   },

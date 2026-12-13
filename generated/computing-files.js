@@ -2,7 +2,13 @@
 window.SITE_FILES = {
  "data": [
   "data/computing/concepts-1.js",
-  "data/computing/timeline-1.js"
+  "data/computing/concepts-2.js",
+  "data/computing/concepts-3.js",
+  "data/computing/people-1.js",
+  "data/computing/people-2.js",
+  "data/computing/timeline-1.js",
+  "data/computing/timeline-2.js",
+  "data/computing/timeline-3.js"
  ],
  "viz": [
   "viz/computing/binary-bits.js",

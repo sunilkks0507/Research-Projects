@@ -95,7 +95,7 @@ window.SITE_STATS = {
   "pct": 0
  },
  "research": {
-  "entries": 90,
+  "entries": 160,
   "scored": 20,
   "checked": 0,
   "medium": 0,
@@ -104,10 +104,10 @@ window.SITE_STATS = {
   "byCollection": {
    "glossary": {
     "label": "Glossary",
-    "entries": 70,
+    "entries": 140,
     "checked": 0,
     "medium": 0,
-    "pending": 70,
+    "pending": 140,
     "scored": false
    },
    "topics": {
@@ -122,11 +122,11 @@ window.SITE_STATS = {
   "pct": 0
  },
  "computing": {
-  "entries": 180,
-  "scored": 180,
+  "entries": 372,
+  "scored": 197,
   "checked": 0,
   "medium": 0,
-  "pending": 180,
+  "pending": 197,
   "logs": 0,
   "byCollection": {
    "concepts": {
@@ -135,6 +135,22 @@ window.SITE_STATS = {
     "checked": 0,
     "medium": 0,
     "pending": 60,
+    "scored": true
+   },
+   "glossary": {
+    "label": "Glossary",
+    "entries": 175,
+    "checked": 0,
+    "medium": 0,
+    "pending": 175,
+    "scored": false
+   },
+   "orgs": {
+    "label": "Organisations",
+    "entries": 17,
+    "checked": 0,
+    "medium": 0,
+    "pending": 17,
     "scored": true
    },
    "people": {
@@ -157,19 +173,27 @@ window.SITE_STATS = {
   "pct": 0
  },
  "career": {
-  "entries": 109,
-  "scored": 109,
+  "entries": 142,
+  "scored": 142,
   "checked": 0,
   "medium": 0,
-  "pending": 109,
+  "pending": 142,
   "logs": 0,
   "byCollection": {
-   "questions": {
-    "label": "Question bank",
-    "entries": 69,
+   "checklists": {
+    "label": "Checklists",
+    "entries": 12,
     "checked": 0,
     "medium": 0,
-    "pending": 69,
+    "pending": 12,
+    "scored": true
+   },
+   "questions": {
+    "label": "Question bank",
+    "entries": 90,
+    "checked": 0,
+    "medium": 0,
+    "pending": 90,
     "scored": true
    },
    "roadmaps": {

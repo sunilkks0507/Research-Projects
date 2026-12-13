@@ -52,13 +52,21 @@ window.SITE_STATS = {
   "pct": 0
  },
  "explore": {
-  "entries": 104,
-  "scored": 104,
+  "entries": 112,
+  "scored": 112,
   "checked": 0,
   "medium": 0,
-  "pending": 104,
+  "pending": 112,
   "logs": 0,
   "byCollection": {
+   "guides": {
+    "label": "Guides",
+    "entries": 8,
+    "checked": 0,
+    "medium": 0,
+    "pending": 8,
+    "scored": true
+   },
    "places": {
     "label": "Places",
     "entries": 104,

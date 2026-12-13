@@ -46,8 +46,8 @@ window.SITE.roadmaps.push(
     { t: 'System design and interview readiness', items: [
       { id: 'sd-primer', t: 'System design fundamentals: scaling, caching, sharding, CAP', d: 'Work through this site’s system-design primer, then the open-source primer below.', r: [ { t: 'The System Design Primer (GitHub)', u: 'https://github.com/donnemartin/system-design-primer', k: 'reference' } ] },
       { id: 'sd-cases', t: 'Practise 8–10 case studies out loud (URL shortener, feed, chat, payments)', r: [ { t: 'The System Design Primer (GitHub)', u: 'https://github.com/donnemartin/system-design-primer', k: 'reference' } ] },
-      { id: 'capstone', t: 'Capstone: a deployed service with auth, DB, cache, queue, CI and dashboards', d: 'Put the link and a short design doc in your resume.' },
-      { id: 'mock-interviews', t: 'Mock interviews: coding, LLD (low-level design) and HLD rounds', d: 'LLD = class design for a parking lot, splitwise, etc.; HLD = distributed system design.' }
+      { id: 'capstone', t: 'Capstone: a deployed service with auth, DB, cache, queue, CI and dashboards', d: 'Put the link and a short design doc in your resume.', r: [ { t: 'Docker: Get started', u: 'https://docs.docker.com/get-started/', k: 'docs' } ] },
+      { id: 'mock-interviews', t: 'Mock interviews: coding, LLD (low-level design) and HLD rounds', d: 'LLD = class design for a parking lot, splitwise, etc.; HLD = distributed system design.', r: [ { t: 'The System Design Primer (GitHub)', u: 'https://github.com/donnemartin/system-design-primer', k: 'reference' } ] }
     ] }
   ],
   tags: ['backend', 'java', 'go', 'spring'],
@@ -95,9 +95,9 @@ window.SITE.roadmaps.push(
     { t: 'Senior frontend', items: [
       { id: 'ssr', t: 'Rendering strategies: CSR, SSR, SSG, streaming (Next.js)', r: [ { t: 'Next.js Learn', u: 'https://nextjs.org/learn', k: 'course' } ] },
       { id: 'pwa', t: 'Progressive Web Apps and offline support', r: [ { t: 'Progressive web apps — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps', k: 'docs' } ] },
-      { id: 'design-systems', t: 'Design systems and component libraries', d: 'Tokens, variants, documentation, versioning.' },
-      { id: 'fe-system-design', t: 'Frontend system design: news feed, autocomplete, infinite scroll, image carousel', d: 'Common in SDE-2 frontend loops at Indian product companies.' },
-      { id: 'portfolio', t: 'Portfolio: 2–3 polished, deployed, accessible projects with readable code' }
+      { id: 'design-systems', t: 'Design systems and component libraries', d: 'Tokens, variants, documentation, versioning.', r: [ { t: 'Design system — Wikipedia', u: 'https://en.wikipedia.org/wiki/Design_system', k: 'wiki' } ] },
+      { id: 'fe-system-design', t: 'Frontend system design: news feed, autocomplete, infinite scroll, image carousel', d: 'Common in SDE-2 frontend loops at Indian product companies.', r: [ { t: 'Rendering on the Web — web.dev', u: 'https://web.dev/articles/rendering-on-the-web', k: 'docs' } ] },
+      { id: 'portfolio', t: 'Portfolio: 2–3 polished, deployed, accessible projects with readable code', r: [ { t: 'GitHub Pages documentation', u: 'https://docs.github.com/en/pages', k: 'docs' } ] }
     ] }
   ],
   tags: ['frontend', 'react', 'javascript', 'typescript'],
@@ -137,13 +137,13 @@ window.SITE.roadmaps.push(
     { t: 'Quality and scale', items: [
       { id: 'testing', t: 'Test pyramid: unit, API, a few end-to-end tests', r: [ { t: 'The Practical Test Pyramid — martinfowler.com', u: 'https://martinfowler.com/articles/practical-test-pyramid.html', k: 'blog' }, { t: 'Playwright', u: 'https://playwright.dev/docs/intro', k: 'docs' } ] },
       { id: 'caching', t: 'Caching: HTTP caching, CDN, Redis', r: [ { t: 'HTTP caching — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching', k: 'docs' }, { t: 'Redis documentation', u: 'https://redis.io/docs/latest/', k: 'docs' } ] },
-      { id: 'background-jobs', t: 'Background jobs and queues (emails, reports, webhooks)' },
+      { id: 'background-jobs', t: 'Background jobs and queues (emails, reports, webhooks)', r: [ { t: 'Message queue — Wikipedia', u: 'https://en.wikipedia.org/wiki/Message_queue', k: 'wiki' } ] },
       { id: 'security', t: 'OWASP Top 10 for both client and server', r: [ { t: 'OWASP Top Ten', u: 'https://owasp.org/www-project-top-ten/', k: 'reference' } ] },
       { id: 'web-perf', t: 'Web performance and Core Web Vitals', r: [ { t: 'Web Vitals — web.dev', u: 'https://web.dev/articles/vitals', k: 'docs' } ] }
     ] },
     { t: 'Prove it', items: [
-      { id: 'saas-project', t: 'Build a small SaaS: auth, payments in test mode, dashboard, admin, emails' },
-      { id: 'design-doc', t: 'Write a one-page design doc for it: data model, APIs, trade-offs' },
+      { id: 'saas-project', t: 'Build a small SaaS: auth, payments in test mode, dashboard, admin, emails', r: [ { t: 'The Twelve-Factor App', u: 'https://12factor.net/', k: 'reference' } ] },
+      { id: 'design-doc', t: 'Write a one-page design doc for it: data model, APIs, trade-offs', r: [ { t: 'Architectural Decision Records', u: 'https://adr.github.io/', k: 'reference' } ] },
       { id: 'sd-basics', t: 'System design basics for interviews', r: [ { t: 'The System Design Primer (GitHub)', u: 'https://github.com/donnemartin/system-design-primer', k: 'reference' } ] },
       { id: 'open-source', t: 'One meaningful open-source contribution (docs or a small fix counts)', r: [ { t: 'GitHub Docs: Contributing to open source', u: 'https://docs.github.com/en/get-started/exploring-projects-on-github/contributing-to-open-source', k: 'docs' } ] }
     ] }
@@ -189,9 +189,9 @@ window.SITE.roadmaps.push(
     ] },
     { t: 'Reliability, quality and governance', items: [
       { id: 'data-quality', t: 'Data quality tests: nulls, uniqueness, freshness, volume', r: [ { t: 'dbt: data tests', u: 'https://docs.getdbt.com/docs/build/data-tests', k: 'docs' } ] },
-      { id: 'idempotent-pipelines', t: 'Idempotent, re-runnable pipelines and safe backfills' },
+      { id: 'idempotent-pipelines', t: 'Idempotent, re-runnable pipelines and safe backfills', r: [ { t: 'Idempotence — Wikipedia', u: 'https://en.wikipedia.org/wiki/Idempotence', k: 'wiki' } ] },
       { id: 'pii', t: 'PII handling, masking and India’s DPDP Act basics', r: [ { t: 'Digital Personal Data Protection Act, 2023 — Wikipedia', u: 'https://en.wikipedia.org/wiki/Digital_Personal_Data_Protection_Act,_2023', k: 'wiki' } ] },
-      { id: 'cost', t: 'Cost awareness: partition pruning, clustering, slot/credit usage' },
+      { id: 'cost', t: 'Cost awareness: partition pruning, clustering, slot/credit usage', r: [ { t: 'BigQuery: partitioned tables', u: 'https://cloud.google.com/bigquery/docs/partitioned-tables', k: 'docs' } ] },
       { id: 'de-project', t: 'Capstone: ingest a public dataset (e.g. data.gov.in) → lake → warehouse → dashboard, orchestrated and tested', r: [ { t: 'Open Government Data Platform India', u: 'https://data.gov.in/', k: 'gov' } ] }
     ] }
   ],
@@ -219,7 +219,7 @@ window.SITE.roadmaps.push(
       { id: 'ml-crash', t: 'Core ideas: features, labels, loss, overfitting, train/validation/test', r: [ { t: 'Google Machine Learning Crash Course', u: 'https://developers.google.com/machine-learning/crash-course', k: 'course' } ] },
       { id: 'sklearn', t: 'scikit-learn: linear/logistic regression, trees, ensembles, pipelines', r: [ { t: 'scikit-learn User Guide', u: 'https://scikit-learn.org/stable/user_guide.html', k: 'docs' } ] },
       { id: 'metrics', t: 'Evaluation: precision/recall, ROC-AUC, RMSE, calibration, leakage', r: [ { t: 'Precision and recall — Wikipedia', u: 'https://en.wikipedia.org/wiki/Precision_and_recall', k: 'wiki' } ] },
-      { id: 'feature-engineering', t: 'Feature engineering and handling imbalanced data' },
+      { id: 'feature-engineering', t: 'Feature engineering and handling imbalanced data', r: [ { t: 'Feature engineering — Wikipedia', u: 'https://en.wikipedia.org/wiki/Feature_engineering', k: 'wiki' } ] },
       { id: 'kaggle', t: 'Two end-to-end projects on real, messy data', r: [ { t: 'Kaggle', u: 'https://www.kaggle.com/', k: 'reference' } ] }
     ] },
     { t: 'Deep learning', items: [
@@ -240,8 +240,8 @@ window.SITE.roadmaps.push(
       { id: 'llm-basics', t: 'How LLMs work: tokens, context windows, sampling, fine-tuning vs prompting', r: [ { t: 'Large language model — Wikipedia', u: 'https://en.wikipedia.org/wiki/Large_language_model', k: 'wiki' } ] },
       { id: 'rag', t: 'Retrieval-augmented generation: embeddings, vector search, chunking, evaluation', r: [ { t: 'Retrieval-augmented generation — Wikipedia', u: 'https://en.wikipedia.org/wiki/Retrieval-augmented_generation', k: 'wiki' } ] },
       { id: 'llm-serving', t: 'Efficient inference: batching, quantisation, KV cache, serving engines', r: [ { t: 'vLLM documentation', u: 'https://docs.vllm.ai/', k: 'docs' } ] },
-      { id: 'evals-safety', t: 'Evaluation, guardrails, cost and privacy for LLM features' },
-      { id: 'ml-system-design', t: 'ML system design interviews: recommendations, search ranking, fraud detection' }
+      { id: 'evals-safety', t: 'Evaluation, guardrails, cost and privacy for LLM features', r: [ { t: 'OWASP Top 10 for LLM Applications', u: 'https://owasp.org/www-project-top-10-for-large-language-model-applications/', k: 'reference' } ] },
+      { id: 'ml-system-design', t: 'ML system design interviews: recommendations, search ranking, fraud detection', r: [ { t: 'Rules of Machine Learning — Google', u: 'https://developers.google.com/machine-learning/guides/rules-of-ml', k: 'docs' } ] }
     ] }
   ],
   tags: ['ml', 'mlops', 'python', 'llm'],
@@ -273,7 +273,7 @@ window.SITE.roadmaps.push(
     ] },
     { t: 'CI/CD and infrastructure as code', items: [
       { id: 'ci', t: 'CI pipelines: GitHub Actions, GitLab CI or Jenkins', r: [ { t: 'GitHub Actions documentation', u: 'https://docs.github.com/en/actions', k: 'docs' }, { t: 'Jenkins User Documentation', u: 'https://www.jenkins.io/doc/', k: 'docs' } ] },
-      { id: 'cd-strategies', t: 'Deployment strategies: rolling, blue-green, canary, feature flags' },
+      { id: 'cd-strategies', t: 'Deployment strategies: rolling, blue-green, canary, feature flags', r: [ { t: 'Kubernetes: Deployments', u: 'https://kubernetes.io/docs/concepts/workloads/controllers/deployment/', k: 'docs' } ] },
       { id: 'gitops', t: 'GitOps with Argo CD or Flux', r: [ { t: 'Argo CD documentation', u: 'https://argo-cd.readthedocs.io/en/stable/', k: 'docs' }, { t: 'OpenGitOps', u: 'https://opengitops.dev/', k: 'reference' } ] },
       { id: 'terraform', t: 'Terraform: providers, state, modules, plan/apply', r: [ { t: 'Terraform tutorials', u: 'https://developer.hashicorp.com/terraform/tutorials', k: 'course' } ] },
       { id: 'config-mgmt', t: 'Configuration management with Ansible', r: [ { t: 'Ansible documentation', u: 'https://docs.ansible.com/', k: 'docs' } ] }
@@ -282,7 +282,7 @@ window.SITE.roadmaps.push(
       { id: 'metrics', t: 'Metrics with Prometheus; the four golden signals', r: [ { t: 'Prometheus overview', u: 'https://prometheus.io/docs/introduction/overview/', k: 'docs' }, { t: 'Monitoring Distributed Systems — Google SRE book', u: 'https://sre.google/sre-book/monitoring-distributed-systems/', k: 'book' } ] },
       { id: 'dashboards', t: 'Dashboards and alerting with Grafana', r: [ { t: 'Grafana documentation', u: 'https://grafana.com/docs/grafana/latest/', k: 'docs' } ] },
       { id: 'logs-traces', t: 'Structured logs and distributed tracing (OpenTelemetry)', r: [ { t: 'OpenTelemetry docs', u: 'https://opentelemetry.io/docs/', k: 'docs' } ] },
-      { id: 'alert-hygiene', t: 'Alert on symptoms, not causes; reduce noisy pages' }
+      { id: 'alert-hygiene', t: 'Alert on symptoms, not causes; reduce noisy pages', r: [ { t: 'Monitoring Distributed Systems — Google SRE book', u: 'https://sre.google/sre-book/monitoring-distributed-systems/', k: 'book' } ] }
     ] },
     { t: 'SRE practice', items: [
       { id: 'slos', t: 'SLIs, SLOs and error budgets', r: [ { t: 'Service Level Objectives — Google SRE book', u: 'https://sre.google/sre-book/service-level-objectives/', k: 'book' } ] },
@@ -321,21 +321,21 @@ window.SITE.roadmaps.push(
     ] },
     { t: 'Automation', items: [
       { id: 'iac', t: 'Infrastructure as code with Terraform (or CloudFormation/Bicep)', r: [ { t: 'Terraform tutorials', u: 'https://developer.hashicorp.com/terraform/tutorials', k: 'course' } ] },
-      { id: 'cli-sdk', t: 'Cloud CLI and SDK scripting' },
+      { id: 'cli-sdk', t: 'Cloud CLI and SDK scripting', r: [ { t: 'AWS Command Line Interface', u: 'https://aws.amazon.com/cli/', k: 'docs' } ] },
       { id: 'containers', t: 'Containers and managed Kubernetes (EKS/AKS/GKE)', r: [ { t: 'Kubernetes documentation', u: 'https://kubernetes.io/docs/home/', k: 'docs' } ] },
       { id: 'pipelines', t: 'CI/CD pipelines that deploy infrastructure and apps', r: [ { t: 'GitHub Actions documentation', u: 'https://docs.github.com/en/actions', k: 'docs' } ] }
     ] },
     { t: 'Architecture, security and cost', items: [
       { id: 'well-architected', t: 'Well-Architected pillars: reliability, security, cost, performance, operations, sustainability', r: [ { t: 'AWS Well-Architected Framework', u: 'https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html', k: 'docs' }, { t: 'Azure Architecture Center', u: 'https://learn.microsoft.com/en-us/azure/architecture/', k: 'docs' } ] },
-      { id: 'ha-dr', t: 'High availability and disaster recovery: multi-AZ, backups, RPO/RTO' },
-      { id: 'cloud-security', t: 'Security: encryption, key management, logging, guardrails' },
+      { id: 'ha-dr', t: 'High availability and disaster recovery: multi-AZ, backups, RPO/RTO', r: [ { t: 'Disaster recovery — Wikipedia', u: 'https://en.wikipedia.org/wiki/Disaster_recovery', k: 'wiki' } ] },
+      { id: 'cloud-security', t: 'Security: encryption, key management, logging, guardrails', r: [ { t: 'AWS Well-Architected Framework', u: 'https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html', k: 'docs' } ] },
       { id: 'finops', t: 'FinOps: tagging, rightsizing, reserved/savings plans, spot', r: [ { t: 'What is FinOps? — FinOps Foundation', u: 'https://www.finops.org/introduction/what-is-finops/', k: 'reference' } ] },
-      { id: 'india-regions', t: 'Data residency and Indian regions (Mumbai, Hyderabad, Pune, Delhi etc.) for regulated workloads', d: 'RBI rules require payment system data to be stored in India — check current guidance.' }
+      { id: 'india-regions', t: 'Data residency and Indian regions (Mumbai, Hyderabad, Pune, Delhi etc.) for regulated workloads', d: 'RBI rules require payment system data to be stored in India — check current guidance.', r: [ { t: 'Reserve Bank of India', u: 'https://www.rbi.org.in/', k: 'gov' } ] }
     ] },
     { t: 'Prove it', items: [
       { id: 'associate-cert', t: 'Associate-level certification (Solutions Architect / AZ-104 / ACE)', r: [ { t: 'Google Cloud certification', u: 'https://cloud.google.com/learn/certification', k: 'official' } ] },
-      { id: 'project-3tier', t: 'Project: a three-tier app in Terraform with autoscaling, private subnets and monitoring' },
-      { id: 'project-serverless', t: 'Project: an event-driven serverless pipeline with alarms and cost estimate' },
+      { id: 'project-3tier', t: 'Project: a three-tier app in Terraform with autoscaling, private subnets and monitoring', r: [ { t: 'Terraform tutorials', u: 'https://developer.hashicorp.com/terraform/tutorials', k: 'course' } ] },
+      { id: 'project-serverless', t: 'Project: an event-driven serverless pipeline with alarms and cost estimate', r: [ { t: 'AWS Lambda documentation', u: 'https://docs.aws.amazon.com/lambda/', k: 'docs' } ] },
       { id: 'architecture-diagrams', t: 'Draw and explain architecture diagrams confidently in interviews', r: [ { t: 'Google Cloud Architecture Center', u: 'https://cloud.google.com/architecture', k: 'docs' } ] }
     ] }
   ],
@@ -362,9 +362,9 @@ window.SITE.roadmaps.push(
     { t: 'Modern UI', items: [
       { id: 'compose', t: 'Jetpack Compose: composables, state, recomposition, theming', r: [ { t: 'Jetpack Compose', u: 'https://developer.android.com/jetpack/compose', k: 'docs' } ] },
       { id: 'navigation', t: 'Navigation between screens', r: [ { t: 'Navigation — Android Developers', u: 'https://developer.android.com/guide/navigation', k: 'docs' } ] },
-      { id: 'lists-images', t: 'Lazy lists, image loading, paging' },
-      { id: 'a11y-i18n', t: 'Accessibility and localisation (Hindi and regional languages, RTL support)' },
-      { id: 'views-legacy', t: 'Enough XML Views to maintain older codebases' }
+      { id: 'lists-images', t: 'Lazy lists, image loading, paging', r: [ { t: 'Lists and grids in Compose', u: 'https://developer.android.com/jetpack/compose/lists', k: 'docs' } ] },
+      { id: 'a11y-i18n', t: 'Accessibility and localisation (Hindi and regional languages, RTL support)', r: [ { t: 'Localize your app', u: 'https://developer.android.com/guide/topics/resources/localization', k: 'docs' } ] },
+      { id: 'views-legacy', t: 'Enough XML Views to maintain older codebases', r: [ { t: 'Android Developers', u: 'https://developer.android.com/', k: 'docs' } ] }
     ] },
     { t: 'Architecture and data', items: [
       { id: 'architecture', t: 'Recommended architecture: UI layer, ViewModel, repositories, unidirectional data flow', r: [ { t: 'Guide to app architecture', u: 'https://developer.android.com/topic/architecture', k: 'docs' } ] },
@@ -383,9 +383,9 @@ window.SITE.roadmaps.push(
     { t: 'Shipping', items: [
       { id: 'app-bundle', t: 'Release builds, signing and Android App Bundles', r: [ { t: 'About Android App Bundles', u: 'https://developer.android.com/guide/app-bundle', k: 'docs' } ] },
       { id: 'play-console', t: 'Publish on Google Play: listings, staged rollouts, policies', r: [ { t: 'Play Console Help', u: 'https://support.google.com/googleplay/android-developer/', k: 'docs' } ] },
-      { id: 'ci-mobile', t: 'CI for mobile: build, test, distribute internal builds' },
-      { id: 'portfolio-app', t: 'Portfolio: one published app with real users, or a polished open-source app' },
-      { id: 'mobile-sd', t: 'Mobile system design: offline sync, image caching, chat app client, pagination' }
+      { id: 'ci-mobile', t: 'CI for mobile: build, test, distribute internal builds', r: [ { t: 'GitHub Actions documentation', u: 'https://docs.github.com/en/actions', k: 'docs' } ] },
+      { id: 'portfolio-app', t: 'Portfolio: one published app with real users, or a polished open-source app', r: [ { t: 'Play Console Help', u: 'https://support.google.com/googleplay/android-developer/', k: 'docs' } ] },
+      { id: 'mobile-sd', t: 'Mobile system design: offline sync, image caching, chat app client, pagination', r: [ { t: 'Guide to app architecture', u: 'https://developer.android.com/topic/architecture', k: 'docs' } ] }
     ] }
   ],
   tags: ['android', 'kotlin', 'mobile', 'compose'],
@@ -403,8 +403,8 @@ window.SITE.roadmaps.push(
   stages: [
     { t: 'Testing fundamentals', items: [
       { id: 'testing-basics', t: 'Levels and types: unit, integration, system, acceptance; functional vs non-functional', r: [ { t: 'Software testing — Wikipedia', u: 'https://en.wikipedia.org/wiki/Software_testing', k: 'wiki' } ] },
-      { id: 'test-design', t: 'Test design: equivalence classes, boundary values, decision tables, exploratory testing' },
-      { id: 'bug-reports', t: 'Writing clear bug reports: steps, expected vs actual, evidence, severity vs priority' },
+      { id: 'test-design', t: 'Test design: equivalence classes, boundary values, decision tables, exploratory testing', r: [ { t: 'Boundary-value analysis — Wikipedia', u: 'https://en.wikipedia.org/wiki/Boundary-value_analysis', k: 'wiki' } ] },
+      { id: 'bug-reports', t: 'Writing clear bug reports: steps, expected vs actual, evidence, severity vs priority', r: [ { t: 'Bug tracking system — Wikipedia', u: 'https://en.wikipedia.org/wiki/Bug_tracking_system', k: 'wiki' } ] },
       { id: 'istqb', t: 'Optional: ISTQB Foundation syllabus as a vocabulary map', r: [ { t: 'ISTQB', u: 'https://istqb.org/', k: 'official' } ] },
       { id: 'test-pyramid', t: 'The test pyramid and where automation pays off', r: [ { t: 'Test Pyramid — martinfowler.com', u: 'https://martinfowler.com/bliki/TestPyramid.html', k: 'blog' } ] }
     ] },
@@ -412,14 +412,14 @@ window.SITE.roadmaps.push(
       { id: 'language', t: 'Java or Python (or TypeScript) to an intermediate level', r: [ { t: 'Learn Java — dev.java', u: 'https://dev.java/learn/', k: 'docs' }, { t: 'The Python Tutorial', u: 'https://docs.python.org/3/tutorial/', k: 'docs' } ] },
       { id: 'unit-frameworks', t: 'Test frameworks: JUnit 5 / TestNG / pytest', r: [ { t: 'JUnit 5 User Guide', u: 'https://junit.org/junit5/docs/current/user-guide/', k: 'docs' }, { t: 'TestNG', u: 'https://testng.org/', k: 'docs' } ] },
       { id: 'git-sql', t: 'Git, SQL for test data checks, basic Linux', r: [ { t: 'SQLBolt', u: 'https://sqlbolt.com/', k: 'course' } ] },
-      { id: 'dsa-light', t: 'Core DSA — SDET interviews usually include a coding round' }
+      { id: 'dsa-light', t: 'Core DSA — SDET interviews usually include a coding round', r: [ { t: 'Big O notation — Wikipedia', u: 'https://en.wikipedia.org/wiki/Big_O_notation', k: 'wiki' } ] }
     ] },
     { t: 'Automation', items: [
       { id: 'ui-automation', t: 'UI automation: Playwright or Selenium WebDriver; locators, waits, page objects', r: [ { t: 'Playwright: Getting started', u: 'https://playwright.dev/docs/intro', k: 'docs' }, { t: 'Selenium documentation', u: 'https://www.selenium.dev/documentation/', k: 'docs' } ] },
       { id: 'api-testing', t: 'API testing: Postman, REST Assured, contract tests', r: [ { t: 'Postman Learning Center', u: 'https://learning.postman.com/', k: 'docs' }, { t: 'REST Assured', u: 'https://rest-assured.io/', k: 'docs' } ] },
       { id: 'bdd', t: 'BDD with Cucumber/Gherkin (when the team actually uses it)', r: [ { t: 'Cucumber documentation', u: 'https://cucumber.io/docs/', k: 'docs' } ] },
-      { id: 'framework-design', t: 'Design a maintainable framework: config, test data, reporting, parallel runs' },
-      { id: 'flaky-tests', t: 'Diagnose and fix flaky tests' }
+      { id: 'framework-design', t: 'Design a maintainable framework: config, test data, reporting, parallel runs', r: [ { t: 'Playwright: Page object models', u: 'https://playwright.dev/docs/pom', k: 'docs' } ] },
+      { id: 'flaky-tests', t: 'Diagnose and fix flaky tests', r: [ { t: 'Playwright: Retries', u: 'https://playwright.dev/docs/test-retries', k: 'docs' } ] }
     ] },
     { t: 'CI and non-functional testing', items: [
       { id: 'ci', t: 'Run suites in CI on every pull request; test reports and artefacts', r: [ { t: 'GitHub Actions documentation', u: 'https://docs.github.com/en/actions', k: 'docs' }, { t: 'Jenkins User Documentation', u: 'https://www.jenkins.io/doc/', k: 'docs' } ] },
@@ -429,8 +429,8 @@ window.SITE.roadmaps.push(
     ] },
     { t: 'Mobile and senior SDET', items: [
       { id: 'mobile', t: 'Mobile automation with Appium or Espresso', r: [ { t: 'Appium documentation', u: 'https://appium.io/docs/en/latest/', k: 'docs' }, { t: 'Test apps on Android', u: 'https://developer.android.com/training/testing', k: 'docs' } ] },
-      { id: 'test-strategy', t: 'Own a test strategy for a feature: risks, scope, environments, exit criteria' },
-      { id: 'testing-in-prod', t: 'Shift-right: canaries, synthetic monitoring, feature flags' },
+      { id: 'test-strategy', t: 'Own a test strategy for a feature: risks, scope, environments, exit criteria', r: [ { t: 'Test strategy — Wikipedia', u: 'https://en.wikipedia.org/wiki/Test_strategy', k: 'wiki' } ] },
+      { id: 'testing-in-prod', t: 'Shift-right: canaries, synthetic monitoring, feature flags', r: [ { t: 'Feature toggle — Wikipedia', u: 'https://en.wikipedia.org/wiki/Feature_toggle', k: 'wiki' } ] },
       { id: 'quality-metrics', t: 'Quality metrics that matter: escaped defects, change failure rate, test time', r: [ { t: 'DORA', u: 'https://dora.dev/', k: 'reference' } ] }
     ] }
   ],
@@ -450,16 +450,16 @@ window.SITE.roadmaps.push(
     { t: 'Before the switch: tech lead', d: 'Most Indian companies expect 6–10+ years of experience and a tech-lead stint before an EM role.', items: [
       { id: 'decide', t: 'Decide honestly: manager track or senior/staff IC track?', d: 'Both can pay similarly at good companies. Managers trade coding time for people work.', r: [ { t: 'StaffEng', u: 'https://staffeng.com/', k: 'reference' } ] },
       { id: 'design-reviews', t: 'Lead design reviews and write decision records', r: [ { t: 'Architectural Decision Records', u: 'https://adr.github.io/', k: 'reference' } ] },
-      { id: 'mentoring', t: 'Mentor 1–2 juniors with regular check-ins' },
-      { id: 'project-lead', t: 'Lead a multi-person project end to end: scope, plan, risks, launch' }
+      { id: 'mentoring', t: 'Mentor 1–2 juniors with regular check-ins', r: [ { t: 'Mentorship — Wikipedia', u: 'https://en.wikipedia.org/wiki/Mentorship', k: 'wiki' } ] },
+      { id: 'project-lead', t: 'Lead a multi-person project end to end: scope, plan, risks, launch', r: [ { t: 'Project management — Wikipedia', u: 'https://en.wikipedia.org/wiki/Project_management', k: 'wiki' } ] }
     ] },
     { t: 'People management', items: [
-      { id: 'one-on-ones', t: 'Weekly or fortnightly 1:1s that are about the report, not status updates' },
-      { id: 'feedback', t: 'Give specific, timely feedback — both positive and corrective' },
+      { id: 'one-on-ones', t: 'Weekly or fortnightly 1:1s that are about the report, not status updates', r: [ { t: 'Psychological safety — Wikipedia', u: 'https://en.wikipedia.org/wiki/Psychological_safety', k: 'wiki' } ] },
+      { id: 'feedback', t: 'Give specific, timely feedback — both positive and corrective', r: [ { t: 'Feedback — Wikipedia', u: 'https://en.wikipedia.org/wiki/Feedback', k: 'wiki' } ] },
       { id: 'situational', t: 'Adapt your style to each person’s skill and will', r: [ { t: 'Situational leadership theory — Wikipedia', u: 'https://en.wikipedia.org/wiki/Situational_leadership_theory', k: 'wiki' } ] },
       { id: 'psych-safety', t: 'Build psychological safety', r: [ { t: 'Psychological safety — Wikipedia', u: 'https://en.wikipedia.org/wiki/Psychological_safety', k: 'wiki' } ] },
       { id: 'performance', t: 'Performance reviews, growth plans and handling under-performance fairly', r: [ { t: 'Performance appraisal — Wikipedia', u: 'https://en.wikipedia.org/wiki/Performance_appraisal', k: 'wiki' } ] },
-      { id: 'career-ladders', t: 'Use the career ladder to make promotions transparent' }
+      { id: 'career-ladders', t: 'Use the career ladder to make promotions transparent', r: [ { t: 'Promotion (rank) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Promotion_(rank)', k: 'wiki' } ] }
     ] },
     { t: 'Delivery and process', items: [
       { id: 'agile', t: 'Agile and Scrum basics — and when to bend them', r: [ { t: 'The Scrum Guide', u: 'https://scrumguides.org/', k: 'reference' }, { t: 'Agile Manifesto', u: 'https://agilemanifesto.org/', k: 'reference' } ] },
@@ -471,14 +471,14 @@ window.SITE.roadmaps.push(
     ] },
     { t: 'Hiring and team building', items: [
       { id: 'hiring', t: 'Write job descriptions and structured interview loops with rubrics', r: [ { t: 'Structured interview — Wikipedia', u: 'https://en.wikipedia.org/wiki/Structured_interview', k: 'wiki' } ] },
-      { id: 'onboarding', t: 'Onboarding plans that get new joiners productive in weeks, not months' },
+      { id: 'onboarding', t: 'Onboarding plans that get new joiners productive in weeks, not months', r: [ { t: 'Onboarding — Wikipedia', u: 'https://en.wikipedia.org/wiki/Onboarding', k: 'wiki' } ] },
       { id: 'team-design', t: 'Team design: team topologies, cognitive load, Conway’s law', r: [ { t: 'Team Topologies', u: 'https://teamtopologies.com/', k: 'reference' }, { t: 'Conway’s law — Wikipedia', u: 'https://en.wikipedia.org/wiki/Conway%27s_law', k: 'wiki' } ] },
       { id: 'team-stages', t: 'Understand how teams form and mature', r: [ { t: 'Tuckman’s stages of group development — Wikipedia', u: 'https://en.wikipedia.org/wiki/Tuckman%27s_stages_of_group_development', k: 'wiki' } ] }
     ] },
     { t: 'Organisational skills', items: [
-      { id: 'stakeholders', t: 'Stakeholder management with product, design, business and leadership' },
-      { id: 'communication', t: 'Written communication: status updates, proposals, escalation emails' },
-      { id: 'budget-headcount', t: 'Headcount planning, budgets and vendor/contractor management' },
+      { id: 'stakeholders', t: 'Stakeholder management with product, design, business and leadership', r: [ { t: 'Stakeholder management — Wikipedia', u: 'https://en.wikipedia.org/wiki/Stakeholder_management', k: 'wiki' } ] },
+      { id: 'communication', t: 'Written communication: status updates, proposals, escalation emails', r: [ { t: 'Technical writing — Wikipedia', u: 'https://en.wikipedia.org/wiki/Technical_writing', k: 'wiki' } ] },
+      { id: 'budget-headcount', t: 'Headcount planning, budgets and vendor/contractor management', r: [ { t: 'Workforce planning — Wikipedia', u: 'https://en.wikipedia.org/wiki/Workforce_planning', k: 'wiki' } ] },
       { id: 'india-hr-basics', t: 'India HR basics: notice periods, appraisal cycles, attrition, POSH compliance', r: [ { t: 'Sexual Harassment of Women at Workplace Act, 2013 — Wikipedia', u: 'https://en.wikipedia.org/wiki/Sexual_Harassment_of_Women_at_Workplace_(Prevention,_Prohibition_and_Redressal)_Act,_2013', k: 'wiki' } ] },
       { id: 'em-reading', t: 'Read widely: engineering leadership writing', r: [ { t: 'Irrational Exuberance — Will Larson', u: 'https://lethain.com/', k: 'blog' } ] }
     ] }

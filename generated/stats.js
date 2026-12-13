@@ -3,10 +3,10 @@ window.SITE_STATS = {
  "markets": {
   "entries": 403,
   "scored": 255,
-  "checked": 0,
-  "medium": 0,
-  "pending": 255,
-  "logs": 0,
+  "checked": 14,
+  "medium": 31,
+  "pending": 210,
+  "logs": 1,
   "byCollection": {
    "cases": {
     "label": "Scams & Crises",
@@ -51,9 +51,9 @@ window.SITE_STATS = {
    "people": {
     "label": "People",
     "entries": 45,
-    "checked": 0,
-    "medium": 0,
-    "pending": 45,
+    "checked": 14,
+    "medium": 31,
+    "pending": 0,
     "scored": true
    },
    "timeline": {
@@ -65,7 +65,7 @@ window.SITE_STATS = {
     "scored": true
    }
   },
-  "pct": 0
+  "pct": 17.6
  },
  "explore": {
   "entries": 112,
@@ -181,11 +181,11 @@ window.SITE_STATS = {
   "pct": 0
  },
  "career": {
-  "entries": 170,
-  "scored": 170,
+  "entries": 191,
+  "scored": 191,
   "checked": 0,
   "medium": 0,
-  "pending": 170,
+  "pending": 191,
   "logs": 0,
   "byCollection": {
    "checklists": {
@@ -206,10 +206,10 @@ window.SITE_STATS = {
    },
    "questions": {
     "label": "Question bank",
-    "entries": 109,
+    "entries": 130,
     "checked": 0,
     "medium": 0,
-    "pending": 109,
+    "pending": 130,
     "scored": true
    },
    "roadmaps": {

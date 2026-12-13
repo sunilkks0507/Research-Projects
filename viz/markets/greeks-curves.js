@@ -103,10 +103,11 @@
           U.text(svg, L + 80, 11, 'Put', { 'font-size': 9.5, fill: U.color('fg') });
         }
         var o = bs(st.S, st.K, st.v / 100, st.d, st.r / 100);
-        out.textContent = 'At spot ₹' + U.fmt(st.S, 0) + ', strike ₹' + U.fmt(st.K, 0) + ', ' + st.d + ' days:\n' +
-          'Call: ' + rs(o.c) + ' · delta ' + sg(o.dc) + ' · theta ' + rs(o.tc) + '/day\n' +
-          'Put:  ' + rs(o.p) + ' · delta ' + sg(o.dp) + ' · theta ' + rs(o.tp) + '/day\n' +
-          'Both: gamma ' + o.g.toFixed(5) + ' · vega ' + rs(o.vg) + ' per 1% vol' +
+        out.textContent = 'Spot ₹' + U.fmt(st.S, 0) + ' · strike ₹' + U.fmt(st.K, 0) + ' · ' + st.d + ' days\n' +
+          'Price: call ' + rs(o.c) + ' · put ' + rs(o.p) + '\n' +
+          'Delta: call ' + sg(o.dc) + ' · put ' + sg(o.dp) + '\n' +
+          'Theta/day: call ' + rs(o.tc) + ' · put ' + rs(o.tp) + '\n' +
+          'Gamma ' + o.g.toFixed(5) + ' · vega ' + rs(o.vg) + ' per 1% vol (same for both)' +
           (st.d === 0 ? '\nAt expiry an option is worth only its intrinsic value.' : '');
       }
       draw();

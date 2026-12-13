@@ -61,13 +61,13 @@
           { y: Y(l), s: 'Low ₹' + U.fmt(l, 1) }
         ];
         var ly = labs.map(function (a) { return a.y; }), i;
-        for (i = 1; i < ly.length; i++) if (ly[i] < ly[i - 1] + 11) ly[i] = ly[i - 1] + 11;
+        for (i = 1; i < ly.length; i++) if (ly[i] < ly[i - 1] + 12) ly[i] = ly[i - 1] + 12;
         var over = ly[ly.length - 1] - 230;
         if (over > 0) for (i = 0; i < ly.length; i++) ly[i] -= over;
-        for (i = ly.length - 2; i >= 0; i--) if (ly[i] > ly[i + 1] - 11) ly[i] = ly[i + 1] - 11;
+        for (i = ly.length - 2; i >= 0; i--) if (ly[i] > ly[i + 1] - 12) ly[i] = ly[i + 1] - 12;
         labs.forEach(function (a, j) {
           U.svg('line', { x1: cx + 17, x2: cx + 30, y1: a.y, y2: ly[j], stroke: ln, 'stroke-width': 0.8 }, svg);
-          U.text(svg, cx + 32, ly[j] + 3.5, a.s, { 'font-size': 9, fill: a.m ? mu : fg, 'font-style': a.m ? 'italic' : null });
+          U.text(svg, cx + 32, ly[j] + 3.5, a.s, { 'font-size': 9.5, fill: a.m ? mu : fg, 'font-style': a.m ? 'italic' : null });
         });
         // pattern panel
         var px = 236, pw = W - px - 4, p = PATTERNS[st.pat];

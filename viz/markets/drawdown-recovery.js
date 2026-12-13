@@ -34,8 +34,8 @@
         U.svg('line', { x1: X(st.l), x2: X(st.l), y1: Y(0), y2: Y(g), stroke: U.color('c3'), 'stroke-dasharray': '3 3' }, svg);
         U.svg('line', { x1: L, x2: X(st.l), y1: Y(g), y2: Y(g), stroke: U.color('c3'), 'stroke-dasharray': '3 3' }, svg);
         U.svg('circle', { cx: X(st.l), cy: Y(g), r: 5, fill: U.color('c3'), stroke: U.color('bg2'), 'stroke-width': 1.5 }, svg);
-        var right = X(st.l) > L + 110;
-        U.text(svg, X(st.l) + (right ? -8 : 8), Y(g) + (Y(g) < T + 24 ? 14 : -8), '−' + st.l + '% → +' + U.fmt(g, 1) + '%', { 'text-anchor': right ? 'end' : 'start', 'font-size': 10, 'font-weight': 700, fill: fg });
+        var right = X(st.l) > L + 85;
+        U.text(svg, X(st.l) + (right ? -8 : 8), Y(g) + (Y(g) < T + 24 ? 14 : right ? -8 : -12), '−' + st.l + '% → +' + U.fmt(g, 1) + '%', { 'text-anchor': right ? 'end' : 'start', 'font-size': 10, 'font-weight': 700, fill: fg });
         // example equity path
         var t2 = 246, b2 = 306, start = 100000, low = start * (1 - st.l / 100);
         var EY = U.scale(0, start * 1.05, b2, t2), x0 = L, xm = L + (W - R - L) * 0.4, x1 = W - R - 4;

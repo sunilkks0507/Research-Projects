@@ -5,6 +5,7 @@ window.SITE_FILES = {
   "data/markets/concepts-1.js",
   "data/markets/concepts-2.js",
   "data/markets/institutions-1.js",
+  "data/markets/institutions-2.js",
   "data/markets/people-1.js",
   "data/markets/people-2.js",
   "data/markets/timeline-1.js",

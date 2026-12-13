@@ -62,8 +62,8 @@
         ACT.forEach(function (a, i) {
           var on = s[3].indexOf(i) >= 0;
           U.svg('rect', { x: bx(i), y: by, width: bw, height: bh, rx: 7, fill: on ? ac : U.color('bg2'), 'fill-opacity': on ? 0.18 : 1, stroke: on ? ac : ln, 'stroke-width': on ? 2 : 1 }, svg);
-          U.text(svg, bx(i) + bw / 2, by + 14, a[0], { 'text-anchor': 'middle', 'font-size': 9.5, fill: fg, 'font-weight': on ? 700 : 400 });
-          U.text(svg, bx(i) + bw / 2, by + 26, a[1], { 'text-anchor': 'middle', 'font-size': 9, fill: on ? fg : mu });
+          U.text(svg, bx(i) + bw / 2, by + 14, a[0], { 'text-anchor': 'middle', 'font-size': 10.5, fill: fg, 'font-weight': on ? 700 : 400 });
+          U.text(svg, bx(i) + bw / 2, by + 26, a[1], { 'text-anchor': 'middle', 'font-size': 9.5, fill: on ? fg : mu });
         });
         // arrows: left→right above the boxes, right→left below
         s[4].forEach(function (a, k) {
@@ -74,7 +74,7 @@
           var d = 'M' + x1 + ',' + y + ' Q' + (x1 + x2) / 2 + ',' + (y + hgt * 2) + ' ' + x2 + ',' + y;
           U.svg('path', { d: d, fill: 'none', stroke: ac, 'stroke-width': 2, 'marker-end': 'url(#' + uid + 'm)' }, svg);
           var lx = (x1 + x2) / 2, ly = y + hgt + (fwd ? -4 : 12);
-          U.text(svg, lx, ly, a[2], { 'text-anchor': 'middle', 'font-size': 9.5, 'font-weight': 600, fill: fg });
+          U.text(svg, lx, ly, a[2], { 'text-anchor': 'middle', 'font-size': 10.5, 'font-weight': 600, fill: fg });
           if (!U.reducedMotion()) {
             var dot = U.svg('circle', { r: 4, fill: U.color('c2') }, svg);
             var am = U.svg('animateMotion', { dur: '1.4s', begin: 'indefinite', fill: 'freeze', path: d }, dot);

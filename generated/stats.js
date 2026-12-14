@@ -98,9 +98,9 @@ window.SITE_STATS = {
   "entries": 160,
   "scored": 20,
   "checked": 0,
-  "medium": 14,
-  "pending": 6,
-  "logs": 2,
+  "medium": 15,
+  "pending": 5,
+  "logs": 3,
   "byCollection": {
    "glossary": {
     "label": "Glossary",
@@ -114,12 +114,12 @@ window.SITE_STATS = {
     "label": "Topics",
     "entries": 20,
     "checked": 0,
-    "medium": 14,
-    "pending": 6,
+    "medium": 15,
+    "pending": 5,
     "scored": true
    }
   },
-  "pct": 70
+  "pct": 75
  },
  "computing": {
   "entries": 403,

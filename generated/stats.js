@@ -6,7 +6,7 @@ window.SITE_STATS = {
   "checked": 85,
   "medium": 94,
   "pending": 76,
-  "logs": 8,
+  "logs": 9,
   "byCollection": {
    "cases": {
     "label": "Scams & Crises",

@@ -124,17 +124,17 @@ window.SITE_STATS = {
  "computing": {
   "entries": 403,
   "scored": 253,
-  "checked": 161,
-  "medium": 72,
-  "pending": 20,
-  "logs": 10,
+  "checked": 169,
+  "medium": 84,
+  "pending": 0,
+  "logs": 11,
   "byCollection": {
    "concepts": {
     "label": "Concepts",
     "entries": 60,
-    "checked": 12,
-    "medium": 28,
-    "pending": 20,
+    "checked": 20,
+    "medium": 40,
+    "pending": 0,
     "scored": true
    },
    "glossary": {
@@ -178,15 +178,15 @@ window.SITE_STATS = {
     "scored": true
    }
   },
-  "pct": 92.1
+  "pct": 100
  },
  "career": {
   "entries": 275,
   "scored": 275,
-  "checked": 50,
-  "medium": 50,
+  "checked": 49,
+  "medium": 51,
   "pending": 175,
-  "logs": 5,
+  "logs": 6,
   "byCollection": {
    "checklists": {
     "label": "Checklists",
@@ -207,8 +207,8 @@ window.SITE_STATS = {
    "questions": {
     "label": "Question bank",
     "entries": 214,
-    "checked": 24,
-    "medium": 15,
+    "checked": 23,
+    "medium": 16,
     "pending": 175,
     "scored": true
    },

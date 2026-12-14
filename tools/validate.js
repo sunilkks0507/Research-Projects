@@ -50,6 +50,7 @@ function checkField(where, type, v, ctx) {
   if (t === 'text') { if (!isText(v)) err(where, 'must be a non-empty string or array of strings'); return; }
   if (t === 'string[]') { if (!Array.isArray(v) || !v.every(x => typeof x === 'string' && x.trim())) err(where, 'must be an array of non-empty strings'); return; }
   if (t === 'url') { checkUrl(where, v); return; }
+  if (t === 'bool') { if (typeof v !== 'boolean') err(where, 'must be true or false'); return; }
   if (t === 'month') { if (!MONTH_RE.test(v)) err(where, 'must be YYYY-MM'); return; }
   if (t === 'months') { if (!Array.isArray(v) || !v.length || !v.every(m => Number.isInteger(m) && m >= 1 && m <= 12)) err(where, 'must be array of months 1-12'); return; }
   if (t.startsWith('enum:')) { const opts = t.slice(5).split('|'); if (!opts.includes(v)) err(where, 'must be one of ' + opts.join('|') + ', got ' + JSON.stringify(v)); return; }

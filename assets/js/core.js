@@ -165,19 +165,23 @@
 
   /* ---------- badges & sources ---------- */
   E.status = function (e) { return e.confidence === 'medium' ? 'medium' : e.checked ? 'checked' : 'pending'; };
+  var UNVERIFIED = ' <span class="badge bad" title="This link could not be confirmed during fact-checking">unverified link</span>';
   E.badge = function (e, col) {
     if (col && col.factcheck === false && !e.checked) return '';
+    return badgeOf(e) + (e.unverified && e.url ? UNVERIFIED : '');
+  };
+  function badgeOf(e) {
     var s = E.status(e);
     if (s === 'medium') return '<span class="badge medium" title="Fact-checked: some specifics could not be confirmed and were softened">~ partly verified' + (e.checked ? ' ' + esc(e.checked) : '') + '</span>';
     if (s === 'checked') return '<span class="badge ok" title="Main claims and at least one source confirmed">✓ fact-checked ' + esc(e.checked) + '</span>';
     return '<span class="badge pending" title="Not yet through the fact-check process">○ not yet checked</span>';
-  };
+  }
   E.sourceList = function (list, heading) {
     if (!list || !list.length) return '';
     return '<section class="sources" aria-label="' + esc(heading || 'Sources') + '"><h2 class="small">' + esc(heading || 'Sources') + '</h2><ol>' +
       list.map(function (s) {
         return '<li>' + extLink(s.u, esc(s.t)) + ' <span class="k">' + esc(s.k || '') + '</span>' +
-          (s.unverified ? ' <span class="badge bad" title="This link could not be confirmed during fact-checking">unverified link</span>' : '') +
+          (s.unverified ? UNVERIFIED : '') +
           (s.note ? ' <span class="small muted">— ' + esc(s.note) + '</span>' : '') + '</li>';
       }).join('') + '</ol></section>';
   };

@@ -33,7 +33,7 @@
           cases: { label: 'Scams & Crises', view: 'cards', fields: { year: 'int', amount: 'string?', summary: 'string', body: 'text', outcome: 'string?', lessons: 'string[]?' } },
           concepts: { label: 'Concepts', view: 'concepts', fields: { category: 'enum:basics|instruments|derivatives|greeks|technical|risk|regulation|market-structure', summary: 'string', body: 'text', viz: 'viz?', formula: 'string?', example: 'text?' } },
           glossary: { label: 'Glossary', view: 'glossary', factcheck: false, sourcesOptional: true, fields: { def: 'string' } },
-          learnmore: { label: 'Learn more', view: 'links', sourcesOptional: true, fields: { url: 'url', kind: 'enum:book|course|website|video|paper|official|podcast', summary: 'string' } }
+          learnmore: { label: 'Learn more', view: 'links', sourcesOptional: true, fields: { url: 'url', kind: 'enum:book|course|website|video|paper|official|podcast', summary: 'string', unverified: 'bool?' } }
         }
       },
       explore: {
@@ -81,7 +81,7 @@
           orgs: { label: 'Organisations', view: 'cards', fields: { type: 'enum:standards|company|lab|government|nonprofit|university|project', founded: 'string?', hq: 'string?', website: 'url?', summary: 'string', body: 'text?' } },
           concepts: { label: 'Concepts', view: 'concepts', fields: { category: 'enum:networking|os|databases|cloud|security|distributed|web|hardware|programming', summary: 'string', body: 'text', viz: 'viz?', formula: 'string?', example: 'text?' } },
           glossary: { label: 'Glossary', view: 'glossary', factcheck: false, sourcesOptional: true, fields: { def: 'string' } },
-          learnmore: { label: 'Learn more', view: 'links', sourcesOptional: true, fields: { url: 'url', kind: 'enum:book|course|website|video|paper|official|podcast', summary: 'string' } }
+          learnmore: { label: 'Learn more', view: 'links', sourcesOptional: true, fields: { url: 'url', kind: 'enum:book|course|website|video|paper|official|podcast', summary: 'string', unverified: 'bool?' } }
         }
       },
       career: {

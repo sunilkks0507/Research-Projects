@@ -17,7 +17,8 @@ window.SITE.learnmore.push(
   summary: 'The starter module: why invest, the market intermediaries, IPOs, the clearing and settlement process, corporate actions and how indices work.',
   tags: ['india', 'beginner'],
   confidence: 'medium',
-  checked: '2026-12'
+  checked: '2026-12',
+  unverified: true
 },
 {
   id: 'lm-varsity-technical-analysis',
@@ -27,7 +28,8 @@ window.SITE.learnmore.push(
   summary: 'Candlestick patterns, support and resistance, volume, moving averages, indicators and Dow theory, with Indian chart examples.',
   tags: ['india', 'technical-analysis', 'candlesticks'],
   confidence: 'medium',
-  checked: '2026-12'
+  checked: '2026-12',
+  unverified: true
 },
 {
   id: 'lm-varsity-fundamental-analysis',
@@ -37,7 +39,8 @@ window.SITE.learnmore.push(
   summary: 'Reading annual reports, the profit and loss statement, balance sheet and cash flow, financial ratios and a basic DCF valuation.',
   tags: ['india', 'fundamentals'],
   confidence: 'medium',
-  checked: '2026-12'
+  checked: '2026-12',
+  unverified: true
 },
 {
   id: 'lm-varsity-futures',
@@ -47,7 +50,8 @@ window.SITE.learnmore.push(
   summary: 'How futures work in India: margins, mark-to-market, leverage, open interest, futures pricing and hedging with index futures.',
   tags: ['india', 'futures', 'derivatives'],
   confidence: 'medium',
-  checked: '2026-12'
+  checked: '2026-12',
+  unverified: true
 },
 {
   id: 'lm-varsity-option-theory',
@@ -57,7 +61,8 @@ window.SITE.learnmore.push(
   summary: 'Calls, puts, moneyness, the option Greeks, volatility and the Black–Scholes calculator, explained with NIFTY examples.',
   tags: ['india', 'options', 'greeks'],
   confidence: 'medium',
-  checked: '2026-12'
+  checked: '2026-12',
+  unverified: true
 },
 {
   id: 'lm-varsity-option-strategies',
@@ -67,7 +72,8 @@ window.SITE.learnmore.push(
   summary: 'Spreads, straddles, strangles, iron condors and other multi-leg strategies, with payoff tables and the conditions each one suits.',
   tags: ['india', 'options', 'strategies'],
   confidence: 'medium',
-  checked: '2026-12'
+  checked: '2026-12',
+  unverified: true
 },
 {
   id: 'lm-nism',
@@ -86,7 +92,8 @@ window.SITE.learnmore.push(
   summary: 'The National Stock Exchange’s education arm (now named NAL Academy Limited), offering NCFM certification modules and courses on capital markets and derivatives. Its pages now sit on nseindia.com/learn; check the official site for current details.',
   tags: ['india', 'certification', 'nse'],
   confidence: 'medium',
-  checked: '2026-12'
+  checked: '2026-12',
+  unverified: true
 },
 {
   id: 'lm-options-industry-council',
@@ -105,7 +112,8 @@ window.SITE.learnmore.push(
   summary: 'The home of the original volatility index whose methodology India VIX adapts; useful for understanding how option prices become a “fear gauge”.',
   tags: ['volatility', 'options'],
   confidence: 'medium',
-  checked: '2026-12'
+  checked: '2026-12',
+  unverified: true
 },
 {
   id: 'lm-sebi-investor',
@@ -115,7 +123,8 @@ window.SITE.learnmore.push(
   summary: 'SEBI’s investor-education portal: plain-language guides on securities markets, mutual funds, derivatives risk, KYC and how to avoid frauds, in several Indian languages.',
   tags: ['india', 'sebi', 'beginner'],
   confidence: 'medium',
-  checked: '2026-12'
+  checked: '2026-12',
+  unverified: true
 },
 {
   id: 'lm-sebi',
@@ -134,7 +143,8 @@ window.SITE.learnmore.push(
   summary: 'SEBI’s online grievance system for complaints against brokers, listed companies, mutual funds and other intermediaries. Know where it is before you need it.',
   tags: ['india', 'sebi', 'investor-protection'],
   confidence: 'medium',
-  checked: '2026-12'
+  checked: '2026-12',
+  unverified: true
 },
 {
   id: 'lm-nse',
@@ -153,7 +163,8 @@ window.SITE.learnmore.push(
   summary: 'BSE’s site for Sensex data, corporate announcements and filings by listed companies, and investor-awareness resources.',
   tags: ['india', 'bse', 'data'],
   confidence: 'medium',
-  checked: '2026-12'
+  checked: '2026-12',
+  unverified: true
 },
 {
   id: 'lm-nsdl',
@@ -163,7 +174,8 @@ window.SITE.learnmore.push(
   summary: 'India’s first depository: explains demat accounts, consolidated account statements and investor-protection procedures.',
   tags: ['india', 'depository'],
   confidence: 'medium',
-  checked: '2026-12'
+  checked: '2026-12',
+  unverified: true
 },
 {
   id: 'lm-cdsl',

@@ -196,6 +196,7 @@ window.SITE.questions.push({
   followups: ['What did you decide not to do?', 'What would you do if the deadline could not be met?'],
   tags: ['behavioral', 'prioritisation'],
   related: ['q-beh-star-method', 'q-beh-challenging-project'],
+  confidence: 'medium',
   checked: '2026-12',
   sources: [
     { t: 'Time management — Wikipedia', u: 'https://en.wikipedia.org/wiki/Time_management', k: 'wiki', unverified: true }

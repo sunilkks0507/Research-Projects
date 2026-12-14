@@ -101,7 +101,7 @@ made-up query strings or IDs — a real section/home page is better than a guess
 - **cases** — scams & crises: `year`, `amount?` (e.g. '≈ ₹4,000 crore'), `summary`, `body`, `outcome?`, `lessons?`
 - **concepts** — `category` basics|instruments|derivatives|greeks|technical|risk|regulation|market-structure, `summary`, `body`, `viz?`, `formula?`, `example?`
 - **glossary** — `def` (sources optional; not fact-check scored)
-- **learnmore** — `url`, `kind` book|course|website|video|paper|official|podcast, `summary`
+- **learnmore** — `url`, `kind` book|course|website|video|paper|official|podcast, `summary`, optional `unverified: true` (the url itself could not be confirmed during fact-check)
 
 Every markets page shows the "not investment advice" notice.
 
@@ -163,6 +163,7 @@ VIZ['tcp-handshake'] = {
 | partly verified | `confidence: 'medium'` | ~ partly verified |
 | pending | neither | ○ not yet checked |
 | per source | `unverified: true` | unverified link |
+| learnmore entry | top-level `unverified: true` | unverified link (next to the status badge) |
 
 Coverage = (checked or medium) / entries in collections with `factcheck: true` (glossary excluded).
 

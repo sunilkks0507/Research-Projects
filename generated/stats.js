@@ -71,8 +71,8 @@ window.SITE_STATS = {
   "entries": 112,
   "scored": 112,
   "checked": 21,
-  "medium": 40,
-  "pending": 51,
+  "medium": 46,
+  "pending": 45,
   "logs": 3,
   "byCollection": {
    "guides": {
@@ -87,12 +87,12 @@ window.SITE_STATS = {
     "label": "Places",
     "entries": 104,
     "checked": 21,
-    "medium": 40,
-    "pending": 43,
+    "medium": 46,
+    "pending": 37,
     "scored": true
    }
   },
-  "pct": 54.5
+  "pct": 59.8
  },
  "research": {
   "entries": 160,

@@ -205,7 +205,7 @@ window.SITE.places.push({
   sources: [
     { t: 'Savandurga — Wikipedia', u: 'https://en.wikipedia.org/wiki/Savandurga', k: 'wiki' },
     { t: 'Karnataka Forest Department — Aranya Vihaara (trek bookings)', u: 'https://aranyavihaara.karnataka.gov.in/', k: 'gov' },
-    { t: 'The Complete Guide to Savandurga Trek — Indiahikes', u: 'https://indiahikes.com/documented-trek/savandurga-trek', k: 'guide' }
+    { t: 'The Complete Guide to Savandurga Trek — Indiahikes', u: 'https://indiahikes.com/documented-trek/savandurga-trek', k: 'reference' }
   ],
   confidence: 'medium', checked: '2026-12'
 }, {
@@ -289,7 +289,7 @@ window.SITE.places.push({
   sources: [
     { t: 'Karnataka Forest Department — Aranya Vihaara (trek bookings)', u: 'https://aranyavihaara.karnataka.gov.in/', k: 'gov' },
     { t: 'Ramanagara — Wikipedia', u: 'https://en.wikipedia.org/wiki/Ramanagara', k: 'wiki', unverified: true },
-    { t: 'Karnataka trek permit process — Indiahikes', u: 'https://indiahikes.com/blog/karnataka-treks-permit-process', k: 'guide' }
+    { t: 'Karnataka trek permit process — Indiahikes', u: 'https://indiahikes.com/blog/karnataka-treks-permit-process', k: 'reference' }
   ],
   confidence: 'medium', checked: '2026-12'
 }, {
@@ -486,7 +486,7 @@ window.SITE.places.push({
     { t: 'Kabbaladurga — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kabbaladurga', k: 'wiki', unverified: true },
     { t: 'Ramanagara district (official)', u: 'https://ramanagara.nic.in/', k: 'gov', unverified: true },
     { t: 'Kabbaldurga — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kabbaldurga', k: 'wiki' },
-    { t: 'A Complete Guide to the Kabbaladurga Trek — Indiahikes', u: 'https://indiahikes.com/documented-trek/kabbaladurga-trek', k: 'guide' }
+    { t: 'A Complete Guide to the Kabbaladurga Trek — Indiahikes', u: 'https://indiahikes.com/documented-trek/kabbaladurga-trek', k: 'reference' }
   ],
   confidence: 'medium', checked: '2026-12'
 }, {
@@ -521,6 +521,7 @@ window.SITE.places.push({
     'The climb takes 1.5–2 hours up through gateways, steps and rock. It sees far fewer visitors than Savandurga, making it a good choice for a quiet weekend morning.'
   ],
   tags: ['fort', 'trek', 'kempegowda', 'offbeat'],
+  related: ['uttari-betta'],
   sources: [
     { t: 'Huthridurga — Wikipedia', u: 'https://en.wikipedia.org/wiki/Huthridurga', k: 'wiki', unverified: true },
     { t: 'Karnataka Tourism (official)', u: 'https://www.karnatakatourism.org/', k: 'official', unverified: true },
@@ -538,10 +539,10 @@ window.SITE.places.push({
   distanceKm: 90, driveTime: '2h 15m',
   difficulty: 'easy',
   bestMonths: [8, 9, 10, 11],
-  fees: 'Free or a small local parking fee (check locally)',
-  timings: 'Daylight hours',
+  fees: 'Reports vary — some say no entry fee and about ₹30 parking, others a ₹10–30 per-person gate fee; check locally',
+  timings: 'Daylight hours; the falls are sometimes closed to visitors when river flows are high (check before going)',
   howToReach: [
-    'Drive via Kanakapura Road (NH 948) to Kanakapura, then towards Sangama/Mekedatu; Chunchi Falls is signposted off this road about 10 km before Sangama.',
+    'Drive via Kanakapura Road (NH 948) to Kanakapura, then towards Sangama/Mekedatu; Chunchi Falls is signposted off this road about 13–14 km before Sangama (roughly 85–90 km from Bengaluru).',
     'KSRTC buses run from Kanakapura towards Sangama on weekends; otherwise you need your own vehicle.'
   ],
   safety: [
@@ -563,9 +564,11 @@ window.SITE.places.push({
   tags: ['waterfall', 'monsoon', 'arkavathi', 'day-trip'],
   related: ['mekedatu-sangama'],
   sources: [
-    { t: 'Chunchi Falls — Wikipedia', u: 'https://en.wikipedia.org/wiki/Chunchi_Falls', k: 'wiki' },
-    { t: 'Karnataka Tourism (official)', u: 'https://www.karnatakatourism.org/', k: 'official' }
-  ]
+    { t: 'Chunchi Falls — Wikipedia', u: 'https://en.wikipedia.org/wiki/Chunchi_Falls', k: 'wiki', unverified: true },
+    { t: 'Karnataka Tourism (official)', u: 'https://www.karnatakatourism.org/', k: 'official', unverified: true },
+    { t: 'Chunchi Falls — Trawell', u: 'https://www.trawell.in/karnataka/bangalore/chunchi-falls', k: 'reference' }
+  ],
+  confidence: 'medium', checked: '2026-12'
 }, {
   id: 'mekedatu-sangama',
   title: 'Mekedatu and Sangama',
@@ -576,9 +579,9 @@ window.SITE.places.push({
   distanceKm: 100, driveTime: '2h 30m',
   difficulty: 'easy',
   bestMonths: [10, 11, 12, 1, 2],
-  fees: 'Vehicle/entry fee at the Cauvery Wildlife Sanctuary check-post and a fare for the forest-department bus from Sangama to Mekedatu (each roughly ₹50–100, 2024 approximations; check locally)',
-  permits: 'Inside Cauvery Wildlife Sanctuary: private vehicles stop at Sangama; the last 4 km to Mekedatu is by forest-department bus or on foot across the river when permitted. Entry only in daylight.',
-  timings: 'About 8 am – 5 pm; last bus back before dusk',
+  fees: 'Small vehicle fee at the forest check-post before Sangama (reported around ₹10 for bikes and ₹20–30 for cars) and a fare for the forest-department bus from Sangama to Mekedatu (reported ₹60–100 per person); no official schedule found — check locally',
+  permits: 'Inside Cauvery Wildlife Sanctuary: private vehicles stop at Sangama; the last few kilometres to Mekedatu are by forest-department bus (with a river crossing by boat or on foot, depending on water levels). Entry only in daylight.',
+  timings: 'About 8–8:30 am to 5–5:30 pm (reports vary); last bus back before dusk',
   howToReach: [
     'Drive via Kanakapura Road (NH 948) to Kanakapura, then about 30 km south on the Sangama road through Chunchi Falls. Park at Sangama.',
     'KSRTC buses run from Kanakapura to Sangama, more frequently at weekends.'
@@ -597,16 +600,19 @@ window.SITE.places.push({
   ],
   summary: 'The Arkavathi–Cauvery confluence and a dramatic rock gorge where the Cauvery narrows so much that, legend says, a goat could leap across.',
   body: [
-    'At Sangama the Arkavathi joins the Cauvery. Four kilometres downstream, at Mekedatu, the Cauvery is forced through a narrow cleft in granite; the name means “goat’s leap”, from a legend of a goat jumping across to escape a tiger. The area lies within Cauvery Wildlife Sanctuary, home to elephants, leopards, grizzled giant squirrels and the famous mahseer fish.',
-    'Mekedatu is also politically sensitive: Karnataka has long proposed a reservoir here, which Tamil Nadu opposes, and you may see news about it.',
+    'At Sangama the Arkavathi joins the Cauvery. About three kilometres downstream, at Mekedatu, the Cauvery is forced through a narrow cleft in granite; the name means “goat’s leap”, from a legend of a goat jumping across to escape a tiger. The area lies within Cauvery Wildlife Sanctuary, home to elephants, leopards, grizzled giant squirrels and the famous mahseer fish.',
+    'Mekedatu is also politically sensitive: Karnataka has long proposed a balancing reservoir and drinking-water dam here, which would submerge part of the sanctuary and which Tamil Nadu opposes; the dispute is still in the news.',
     'Plan a full day with Chunchi Falls on the way. Wear sandals with grip, keep children close, and treat the river as dangerous even when it looks calm.'
   ],
   tags: ['cauvery', 'confluence', 'gorge', 'wildlife-sanctuary', 'day-trip'],
   related: ['chunchi-falls', 'galibore', 'bheemeshwari'],
   sources: [
-    { t: 'Mekedatu — Wikipedia', u: 'https://en.wikipedia.org/wiki/Mekedatu', k: 'wiki' },
-    { t: 'Cauvery Wildlife Sanctuary — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cauvery_Wildlife_Sanctuary', k: 'wiki' }
-  ]
+    { t: 'Mekedatu — Wikipedia', u: 'https://en.wikipedia.org/wiki/Mekedatu', k: 'wiki', unverified: true },
+    { t: 'Cauvery Wildlife Sanctuary — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cauvery_Wildlife_Sanctuary', k: 'wiki', unverified: true },
+    { t: 'Mekedatu — Karnataka Tourism', u: 'https://karnatakatourism.org/tour-item/mekedatu', k: 'official' },
+    { t: 'Understanding the Karnataka–Tamil Nadu Mekedatu dispute — Outlook', u: 'https://www.outlookindia.com/national/what-is-mekedatu-dam-project-why-karnataka-wants-it-and-tamil-nadu-opposes', k: 'news' }
+  ],
+  confidence: 'medium', checked: '2026-12'
 }, {
   id: 'bheemeshwari',
   title: 'Bheemeshwari',
@@ -617,9 +623,9 @@ window.SITE.places.push({
   distanceKm: 100, driveTime: '2h 30m',
   difficulty: 'none',
   bestMonths: [10, 11, 12, 1, 2, 3],
-  fees: 'Stays and day packages are sold by Jungle Lodges & Resorts (roughly ₹2,000–3,500 per person for a day visit with meals and activities; overnight packages cost more — 2024 approximations)',
+  fees: 'Stays and day packages are sold by Jungle Lodges & Resorts — day packages listed from about ₹1,750 (non-adventure) and ₹2,500 (adventure) per person; overnight packages cost more. Check the official site for current rates',
   permits: 'Inside Cauvery Wildlife Sanctuary: visit through the Jungle Lodges camp booking; independent river access is restricted.',
-  timings: 'Day visits typically 9 am – 5 pm (as per booking)',
+  timings: 'Day visits roughly 10 am – 5:30 pm (as per booking)',
   howToReach: [
     'Drive via Kanakapura Road to Kanakapura, then towards Halagur; or via Mysuru Road to Maddur and Malavalli then Halagur. Bheemeshwari is about 15 km from Halagur.',
     'There is no practical public transport to the camp; KSRTC buses reach Halagur.'
@@ -633,19 +639,21 @@ window.SITE.places.push({
   highlights: [
     'Riverside camp on the Cauvery in a forested gorge',
     'Coracle rides, zip-line and nature walks with camp naturalists',
-    'Historic mahseer-angling camp (catch-and-release angling has since stopped)'
+    'Historic catch-and-release mahseer-angling camp'
   ],
   summary: 'A Jungle Lodges riverside camp on the Cauvery in a wooded gorge, once famous for mahseer angling and now for coracle rides and nature walks.',
   body: [
-    'Bheemeshwari sits on a stretch of the Cauvery inside the Cauvery Wildlife Sanctuary. For decades it was known worldwide for catch-and-release angling of the golden mahseer; angling in the sanctuary was stopped in the 2010s, and the camp now runs as an adventure and nature camp.',
+    'Bheemeshwari sits on a stretch of the Cauvery inside the Cauvery Wildlife Sanctuary. For decades it was known worldwide for catch-and-release angling of the mahseer; today it runs as an adventure and nature camp (ask Jungle Lodges whether any angling is currently offered).',
     'A day package typically covers lunch, a coracle ride and an activity or two; staying overnight lets you hear the forest and see birds at dawn. Book in advance on weekends.'
   ],
   tags: ['cauvery', 'camp', 'jungle-lodges', 'coracle', 'mahseer'],
   related: ['galibore', 'mekedatu-sangama'],
   sources: [
     { t: 'Jungle Lodges & Resorts (official)', u: 'https://www.junglelodges.com/', k: 'official' },
-    { t: 'Cauvery Wildlife Sanctuary — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cauvery_Wildlife_Sanctuary', k: 'wiki' }
-  ]
+    { t: 'Cauvery Wildlife Sanctuary — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cauvery_Wildlife_Sanctuary', k: 'wiki', unverified: true },
+    { t: 'Bheemeshwari Adventure and Nature Camp — Jungle Lodges', u: 'https://www.junglelodges.com/resort/bheemeshwari-adventure-and-nature-camp/', k: 'official' }
+  ],
+  confidence: 'medium', checked: '2026-12'
 }, {
   id: 'galibore',
   title: 'Galibore',
@@ -656,7 +664,7 @@ window.SITE.places.push({
   distanceKm: 95, driveTime: '2h 30m',
   difficulty: 'none',
   bestMonths: [10, 11, 12, 1, 2, 3],
-  fees: 'Visits are through Jungle Lodges & Resorts packages (day or overnight; overnight roughly ₹4,000–7,000 per person with meals and activities — 2024 approximations)',
+  fees: 'Visits are through Jungle Lodges & Resorts packages (a day visit has been listed at about ₹1,700 per person; overnight packages cost more and weekend rates differ — check the official site for current fees)',
   permits: 'Inside Cauvery Wildlife Sanctuary: entry only with a camp booking.',
   timings: 'As per booking (check-in usually around noon)',
   howToReach: [
@@ -675,15 +683,17 @@ window.SITE.places.push({
   ],
   summary: 'A small Jungle Lodges tented camp on the Cauvery inside Cauvery Wildlife Sanctuary, for an overnight river-and-forest escape.',
   body: [
-    'Galibore lies on a quiet stretch of the Cauvery not far from Sangama. Like Bheemeshwari it began as a mahseer-angling camp and now runs as a nature camp, with tents and cottages under riverside trees.',
+    'Galibore lies on a quiet stretch of the Cauvery not far from Sangama. Like Bheemeshwari it began as a mahseer-angling (catch-and-release) camp and now runs as a nature camp, with tents and cottages under riverside trees.',
     'Expect coracle rides, short guided walks and good birding — kingfishers, river terns and raptors — with a chance of seeing grizzled giant squirrels. It suits families or groups who want one night away without a long drive.'
   ],
   tags: ['cauvery', 'camp', 'jungle-lodges', 'overnight'],
   related: ['bheemeshwari', 'mekedatu-sangama'],
   sources: [
     { t: 'Jungle Lodges & Resorts (official)', u: 'https://www.junglelodges.com/', k: 'official' },
-    { t: 'Cauvery Wildlife Sanctuary — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cauvery_Wildlife_Sanctuary', k: 'wiki' }
-  ]
+    { t: 'Cauvery Wildlife Sanctuary — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cauvery_Wildlife_Sanctuary', k: 'wiki', unverified: true },
+    { t: 'Galibore Nature Camp — Jungle Lodges (Karnataka Tourism listing)', u: 'https://thekarnatakatourism.com/eco-resorts/galibore-fishing-camp.php', k: 'reference' }
+  ],
+  confidence: 'medium', checked: '2026-12'
 }, {
   id: 'shivanasamudra-falls',
   title: 'Shivanasamudra Falls (Gaganachukki & Bharachukki)',
@@ -694,8 +704,8 @@ window.SITE.places.push({
   distanceKm: 135, driveTime: '3h',
   difficulty: 'easy',
   bestMonths: [8, 9, 10, 11],
-  fees: 'Small entry/parking fees at each viewpoint (roughly ₹20–50, 2024; check locally); coracle rides at Bharachukki extra',
-  timings: 'Viewpoints roughly 8 am – 6 pm',
+  fees: 'No general entry fee per Karnataka Tourism; the enclosed Bharachukki viewpoint charges about ₹10 per person and parking about ₹50 (other reports differ — check locally); coracle rides at Bharachukki extra',
+  timings: 'Viewpoints roughly 8 am – 5 pm',
   howToReach: [
     'Drive via Kanakapura Road to Kanakapura and Malavalli, or via the Mysuru Expressway to Maddur and then Malavalli; from Malavalli it is about 25 km. Gaganachukki and Bharachukki are separate viewpoints a few kilometres apart.',
     'KSRTC buses run to Malavalli and Kollegal; the nearest railway station is Maddur.'
@@ -708,12 +718,12 @@ window.SITE.places.push({
   ],
   highlights: [
     'Twin falls of the Cauvery around an island town',
-    'Asia’s first major hydroelectric station (1902), which powered the Kolar Gold Fields',
+    'Asia’s first major commercial hydroelectric plant (1902), which powered the Kolar Gold Fields about 147 km away',
     'Coracle rides near the base of Bharachukki in the dry season'
   ],
   summary: 'The Cauvery splits around an island and plunges over two broad falls — Gaganachukki and Bharachukki — at their roaring best from August to October.',
   body: [
-    'At Shivanasamudra (“Shiva’s sea”) the Cauvery divides around an island and drops into a gorge as Gaganachukki on the western branch and Bharachukki on the eastern branch, about 90–100 m high. In 1902 a hydroelectric station built here supplied power to the Kolar Gold Fields — one of the first in Asia — and it still operates.',
+    'At Shivanasamudra (“Shiva’s sea”) the Cauvery divides around an island and drops into a gorge as Gaganachukki on the western branch and Bharachukki on the eastern branch (Bharachukki is about 69 m high). In 1902 a hydroelectric plant built here — Asia’s first major commercial one, with a long-distance transmission line — began supplying power to the Kolar Gold Fields.',
     'Gaganachukki is seen from a viewpoint above the gorge (and from the Darga area); Bharachukki has a longer flight of steps to the base. The falls are thunderous just after the monsoon and thin out from January.',
     'Combine with Talakadu or Somanathapura for a full day. Food options are basic; carry snacks and water.'
   ],
@@ -721,8 +731,10 @@ window.SITE.places.push({
   related: ['talakadu', 'somanathapura-keshava-temple'],
   sources: [
     { t: 'Shivanasamudra Falls — Wikipedia', u: 'https://en.wikipedia.org/wiki/Shivanasamudra_Falls', k: 'wiki' },
-    { t: 'Karnataka Tourism (official)', u: 'https://www.karnatakatourism.org/', k: 'official' }
-  ]
+    { t: 'Karnataka Tourism (official)', u: 'https://www.karnatakatourism.org/', k: 'official', unverified: true },
+    { t: 'Shivanasamudra — Karnataka Tourism', u: 'https://www.karnatakatourism.org/tour-item/shivanasamudra/', k: 'official' }
+  ],
+  confidence: 'medium', checked: '2026-12'
 }, {
   id: 'talakadu',
   title: 'Talakadu',
@@ -733,8 +745,8 @@ window.SITE.places.push({
   distanceKm: 135, driveTime: '3h',
   difficulty: 'none',
   bestMonths: [10, 11, 12, 1, 2],
-  fees: 'Free entry to the temples',
-  timings: 'Temples roughly 6 am – 1 pm and 4 – 8 pm (check locally)',
+  fees: 'No entry fee known for the temples (check locally)',
+  timings: 'Vaidyeshwara roughly 8:30 am – 1:30 pm and 4:30 – 8:30 pm; Kirthinarayana roughly 8 or 9 am – 5 pm (reports vary — check locally)',
   howToReach: [
     'Drive via Kanakapura Road and Malavalli (about 135 km), or via the Mysuru Expressway to Maddur, Malavalli and Talakadu. It is about 45 km from Mysuru.',
     'KSRTC buses run from Mysuru and Malavalli to Talakadu.'
@@ -752,14 +764,17 @@ window.SITE.places.push({
   ],
   summary: 'An ancient temple town on a bend of the Cauvery where dozens of temples lie buried under sand dunes — wrapped in a famous curse legend.',
   body: [
-    'Talakadu was a capital of the Western Ganga dynasty and later held by the Cholas; the Hoysala king Vishnuvardhana’s capture of it in the early 12th century is commemorated by the Kirthinarayana temple. Over centuries, sand blown from the Cauvery’s bend buried much of the town.',
-    'Popular legend blames the curse of Alamelamma, wife of a Vijayanagara viceroy, who is said to have cursed Talakadu to become sand, Malangi to become a whirlpool and the Mysore kings to be childless. Today the Vaidyeshwara temple and the excavated Kirthinarayana temple are the main sights, with the five Shiva shrines (Panchalinga) visited together during the Panchalinga Darshana festival held every several years.',
+    'Talakadu was a capital of the Western Ganga dynasty and was later taken by the Cholas, who renamed it Rajarajapura; the Hoysala king Vishnuvardhana’s victory over the Cholas here in the early 12th century is commemorated by the Kirthinarayana temple (about 1117). Over centuries, sand blown from the Cauvery’s bend buried much of the town.',
+    'Popular legend blames the curse of Alamelamma, wife of a Vijayanagara representative (sources name him as Tirumala Raja or Srirangaraya), who is said to have cursed Talakadu to become sand, Malangi to become a whirlpool and the Mysore kings to be childless. Today the Vaidyeshwara temple and the excavated Kirthinarayana temple are the main sights, with the five Shiva shrines (Panchalinga) visited together during the Panchalinga Darshana festival held every several years.',
     'Combine with Shivanasamudra Falls or Somanathapura; carry water and avoid the midday heat on the sand.'
   ],
   tags: ['temple', 'heritage', 'cauvery', 'ganga', 'hoysala', 'legend'],
   related: ['shivanasamudra-falls', 'somanathapura-keshava-temple'],
   sources: [
-    { t: 'Talakadu — Wikipedia', u: 'https://en.wikipedia.org/wiki/Talakadu', k: 'wiki' },
-    { t: 'Mysuru district (official)', u: 'https://mysore.nic.in/', k: 'gov' }
-  ]
+    { t: 'Talakadu — Wikipedia', u: 'https://en.wikipedia.org/wiki/Talakadu', k: 'wiki', unverified: true },
+    { t: 'Mysuru district (official)', u: 'https://mysore.nic.in/', k: 'gov', unverified: true },
+    { t: 'Talakadu — Karnataka Tourism', u: 'https://karnatakatourism.org/en/destinations/talakadu', k: 'official' },
+    { t: 'Group of temples at Talakad, Karnataka — Wikipedia', u: 'https://www.wikiwand.com/en/articles/Group_of_temples_at_Talakad,_Karnataka', k: 'wiki' }
+  ],
+  confidence: 'medium', checked: '2026-12'
 });

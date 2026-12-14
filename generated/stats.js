@@ -3,10 +3,10 @@ window.SITE_STATS = {
  "markets": {
   "entries": 403,
   "scored": 255,
-  "checked": 85,
-  "medium": 94,
-  "pending": 76,
-  "logs": 9,
+  "checked": 90,
+  "medium": 107,
+  "pending": 58,
+  "logs": 10,
   "byCollection": {
    "cases": {
     "label": "Scams & Crises",
@@ -19,9 +19,9 @@ window.SITE_STATS = {
    "concepts": {
     "label": "Concepts",
     "entries": 52,
-    "checked": 12,
-    "medium": 7,
-    "pending": 33,
+    "checked": 17,
+    "medium": 20,
+    "pending": 15,
     "scored": true
    },
    "glossary": {
@@ -65,7 +65,7 @@ window.SITE_STATS = {
     "scored": true
    }
   },
-  "pct": 70.2
+  "pct": 77.3
  },
  "explore": {
   "entries": 111,
@@ -183,10 +183,10 @@ window.SITE_STATS = {
  "career": {
   "entries": 275,
   "scored": 275,
-  "checked": 10,
-  "medium": 6,
-  "pending": 259,
-  "logs": 1,
+  "checked": 17,
+  "medium": 22,
+  "pending": 236,
+  "logs": 2,
   "byCollection": {
    "checklists": {
     "label": "Checklists",
@@ -199,9 +199,9 @@ window.SITE_STATS = {
    "guides": {
     "label": "Guides",
     "entries": 9,
-    "checked": 0,
-    "medium": 0,
-    "pending": 9,
+    "checked": 1,
+    "medium": 8,
+    "pending": 0,
     "scored": true
    },
    "questions": {
@@ -223,12 +223,12 @@ window.SITE_STATS = {
    "sysdesign": {
     "label": "System design",
     "entries": 30,
-    "checked": 10,
-    "medium": 6,
-    "pending": 14,
+    "checked": 16,
+    "medium": 14,
+    "pending": 0,
     "scored": true
    }
   },
-  "pct": 5.8
+  "pct": 14.2
  }
 };

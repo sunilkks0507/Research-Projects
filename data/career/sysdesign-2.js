@@ -2,6 +2,7 @@
 window.SITE.sysdesign.push(
 {
   id: 'sd-idempotency',
+  checked: '2026-12',
   title: 'Idempotency and safe retries',
   category: 'patterns',
   summary: 'An idempotent operation has the same effect whether it runs once or ten times. Networks force retries, so anything that moves money or creates orders must be idempotent.',
@@ -19,13 +20,15 @@ window.SITE.sysdesign.push(
   tags: ['idempotency', 'retries', 'payments'],
   related: ['sd-payment-system', 'sd-message-queues', 'sd-api-design'],
   sources: [
-    { t: 'Idempotence — Wikipedia', u: 'https://en.wikipedia.org/wiki/Idempotence', k: 'wiki' },
-    { t: 'RFC 9110: HTTP Semantics (idempotent methods)', u: 'https://www.rfc-editor.org/rfc/rfc9110', k: 'reference' },
-    { t: 'Exponential backoff — Wikipedia', u: 'https://en.wikipedia.org/wiki/Exponential_backoff', k: 'wiki' }
+    { t: 'Idempotence — Wikipedia', u: 'https://en.wikipedia.org/wiki/Idempotence', k: 'wiki', unverified: true },
+    { t: 'RFC 9110: HTTP Semantics (idempotent methods)', u: 'https://www.rfc-editor.org/rfc/rfc9110', k: 'reference', unverified: true },
+    { t: 'Exponential backoff — Wikipedia', u: 'https://en.wikipedia.org/wiki/Exponential_backoff', k: 'wiki', unverified: true },
+    { t: 'Idempotent — MDN Web Docs', u: 'https://developer.mozilla.org/en-US/docs/Glossary/Idempotent', k: 'docs' }
   ]
 },
 {
   id: 'sd-consistency-patterns',
+  checked: '2026-12',
   title: 'Consistency patterns',
   category: 'patterns',
   summary: 'Consistency models describe what a read is allowed to return after a write. Strong consistency is simplest to reason about; eventual consistency is cheaper and more available. Many useful guarantees sit in between.',
@@ -42,13 +45,14 @@ window.SITE.sysdesign.push(
   tags: ['consistency', 'saga', 'transactions'],
   related: ['sd-cap-pacelc', 'sd-replication', 'sd-idempotency'],
   sources: [
-    { t: 'Consistency model — Wikipedia', u: 'https://en.wikipedia.org/wiki/Consistency_model', k: 'wiki' },
-    { t: 'Eventual consistency — Wikipedia', u: 'https://en.wikipedia.org/wiki/Eventual_consistency', k: 'wiki' },
+    { t: 'Consistency model — Wikipedia', u: 'https://en.wikipedia.org/wiki/Consistency_model', k: 'wiki', unverified: true },
+    { t: 'Eventual consistency — Wikipedia', u: 'https://en.wikipedia.org/wiki/Eventual_consistency', k: 'wiki', unverified: true },
     { t: 'Pattern: Saga — microservices.io', u: 'https://microservices.io/patterns/data/saga.html', k: 'reference' }
   ]
 },
 {
   id: 'sd-microservices-vs-monolith',
+  confidence: 'medium', checked: '2026-12',
   title: 'Microservices vs monolith',
   category: 'patterns',
   summary: 'A monolith is one deployable application; microservices split it into independently deployable services. Microservices help large organisations move independently but add heavy distributed-systems cost.',
@@ -66,13 +70,14 @@ window.SITE.sysdesign.push(
   tags: ['microservices', 'monolith', 'architecture'],
   related: ['sd-api-design', 'sd-message-queues', 'sd-observability'],
   sources: [
-    { t: 'Microservices — Martin Fowler', u: 'https://martinfowler.com/articles/microservices.html', k: 'blog' },
-    { t: 'MonolithFirst — Martin Fowler', u: 'https://martinfowler.com/bliki/MonolithFirst.html', k: 'blog' },
-    { t: 'Microservices — Wikipedia', u: 'https://en.wikipedia.org/wiki/Microservices', k: 'wiki' }
+    { t: 'Microservices — Martin Fowler', u: 'https://martinfowler.com/articles/microservices.html', k: 'blog', unverified: true },
+    { t: 'MonolithFirst — Martin Fowler', u: 'https://martinfowler.com/bliki/MonolithFirst.html', k: 'blog', unverified: true },
+    { t: 'Microservices — Wikipedia', u: 'https://en.wikipedia.org/wiki/Microservices', k: 'wiki', unverified: true }
   ]
 },
 {
   id: 'sd-observability',
+  confidence: 'medium', checked: '2026-12',
   title: 'Observability: logs, metrics and traces',
   category: 'patterns',
   summary: 'Observability is how well you can understand what a system is doing from the outside. Metrics tell you something is wrong, traces tell you where, logs tell you why.',
@@ -91,13 +96,14 @@ window.SITE.sysdesign.push(
   tags: ['observability', 'monitoring', 'sre', 'opentelemetry'],
   related: ['sd-microservices-vs-monolith', 'sd-latency-numbers', 'roadmap-devops-sre'],
   sources: [
-    { t: 'Monitoring Distributed Systems — Google SRE book', u: 'https://sre.google/sre-book/monitoring-distributed-systems/', k: 'book' },
-    { t: 'OpenTelemetry documentation', u: 'https://opentelemetry.io/docs/', k: 'docs' },
-    { t: 'Observability (software) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Observability_(software)', k: 'wiki' }
+    { t: 'Monitoring Distributed Systems — Google SRE book', u: 'https://sre.google/sre-book/monitoring-distributed-systems/', k: 'book', unverified: true },
+    { t: 'OpenTelemetry documentation', u: 'https://opentelemetry.io/docs/', k: 'docs', unverified: true },
+    { t: 'Observability (software) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Observability_(software)', k: 'wiki', unverified: true }
   ]
 },
 {
   id: 'sd-url-shortener',
+  confidence: 'medium', checked: '2026-12',
   title: 'Case study: URL shortener (like bit.ly)',
   category: 'case-study',
   summary: 'Map short codes to long URLs at very high read volume. The interesting parts are generating unique short codes, a read-optimised store with caching, and redirect semantics.',
@@ -117,13 +123,14 @@ window.SITE.sysdesign.push(
   tags: ['case-study', 'url-shortener', 'hashing'],
   related: ['sd-interview-framework', 'sd-caching', 'sd-cdn', 'sd-estimation'],
   sources: [
-    { t: 'URL shortening — Wikipedia', u: 'https://en.wikipedia.org/wiki/URL_shortening', k: 'wiki' },
-    { t: 'Binary-to-text encoding — Wikipedia', u: 'https://en.wikipedia.org/wiki/Binary-to-text_encoding', k: 'wiki' },
-    { t: 'Snowflake ID — Wikipedia', u: 'https://en.wikipedia.org/wiki/Snowflake_ID', k: 'wiki' }
+    { t: 'URL shortening — Wikipedia', u: 'https://en.wikipedia.org/wiki/URL_shortening', k: 'wiki', unverified: true },
+    { t: 'Binary-to-text encoding — Wikipedia', u: 'https://en.wikipedia.org/wiki/Binary-to-text_encoding', k: 'wiki', unverified: true },
+    { t: 'Snowflake ID — Wikipedia', u: 'https://en.wikipedia.org/wiki/Snowflake_ID', k: 'wiki', unverified: true }
   ]
 },
 {
   id: 'sd-rate-limiter-design',
+  confidence: 'medium', checked: '2026-12',
   title: 'Case study: distributed rate limiter',
   category: 'case-study',
   summary: 'Design a rate limiter shared by many API servers: per-user and per-IP limits, configurable rules, sub-millisecond checks, and sensible behaviour when the limiter itself fails.',
@@ -144,13 +151,14 @@ window.SITE.sysdesign.push(
   tags: ['case-study', 'rate-limiting', 'redis'],
   related: ['sd-rate-limiting', 'sd-distributed-cache', 'sd-consistent-hashing'],
   sources: [
-    { t: 'Rate limiting — Wikipedia', u: 'https://en.wikipedia.org/wiki/Rate_limiting', k: 'wiki' },
-    { t: 'Token bucket — Wikipedia', u: 'https://en.wikipedia.org/wiki/Token_bucket', k: 'wiki' },
+    { t: 'Rate limiting — Wikipedia', u: 'https://en.wikipedia.org/wiki/Rate_limiting', k: 'wiki', unverified: true },
+    { t: 'Token bucket — Wikipedia', u: 'https://en.wikipedia.org/wiki/Token_bucket', k: 'wiki', unverified: true },
     { t: 'Redis documentation', u: 'https://redis.io/docs/latest/', k: 'docs' }
   ]
 },
 {
   id: 'sd-news-feed',
+  confidence: 'medium', checked: '2026-12',
   title: 'Case study: news feed',
   category: 'case-study',
   summary: 'Show each user a ranked feed of posts from accounts they follow. The core trade-off is fan-out on write (precompute feeds) vs fan-out on read (assemble at request time), with a hybrid for celebrities.',
@@ -170,18 +178,19 @@ window.SITE.sysdesign.push(
   tags: ['case-study', 'news-feed', 'fan-out'],
   related: ['sd-caching', 'sd-message-queues', 'sd-cdn'],
   sources: [
-    { t: 'News feed — Wikipedia', u: 'https://en.wikipedia.org/wiki/News_feed', k: 'wiki' },
-    { t: 'The System Design Primer (GitHub)', u: 'https://github.com/donnemartin/system-design-primer', k: 'reference' }
+    { t: 'News feed — Wikipedia', u: 'https://en.wikipedia.org/wiki/News_feed', k: 'wiki', unverified: true },
+    { t: 'The System Design Primer (GitHub)', u: 'https://github.com/donnemartin/system-design-primer', k: 'reference', unverified: true }
   ]
 },
 {
   id: 'sd-chat-app',
+  checked: '2026-12',
   title: 'Case study: chat app (like WhatsApp)',
   category: 'case-study',
   summary: 'Deliver one-to-one and group messages in real time over persistent connections, store them reliably, show delivery/read ticks and presence, and keep working on flaky mobile networks.',
   body: [
     '## Requirements',
-    '- 1:1 and group chat (groups up to ~1,000), sent/delivered/read ticks, online/last-seen, media sharing, push notifications when offline, message history on new devices. Very low latency; never lose an acknowledged message.\n- Scale reference: WhatsApp has reported over 2 billion users and on the order of 100 billion messages a day.',
+    '- 1:1 and group chat (groups of around a thousand members or more (WhatsApp’s limit has been raised several times; check the current figure)), sent/delivered/read ticks, online/last-seen, media sharing, push notifications when offline, message history on new devices. Very low latency; never lose an acknowledged message.\n- Scale reference: WhatsApp reported 2 billion users (February 2020) and roughly 100 billion messages a day (October 2020).',
     '## Connections',
     '- Each online client keeps a long-lived connection (**WebSocket** or a custom protocol over TCP/TLS) to a **chat gateway** server. A gateway can hold hundreds of thousands of mostly idle connections.\n- A **session/presence service** (in Redis) maps user_id → gateway server, so any server can route a message to the recipient’s gateway.',
     '## Sending a message',
@@ -195,13 +204,15 @@ window.SITE.sysdesign.push(
   tags: ['case-study', 'chat', 'websocket', 'real-time'],
   related: ['sd-notification-service', 'sd-sql-vs-nosql', 'sd-idempotency'],
   sources: [
-    { t: 'WebSocket — Wikipedia', u: 'https://en.wikipedia.org/wiki/WebSocket', k: 'wiki' },
-    { t: 'RFC 6455: The WebSocket Protocol', u: 'https://www.rfc-editor.org/rfc/rfc6455', k: 'reference' },
-    { t: 'WhatsApp — Wikipedia', u: 'https://en.wikipedia.org/wiki/WhatsApp', k: 'wiki' }
+    { t: 'WebSocket — Wikipedia', u: 'https://en.wikipedia.org/wiki/WebSocket', k: 'wiki', unverified: true },
+    { t: 'RFC 6455: The WebSocket Protocol', u: 'https://www.rfc-editor.org/rfc/rfc6455', k: 'reference', unverified: true },
+    { t: 'WhatsApp — Wikipedia', u: 'https://en.wikipedia.org/wiki/WhatsApp', k: 'wiki', unverified: true },
+    { t: 'Two Billion Users — Connecting the World Privately (WhatsApp/Meta, 2020)', u: 'https://about.fb.com/news/2020/02/two-billion-users/', k: 'official' }
   ]
 },
 {
   id: 'sd-ride-hailing',
+  checked: '2026-12',
   title: 'Case study: ride-hailing (Ola/Uber)',
   category: 'case-study',
   summary: 'Match riders with nearby drivers in seconds. The hard parts are ingesting a flood of driver location updates, fast geospatial search, a reliable trip state machine and surge pricing.',
@@ -222,12 +233,14 @@ window.SITE.sysdesign.push(
   related: ['sd-sharding', 'sd-message-queues', 'sd-payment-system'],
   sources: [
     { t: 'Geohash — Wikipedia', u: 'https://en.wikipedia.org/wiki/Geohash', k: 'wiki' },
-    { t: 'H3: hexagonal hierarchical geospatial indexing', u: 'https://h3geo.org/', k: 'docs' },
-    { t: 'Redis documentation', u: 'https://redis.io/docs/latest/', k: 'docs' }
+    { t: 'H3: hexagonal hierarchical geospatial indexing', u: 'https://h3geo.org/', k: 'docs', unverified: true },
+    { t: 'Redis documentation', u: 'https://redis.io/docs/latest/', k: 'docs' },
+    { t: 'H3: Uber’s hexagonal hierarchical spatial index — Uber Engineering', u: 'https://www.uber.com/us/en/blog/h3/', k: 'blog' }
   ]
 },
 {
   id: 'sd-payment-system',
+  checked: '2026-12',
   title: 'Case study: UPI-like payment system',
   category: 'case-study',
   summary: 'Move money between bank accounts in seconds, exactly once, with a trustworthy ledger. Correctness beats availability: idempotency, a double-entry ledger, timeouts with status checks, and reconciliation are the core.',
@@ -250,11 +263,12 @@ window.SITE.sysdesign.push(
   sources: [
     { t: 'Unified Payments Interface — Wikipedia', u: 'https://en.wikipedia.org/wiki/Unified_Payments_Interface', k: 'wiki' },
     { t: 'NPCI — National Payments Corporation of India', u: 'https://www.npci.org.in/', k: 'official' },
-    { t: 'Double-entry bookkeeping — Wikipedia', u: 'https://en.wikipedia.org/wiki/Double-entry_bookkeeping', k: 'wiki' }
+    { t: 'Double-entry bookkeeping — Wikipedia', u: 'https://en.wikipedia.org/wiki/Double-entry_bookkeeping', k: 'wiki', unverified: true }
   ]
 },
 {
   id: 'sd-notification-service',
+  confidence: 'medium', checked: '2026-12',
   title: 'Case study: notification service',
   category: 'case-study',
   summary: 'Send push, SMS, email and WhatsApp notifications for many product teams: one API, user preferences, templates, rate limits, retries with provider failover, and no duplicate OTPs.',
@@ -272,13 +286,14 @@ window.SITE.sysdesign.push(
   tags: ['case-study', 'notifications', 'queues'],
   related: ['sd-message-queues', 'sd-rate-limiting', 'sd-idempotency'],
   sources: [
-    { t: 'Firebase Cloud Messaging', u: 'https://firebase.google.com/docs/cloud-messaging', k: 'docs' },
-    { t: 'Push technology — Wikipedia', u: 'https://en.wikipedia.org/wiki/Push_technology', k: 'wiki' },
-    { t: 'Telecom Regulatory Authority of India (TRAI)', u: 'https://www.trai.gov.in/', k: 'gov' }
+    { t: 'Firebase Cloud Messaging', u: 'https://firebase.google.com/docs/cloud-messaging', k: 'docs', unverified: true },
+    { t: 'Push technology — Wikipedia', u: 'https://en.wikipedia.org/wiki/Push_technology', k: 'wiki', unverified: true },
+    { t: 'Telecom Regulatory Authority of India (TRAI)', u: 'https://www.trai.gov.in/', k: 'gov', unverified: true }
   ]
 },
 {
   id: 'sd-search-autocomplete',
+  confidence: 'medium', checked: '2026-12',
   title: 'Case study: search autocomplete',
   category: 'case-study',
   summary: 'Return the top suggestions for a typed prefix within about 100 ms. Precompute top-k completions per prefix offline, serve them from memory, and update them as query trends change.',
@@ -296,12 +311,13 @@ window.SITE.sysdesign.push(
   tags: ['case-study', 'search', 'trie'],
   related: ['sd-caching', 'sd-message-queues', 'roadmap-frontend-engineer'],
   sources: [
-    { t: 'Trie — Wikipedia', u: 'https://en.wikipedia.org/wiki/Trie', k: 'wiki' },
-    { t: 'Autocomplete — Wikipedia', u: 'https://en.wikipedia.org/wiki/Autocomplete', k: 'wiki' }
+    { t: 'Trie — Wikipedia', u: 'https://en.wikipedia.org/wiki/Trie', k: 'wiki', unverified: true },
+    { t: 'Autocomplete — Wikipedia', u: 'https://en.wikipedia.org/wiki/Autocomplete', k: 'wiki', unverified: true }
   ]
 },
 {
   id: 'sd-video-streaming',
+  confidence: 'medium', checked: '2026-12',
   title: 'Case study: live cricket streaming',
   category: 'case-study',
   summary: 'Stream a live match to crores of concurrent viewers. Video is encoded into adaptive bitrate segments and pushed through CDNs; the backend must survive sudden spikes of logins and API calls when a wicket falls.',
@@ -310,7 +326,7 @@ window.SITE.sysdesign.push(
     '## Video pipeline',
     '- Camera feed → **ingest** → **transcoding** into several renditions (e.g. 240p to 1080p, different bitrates) → **packaging** into short segments (2–6 s) with playlists: **HLS** (HTTP Live Streaming) or **MPEG-DASH**.\n- Players use **adaptive bitrate (ABR)**: they measure bandwidth and switch renditions segment by segment, so a viewer on a train drops to 360p instead of buffering.\n- Segments are plain HTTP files → perfect for **CDN** caching. Multiple CDNs plus ISP-embedded caches carry the load.',
     '## Latency vs scale',
-    '- Standard HLS can lag live by 20–30 s; low-latency HLS/DASH and shorter segments cut this to a few seconds at higher cost. Spoilers from WhatsApp messages are a real product concern.',
+    '- Standard HLS can lag live by tens of seconds; low-latency HLS/DASH and shorter segments cut this to a few seconds at higher cost. Spoilers from WhatsApp messages are a real product concern.',
     '## Backend for spikes',
     '- **Pre-scale** before the match from historical data and the match schedule; autoscaling is too slow for a jump of millions in minutes.\n- **Graceful degradation:** when overloaded, turn off non-essential features (personalised rows, recommendations, comments) and serve a static cached home page. Prioritise “play the stream” above everything.\n- Cache entitlement checks; use signed CDN URLs/tokens so the backend is not hit per segment.\n- Load test at 1.5–2× expected peak; practise game days.',
     '## Other pieces',
@@ -321,12 +337,13 @@ window.SITE.sysdesign.push(
   related: ['sd-cdn', 'sd-scaling', 'sd-load-balancers'],
   sources: [
     { t: 'HTTP Live Streaming — Wikipedia', u: 'https://en.wikipedia.org/wiki/HTTP_Live_Streaming', k: 'wiki' },
-    { t: 'Dynamic Adaptive Streaming over HTTP — Wikipedia', u: 'https://en.wikipedia.org/wiki/Dynamic_Adaptive_Streaming_over_HTTP', k: 'wiki' },
+    { t: 'Dynamic Adaptive Streaming over HTTP — Wikipedia', u: 'https://en.wikipedia.org/wiki/Dynamic_Adaptive_Streaming_over_HTTP', k: 'wiki', unverified: true },
     { t: 'RFC 8216: HTTP Live Streaming', u: 'https://www.rfc-editor.org/rfc/rfc8216', k: 'reference' }
   ]
 },
 {
   id: 'sd-distributed-cache',
+  checked: '2026-12',
   title: 'Case study: distributed cache',
   category: 'case-study',
   summary: 'Build an in-memory key-value cache spread over many nodes: partition keys with consistent hashing, evict with LRU, replicate for availability, and handle hot keys and node failures.',
@@ -347,9 +364,9 @@ window.SITE.sysdesign.push(
   tags: ['case-study', 'cache', 'redis', 'lru'],
   related: ['sd-caching', 'sd-consistent-hashing', 'sd-replication'],
   sources: [
-    { t: 'Distributed cache — Wikipedia', u: 'https://en.wikipedia.org/wiki/Distributed_cache', k: 'wiki' },
+    { t: 'Distributed cache — Wikipedia', u: 'https://en.wikipedia.org/wiki/Distributed_cache', k: 'wiki', unverified: true },
     { t: 'Redis documentation', u: 'https://redis.io/docs/latest/', k: 'docs' },
-    { t: 'Memcached', u: 'https://memcached.org/', k: 'official' }
+    { t: 'Memcached', u: 'https://memcached.org/', k: 'official', unverified: true }
   ]
 }
 );

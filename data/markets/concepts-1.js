@@ -16,9 +16,11 @@ window.SITE.concepts.push(
   example: 'A company has 1,00,00,000 (1 crore) shares. You buy 100 shares at ₹250 each for ₹25,000. You now own 100 ÷ 1,00,00,000 = 0.001% of the company. If it declares a dividend of ₹5 per share, you receive ₹500 (before tax).',
   tags: ['equity', 'beginner'],
   related: ['how-an-ipo-works', 'market-capitalisation', 'demat-account-and-depositories', 'dividends-bonus-and-splits'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Stock — Wikipedia', u: 'https://en.wikipedia.org/wiki/Stock', k: 'wiki' },
-    { t: 'SEBI Investor Website', u: 'https://investor.sebi.gov.in/', k: 'official' }
+    { t: 'Stock — Wikipedia', u: 'https://en.wikipedia.org/wiki/Stock', k: 'wiki', unverified: true },
+    { t: 'SEBI Investor Website', u: 'https://investor.sebi.gov.in/', k: 'official', unverified: true }
   ]
 },
 {
@@ -28,7 +30,7 @@ window.SITE.concepts.push(
   summary: 'An initial public offering (IPO) is the first time a company sells its shares to the general public, after which they are listed and traded on a stock exchange.',
   body: [
     'Before an IPO a company is privately held by founders, employees and early investors. In an IPO it offers shares to the public — either **new shares** (a *fresh issue*, which brings money into the company) or **existing shares** sold by current owners (an *offer for sale*, where the money goes to the sellers, not the company). Many IPOs combine both.',
-    'The company appoints merchant bankers, files a draft offer document (**DRHP**) with SEBI, and after SEBI’s observations publishes the final prospectus. Most Indian IPOs use **book building**: the company announces a *price band* (say ₹95–100) and a *lot size*, investors bid within the band for three working days, and the final price is set based on demand.',
+    'The company appoints merchant bankers, files a draft offer document (**DRHP**) with SEBI, and after SEBI’s observations publishes the final prospectus. Most Indian IPOs use **book building**: the company announces a *price band* (say ₹95–100) and a *lot size*, investors bid within the band over a few working days (usually three), and the final price is set based on demand.',
     'Investors are split into categories: qualified institutional buyers (QIBs), non-institutional investors (NIIs, or HNIs) and **retail individual investors**, who apply for up to ₹2 lakh. When retail demand is many times the shares available, allotment is by lottery so that as many applicants as possible get at least one lot.',
     'You apply through your bank’s net banking or your broker’s app using **ASBA** — the money stays in your account but is blocked until allotment. Since late 2023, shares must list within three working days of the issue closing (**T+3**). On listing day the price can jump (a “listing gain”) or fall below the issue price.',
     'Read the prospectus’s *Risk Factors* and *Objects of the Issue* sections. A hyped IPO is not automatically a good investment: the sellers usually know far more about the business than buyers, and they choose when to sell.'
@@ -36,9 +38,11 @@ window.SITE.concepts.push(
   example: 'Price band ₹95–100, lot size 150 shares. One lot at the upper end costs ₹15,000. A retail investor can bid for up to 13 lots (13 × ₹15,000 = ₹1,95,000, just under the ₹2 lakh retail limit). If the retail portion is subscribed 50 times, most applicants get nothing; the lucky ones usually get one lot.',
   tags: ['ipo', 'primary-market', 'beginner'],
   related: ['primary-vs-secondary-market', 'asba-and-upi-mandate', 'what-is-a-share', 'kyc-basics'],
+  checked: '2026-12',
   sources: [
-    { t: 'Initial public offering — Wikipedia', u: 'https://en.wikipedia.org/wiki/Initial_public_offering', k: 'wiki' },
-    { t: 'Initial Public Offering (IPO) — Investopedia', u: 'https://www.investopedia.com/terms/i/ipo.asp', k: 'reference' }
+    { t: 'IPOs to compulsorily have T+3 listing from today — Business Today', u: 'https://www.businesstoday.in/markets/ipo-corner/story/ipos-to-compulsorily-have-t3-listing-from-today-funds-to-unblocked-earlier-407856-2023-12-01', k: 'news' },
+    { t: 'Initial public offering — Wikipedia', u: 'https://en.wikipedia.org/wiki/Initial_public_offering', k: 'wiki', unverified: true },
+    { t: 'Initial Public Offering (IPO) — Investopedia', u: 'https://www.investopedia.com/terms/i/ipo.asp', k: 'reference', unverified: true }
   ]
 },
 {
@@ -55,9 +59,11 @@ window.SITE.concepts.push(
   example: 'A company raises ₹500 crore in an IPO at ₹100 a share — that is the primary market. A year later the share trades at ₹160 on the NSE. When you buy 50 shares for ₹8,000, the money goes to the seller, a fellow investor — that is the secondary market.',
   tags: ['market-structure', 'beginner'],
   related: ['how-an-ipo-works', 'order-book-and-matching', 'derivatives-and-f-and-o'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Primary market — Wikipedia', u: 'https://en.wikipedia.org/wiki/Primary_market', k: 'wiki' },
-    { t: 'Secondary market — Wikipedia', u: 'https://en.wikipedia.org/wiki/Secondary_market', k: 'wiki' }
+    { t: 'Primary market — Wikipedia', u: 'https://en.wikipedia.org/wiki/Primary_market', k: 'wiki', unverified: true },
+    { t: 'Secondary market — Wikipedia', u: 'https://en.wikipedia.org/wiki/Secondary_market', k: 'wiki', unverified: true }
   ]
 },
 {
@@ -69,14 +75,16 @@ window.SITE.concepts.push(
     'Until the late 1990s, shares were paper certificates. They could be forged, stolen, lost in the post or delayed in transfer for months — problems exposed in the scams of the 1990s. The **Depositories Act, 1996** allowed shares to be held in electronic or **dematerialised (demat)** form.',
     'India has two depositories: **NSDL** (National Securities Depository Ltd, started 1996) and **CDSL** (Central Depository Services Ltd, started 1999). They are like central ledgers recording who owns which security. You do not deal with them directly; you open a demat account through a **depository participant (DP)** — usually your broker or bank.',
     'Your **trading account** is used to place buy and sell orders on the exchange; your **demat account** is where the shares actually sit. When you buy, shares are credited to your demat account after settlement; when you sell, they are debited. Mutual fund units, ETFs, bonds and government securities can also be held in demat.',
-    'Safeguards matter: shares in your demat account are in your name, not your broker’s. Since 2022, selling from demat requires an electronic authorisation (eDIS/TPIN or a power of attorney), and depositories send you statements and alerts. Check your **CAS** (Consolidated Account Statement) regularly.'
+    'Safeguards matter: shares in your demat account are in your name, not your broker’s. Selling from demat requires an electronic authorisation (eDIS with a TPIN and OTP, or a power of attorney given to the broker), and depositories send you statements and alerts. Check your **CAS** (Consolidated Account Statement) regularly.'
   ],
   example: 'You buy 20 shares on Monday. On Tuesday (T+1), the clearing corporation delivers them and CDSL updates its records: your demat account shows +20 shares under your 16-digit beneficiary ID. When you later sell 5 of them, you authorise the debit with your TPIN and 5 shares leave your account.',
   tags: ['demat', 'depository', 'beginner'],
   related: ['settlement-cycle-explained', 'kyc-basics', 'what-is-a-share'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'National Securities Depository Limited — Wikipedia', u: 'https://en.wikipedia.org/wiki/National_Securities_Depository_Limited', k: 'wiki' },
-    { t: 'Central Depository Services — Wikipedia', u: 'https://en.wikipedia.org/wiki/Central_Depository_Services', k: 'wiki' }
+    { t: 'National Securities Depository Limited — Wikipedia', u: 'https://en.wikipedia.org/wiki/National_Securities_Depository_Limited', k: 'wiki', unverified: true },
+    { t: 'Central Depository Services — Wikipedia', u: 'https://en.wikipedia.org/wiki/Central_Depository_Services', k: 'wiki', unverified: true }
   ]
 },
 {
@@ -95,9 +103,12 @@ window.SITE.concepts.push(
   viz: 'order-book',
   tags: ['order-book', 'microstructure'],
   related: ['order-types', 'settlement-cycle-explained', 'circuit-breakers-and-price-bands'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Order (exchange) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Order_(exchange)', k: 'wiki' },
-    { t: 'Order matching system — Wikipedia', u: 'https://en.wikipedia.org/wiki/Order_matching_system', k: 'wiki' }
+    { t: 'NSE — Equity market pre-open', u: 'https://www.nseindia.com/static/products-services/equity-market-pre-open', k: 'official' },
+    { t: 'Order (exchange) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Order_(exchange)', k: 'wiki', unverified: true },
+    { t: 'Order matching system — Wikipedia', u: 'https://en.wikipedia.org/wiki/Order_matching_system', k: 'wiki', unverified: true }
   ]
 },
 {
@@ -115,9 +126,11 @@ window.SITE.concepts.push(
   example: 'You bought at ₹500 and want to cap your loss near 4%. You place an SL sell with trigger ₹480 and limit ₹478. If the price trades at ₹480, a sell order at ₹478 or better goes to the exchange. If bad news makes the stock open at ₹460, your limit order will not fill until the price returns to ₹478 — an SL-M would have sold near ₹460 instead.',
   tags: ['orders', 'beginner'],
   related: ['order-book-and-matching', 'using-stop-losses', 'margin-and-leverage'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Order (exchange) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Order_(exchange)', k: 'wiki' },
-    { t: 'Stop-Loss Order — Investopedia', u: 'https://www.investopedia.com/terms/s/stop-lossorder.asp', k: 'reference' }
+    { t: 'Order (exchange) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Order_(exchange)', k: 'wiki', unverified: true },
+    { t: 'Stop-Loss Order — Investopedia', u: 'https://www.investopedia.com/terms/s/stop-lossorder.asp', k: 'reference', unverified: true }
   ]
 },
 {
@@ -128,17 +141,20 @@ window.SITE.concepts.push(
   body: [
     'When you click “buy”, the trade is matched instantly, but the shares and money change hands later, at **settlement**. “T” is the trade date; **T+1** means settlement on the next working day (weekends and exchange holidays do not count).',
     'Between the trade and settlement, the **clearing corporation** (such as NSE Clearing or Indian Clearing Corporation) steps in as the buyer to every seller and the seller to every buyer — this is called **novation**. It nets each broker’s obligations, collects funds and securities, and guarantees settlement from its settlement guarantee fund if a broker defaults.',
-    'India has shortened the cycle steadily: from weekly “account period” settlement and the badla carry-forward system in the 1990s, to rolling T+5, T+3 (2002), T+2 (2003), and **T+1**, introduced in phases from February 2022 and completed for all stocks in January 2023. In 2024 an optional **same-day (T+0)** settlement was launched for a limited set of stocks.',
+    'India has shortened the cycle steadily: from weekly “account period” settlement and the badla carry-forward system in the 1990s, to rolling T+5, T+3 (2002), T+2 (2003), and **T+1**, introduced in phases from February 2022 and completed by January 2023. In 2024 an optional **same-day (T+0)** settlement was launched for a limited set of stocks.',
     'Why it matters: faster settlement means less time during which a counterparty could fail, less capital tied up as margin, and quicker access to your sale proceeds. It also means the sale of shares you already hold must be backed by those shares being in your demat account (or blocked) — you cannot sell what you do not have except intraday.',
-    'Corporate actions use settlement too: to receive a dividend you must hold the shares on the **record date**; with T+1, the **ex-date** is generally the same day as the record date, so you must have bought by the previous trading day.'
+    'Corporate actions use settlement too: to receive a dividend you must hold the shares on the **record date**; under the T+1 cycle, the **ex-date** is generally the same day as the record date (check the exchange’s corporate-action notice), so you must have bought by the previous trading day.'
   ],
   example: 'You buy 100 shares on Friday. Saturday and Sunday are not working days, so T+1 is Monday: the shares are credited to your demat account on Monday. If you had sold shares on Friday instead, the sale proceeds would be credited to your broker on Monday and the broker then releases them to your bank as per its payout process.',
   viz: 't-plus-settlement',
   tags: ['settlement', 'clearing'],
   related: ['demat-account-and-depositories', 'order-book-and-matching', 'short-selling-and-slb'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Settlement (finance) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Settlement_(finance)', k: 'wiki' },
-    { t: 'NSE — official website', u: 'https://www.nseindia.com/', k: 'official' }
+    { t: 'NSE — T+0 settlement cycle', u: 'https://www.nseindia.com/static/products-services/t0-settlement-cycle', k: 'official' },
+    { t: 'Settlement (finance) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Settlement_(finance)', k: 'wiki', unverified: true },
+    { t: 'NSE — official website', u: 'https://www.nseindia.com/', k: 'official', unverified: true }
   ]
 },
 {
@@ -148,7 +164,7 @@ window.SITE.concepts.push(
   summary: 'An index tracks the combined price movement of a basket of stocks. The Sensex (30 stocks on BSE) and NIFTY 50 (50 stocks on NSE) are weighted by free-float market capitalisation.',
   body: [
     'A **stock index** is a single number that summarises how a group of shares is doing. When news says “the market rose 1%”, it usually means the **Sensex** or **NIFTY 50** rose 1%.',
-    'The **S&P BSE Sensex** (now usually just “Sensex”) has 30 large, liquid companies; it was launched in 1986 with a base value of 100 in 1978–79. The **NIFTY 50** from NSE Indices has 50 companies across sectors; it was launched in 1996 with a base value of 1,000. There are also sector indices (NIFTY Bank, NIFTY IT), broader ones (NIFTY 500) and size-based ones (midcap, smallcap).',
+    'The **S&P BSE Sensex** (now usually just “Sensex”) has 30 large, liquid companies; it was launched in 1986 with a base value of 100 in 1978–79. The **NIFTY 50** from NSE Indices has 50 companies across sectors; it was launched in 1995–96 with a base value of 1,000 (base date November 1995). There are also sector indices (NIFTY Bank, NIFTY IT), broader ones (NIFTY 500) and size-based ones (midcap, smallcap).',
     'Most indices are **free-float market-cap weighted**. Market cap is price × total shares. But promoters and governments often hold large stakes that are rarely traded, so the index counts only the **free float** — shares available to the public — using an *investable weight factor (IWF)*. A company with a huge promoter holding gets a smaller weight than its total market cap would suggest. Both Sensex and NIFTY moved to free-float weighting in the 2000s.',
     'Weights are also capped so that no single stock dominates, and index committees review the constituents periodically, adding or removing companies based on size and liquidity. These changes matter: index funds and ETFs must buy additions and sell deletions.',
     'Indices are the underlying for index funds, ETFs and the hugely traded index futures and options. They are a benchmark — a fund manager who cannot beat the NIFTY after fees is worth questioning.'
@@ -158,6 +174,7 @@ window.SITE.concepts.push(
   viz: 'index-weights',
   tags: ['indices', 'sensex', 'nifty'],
   related: ['market-capitalisation', 'etfs-and-index-funds', 'circuit-breakers-and-price-bands'],
+  checked: '2026-12',
   sources: [
     { t: 'BSE SENSEX — Wikipedia', u: 'https://en.wikipedia.org/wiki/BSE_SENSEX', k: 'wiki' },
     { t: 'NIFTY 50 — Wikipedia', u: 'https://en.wikipedia.org/wiki/NIFTY_50', k: 'wiki' }
@@ -179,9 +196,11 @@ window.SITE.concepts.push(
   example: 'A company has 50 crore shares trading at ₹400. Market cap = 50 crore × ₹400 = ₹20,000 crore. If it has ₹3,000 crore of debt and ₹1,000 crore of cash, EV ≈ ₹22,000 crore.',
   tags: ['valuation', 'beginner'],
   related: ['price-to-earnings-ratio', 'stock-market-indices', 'what-is-a-share'],
+  checked: '2026-12',
   sources: [
-    { t: 'Market capitalization — Wikipedia', u: 'https://en.wikipedia.org/wiki/Market_capitalization', k: 'wiki' },
-    { t: 'AMFI — official website', u: 'https://www.amfiindia.com/', k: 'official' }
+    { t: 'AMFI — Categorization of stocks', u: 'https://amfiindia.com/research-information/other-data/categorization-of-stocks', k: 'official' },
+    { t: 'Market capitalization — Wikipedia', u: 'https://en.wikipedia.org/wiki/Market_capitalization', k: 'wiki', unverified: true },
+    { t: 'AMFI — official website', u: 'https://www.amfiindia.com/', k: 'official', unverified: true }
   ]
 },
 {
@@ -200,9 +219,11 @@ window.SITE.concepts.push(
   example: 'A company earned ₹600 crore net profit with 20 crore shares, so EPS = ₹30. At a share price of ₹600, P/E = 600 ÷ 30 = 20 and the earnings yield is 5%. If profit grows 20% next year to EPS ₹36 and the price stays at ₹600, the P/E falls to about 16.7.',
   tags: ['valuation', 'fundamentals'],
   related: ['market-capitalisation', 'dividends-bonus-and-splits', 'what-is-a-share'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Price-to-Earnings (P/E) Ratio — Investopedia', u: 'https://www.investopedia.com/terms/p/price-earningsratio.asp', k: 'reference' },
-    { t: 'Earnings per share — Wikipedia', u: 'https://en.wikipedia.org/wiki/Earnings_per_share', k: 'wiki' }
+    { t: 'Price-to-Earnings (P/E) Ratio — Investopedia', u: 'https://www.investopedia.com/terms/p/price-earningsratio.asp', k: 'reference', unverified: true },
+    { t: 'Earnings per share — Wikipedia', u: 'https://en.wikipedia.org/wiki/Earnings_per_share', k: 'wiki', unverified: true }
   ]
 },
 {
@@ -220,9 +241,12 @@ window.SITE.concepts.push(
   example: 'You hold 100 shares at ₹1,000 (₹1,00,000). After a 1:1 bonus you hold 200 shares at about ₹500 — still ₹1,00,000. After a split from face value ₹10 to ₹2 instead, you would hold 500 shares at about ₹200. If the company then pays a dividend of ₹4 per share on 500 shares, you receive ₹2,000 (taxable at your slab rate).',
   tags: ['corporate-actions', 'beginner'],
   related: ['what-is-a-share', 'price-to-earnings-ratio', 'settlement-cycle-explained'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Dividend — Wikipedia', u: 'https://en.wikipedia.org/wiki/Dividend', k: 'wiki' },
-    { t: 'Stock split — Wikipedia', u: 'https://en.wikipedia.org/wiki/Stock_split', k: 'wiki' }
+    { t: 'Dividend distribution tax — Wikipedia', u: 'https://en.wikipedia.org/wiki/Dividend_distribution_tax', k: 'wiki' },
+    { t: 'Dividend — Wikipedia', u: 'https://en.wikipedia.org/wiki/Dividend', k: 'wiki', unverified: true },
+    { t: 'Stock split — Wikipedia', u: 'https://en.wikipedia.org/wiki/Stock_split', k: 'wiki', unverified: true }
   ]
 },
 {
@@ -242,9 +266,11 @@ window.SITE.concepts.push(
   viz: 'compounding-sip',
   tags: ['mutual-funds', 'sip', 'beginner'],
   related: ['etfs-and-index-funds', 'compounding', 'diversification'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Mutual fund — Wikipedia', u: 'https://en.wikipedia.org/wiki/Mutual_fund', k: 'wiki' },
-    { t: 'AMFI — official website', u: 'https://www.amfiindia.com/', k: 'official' }
+    { t: 'Mutual fund — Wikipedia', u: 'https://en.wikipedia.org/wiki/Mutual_fund', k: 'wiki', unverified: true },
+    { t: 'AMFI — official website', u: 'https://www.amfiindia.com/', k: 'official', unverified: true }
   ]
 },
 {
@@ -262,9 +288,11 @@ window.SITE.concepts.push(
   example: 'You invest ₹10 lakh for 20 years. Suppose the index grows 12% a year. A fund costing 0.05% a year nets about 11.95% and ends near ₹95.6 lakh; a fund costing 1.5% nets about 10.5% and ends near ₹73.7 lakh. The ₹22 lakh difference is purely the cost.',
   tags: ['etf', 'index-funds', 'passive'],
   related: ['mutual-funds-and-sip', 'stock-market-indices', 'compounding'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Exchange-traded fund — Wikipedia', u: 'https://en.wikipedia.org/wiki/Exchange-traded_fund', k: 'wiki' },
-    { t: 'Index fund — Wikipedia', u: 'https://en.wikipedia.org/wiki/Index_fund', k: 'wiki' }
+    { t: 'Exchange-traded fund — Wikipedia', u: 'https://en.wikipedia.org/wiki/Exchange-traded_fund', k: 'wiki', unverified: true },
+    { t: 'Index fund — Wikipedia', u: 'https://en.wikipedia.org/wiki/Index_fund', k: 'wiki', unverified: true }
   ]
 },
 {
@@ -283,9 +311,11 @@ window.SITE.concepts.push(
   example: 'A bond with face value ₹1,000 pays a 7% coupon (₹70 a year). If market rates rise and its price falls to ₹950, the current yield becomes 70 ÷ 950 ≈ 7.37%. If rates fall and the price rises to ₹1,050, the current yield drops to about 6.67%.',
   tags: ['bonds', 'fixed-income', 'rbi'],
   related: ['mutual-funds-and-sip', 'option-rho', 'compounding'],
+  checked: '2026-12',
   sources: [
-    { t: 'Bond (finance) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Bond_(finance)', k: 'wiki' },
-    { t: 'RBI Retail Direct', u: 'https://rbiretaildirect.org.in/', k: 'official' }
+    { t: 'RBI — Retail Direct scheme press release', u: 'https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=51883', k: 'official' },
+    { t: 'Bond (finance) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Bond_(finance)', k: 'wiki', unverified: true },
+    { t: 'RBI Retail Direct', u: 'https://rbiretaildirect.org.in/', k: 'official', unverified: true }
   ]
 },
 {
@@ -297,14 +327,16 @@ window.SITE.concepts.push(
     '**KYC (Know Your Customer)** rules exist to prevent fraud, money laundering and the use of fake or borrowed (“benami”) accounts. They come from the Prevention of Money Laundering Act and SEBI regulations.',
     'For a trading and demat account you typically provide your **PAN** (mandatory for securities transactions), proof of address (often Aadhaar via e-KYC or DigiLocker), a photo, signature, bank details and, for F&O, proof of income. Many brokers complete **in-person verification** through a short video call.',
     'Your KYC is uploaded to a **KYC Registration Agency (KRA)** such as CVL (a CDSL company) or NDML (an NSDL company), and also to the government’s **CKYC** registry. Other intermediaries — a mutual fund, another broker — can then fetch your verified record, so you do not repeat the process.',
-    'Keep KYC details current: SEBI requires a valid **nomination** (or an explicit opt-out), and accounts with incomplete details such as mobile number, email, or PAN–Aadhaar link can be frozen or put on hold. Also, never let anyone else trade in your account; “account renting” is illegal and you remain responsible.'
+    'Keep KYC details current: SEBI requires a valid **nomination** (or an explicit opt-out), and accounts with incomplete details such as mobile number, email, or PAN–Aadhaar link may face restrictions. Also, never let anyone else trade in your account; “account renting” is illegal and you remain responsible.'
   ],
   example: 'To open an account with an online broker, you enter your PAN, authenticate Aadhaar with an OTP, link your bank account, upload a signature, do a 30-second video verification and e-sign the forms. The broker checks the KRA, and within a day or two your trading and demat accounts are active.',
   tags: ['kyc', 'regulation', 'beginner'],
   related: ['demat-account-and-depositories', 'asba-and-upi-mandate', 'how-an-ipo-works'],
+  checked: '2026-12',
   sources: [
-    { t: 'Know your customer — Wikipedia', u: 'https://en.wikipedia.org/wiki/Know_your_customer', k: 'wiki' },
-    { t: 'SEBI Investor Website', u: 'https://investor.sebi.gov.in/', k: 'official' }
+    { t: 'SEBI Investor — KYC', u: 'https://investor.sebi.gov.in/pdf/reference-material/ppt/PPT-22-KYC.pdf', k: 'official' },
+    { t: 'Know your customer — Wikipedia', u: 'https://en.wikipedia.org/wiki/Know_your_customer', k: 'wiki', unverified: true },
+    { t: 'SEBI Investor Website', u: 'https://investor.sebi.gov.in/', k: 'official', unverified: true }
   ]
 },
 {
@@ -313,17 +345,21 @@ window.SITE.concepts.push(
   category: 'regulation',
   summary: 'ASBA (Application Supported by Blocked Amount) lets you apply for IPOs while your money stays in your own bank account, merely blocked; UPI mandates let retail investors do this from a phone.',
   body: [
-    'Before ASBA, IPO applicants sent cheques and waited weeks for refunds if they were not allotted shares — while the company and bankers kept the money. **ASBA**, introduced by SEBI in 2008 and later made mandatory for public issues, changed this: your bank **blocks** the application amount in your account. It keeps earning interest and is only debited if you get an allotment; otherwise the block is released.',
-    'From 2019 SEBI added **UPI** as a way to create the block: you apply in your broker’s app, enter your UPI ID, and approve a **mandate** request in your UPI app. Individual investors can use UPI for applications up to ₹5 lakh. The mandate must be approved before the bidding deadline, or the application is rejected.',
-    'The same blocked-amount idea has since been extended to secondary-market trading on an optional basis: instead of transferring money to your broker, funds can be blocked in your bank account and debited only on settlement, reducing the risk of a broker misusing client money.',
+    'Before ASBA, IPO applicants sent cheques and waited weeks for refunds if they were not allotted shares — while the company and bankers kept the money. **ASBA**, introduced by SEBI in the late 2000s and later made mandatory for public issues, changed this: your bank **blocks** the application amount in your account. It keeps earning interest and is only debited if you get an allotment; otherwise the block is released.',
+    'From 2018–19 SEBI added **UPI** as a way to create the block: you apply in your broker’s app, enter your UPI ID, and approve a **mandate** request in your UPI app. Individual investors can use UPI for applications up to ₹5 lakh. The mandate must be approved before the bidding deadline, or the application is rejected.',
+    'The same blocked-amount idea has since been extended to secondary-market trading (a UPI block facility, optional for investors since January 2024; from February 2025 larger brokers must offer it or a 3-in-1 account): instead of transferring money to your broker, funds can be blocked in your bank account and debited only on settlement, reducing the risk of a broker misusing client money.',
     'Practical tips: ensure the UPI ID belongs to the same person as the PAN on the application; one application per PAN per category; and check the bank-account block before the issue closes.'
   ],
   example: 'You bid for one lot of an IPO worth ₹14,800 using your UPI ID. Your bank blocks ₹14,800. The issue is oversubscribed and you are not allotted; the block is released after the basis of allotment is finalised — no money ever left your account. Had you been allotted, ₹14,800 would be debited and the shares credited to your demat before listing.',
   tags: ['ipo', 'regulation', 'upi'],
   related: ['how-an-ipo-works', 'kyc-basics', 'primary-vs-secondary-market'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Unified Payments Interface — Wikipedia', u: 'https://en.wikipedia.org/wiki/Unified_Payments_Interface', k: 'wiki' },
-    { t: 'SEBI — official website', u: 'https://www.sebi.gov.in/', k: 'official' }
+    { t: 'NPCI — IPO UPI FAQs', u: 'https://npci.org.in/what-we-do/ipo/faqs', k: 'official' },
+    { t: 'NSE — UPI trading through block mechanism for secondary markets', u: 'https://www.nseindia.com/resources/nse-trading-through-block-mechanism-for-secondary-markets', k: 'official' },
+    { t: 'Unified Payments Interface — Wikipedia', u: 'https://en.wikipedia.org/wiki/Unified_Payments_Interface', k: 'wiki', unverified: true },
+    { t: 'SEBI — official website', u: 'https://www.sebi.gov.in/', k: 'official', unverified: true }
   ]
 },
 {
@@ -332,8 +368,8 @@ window.SITE.concepts.push(
   category: 'market-structure',
   summary: 'Indian exchanges halt the whole market if the Sensex or NIFTY moves 10%, 15% or 20% in a day, and limit how far individual stocks can move using price bands, to slow down panic and manipulation.',
   body: [
-    '**Market-wide circuit breakers** are triggered when either the Sensex or the NIFTY 50 moves 10%, 15% or 20% from the previous close, up or down. Trading in all equity and equity-derivative contracts stops across exchanges for a period that depends on the level and the time of day: a 10% move before 1 pm halts trading for 45 minutes; a 15% move before 1 pm halts it for 1 hour 45 minutes; a 20% move at any time closes the market for the day. Later in the day, the halts are shorter or the market simply continues.',
-    'These have been triggered rarely; the most recent cases were during the COVID-19 crash of March 2020, when the market hit the 10% lower circuit on two days.',
+    '**Market-wide circuit breakers** are triggered when either the Sensex or the NIFTY 50 moves 10%, 15% or 20% from the previous close, up or down. Trading in all equity and equity-derivative contracts stops across exchanges for a period that depends on the level and the time of day: a 10% move before 1 pm halts trading for 45 minutes; a 15% move triggers a much longer halt; a 20% move closes the market for the day. A 10% move between 1 pm and 2:30 pm halts trading for only 15 minutes, and after 2:30 pm the market simply continues. Check NSE’s circuit-breaker page for the current table.',
+    'These have been triggered rarely; the best-known recent case was the COVID-19 crash of March 2020 (for example 23 March 2020, when trading halted for 45 minutes after a 10% fall).',
     '**Stock price bands** limit how far an individual share can move in a day — typically 2%, 5%, 10% or 20% from the previous close, depending on the stock’s category and surveillance status. When a stock hits its **upper circuit**, there are only buyers; at the **lower circuit**, only sellers, and you may be unable to exit.',
     'Stocks that have futures and options do not have these fixed bands; instead they have wider **dynamic price bands** that the exchange can relax in steps if the price keeps approaching the limit.',
     'Exchanges also place stocks under surveillance frameworks such as **ASM** (Additional Surveillance Measure) and **GSM** (Graded Surveillance Measure), which can mean tighter bands, higher margins or trade-for-trade settlement. These are warning signs, not endorsements.'
@@ -341,9 +377,13 @@ window.SITE.concepts.push(
   example: 'A stock in the 5% band closed yesterday at ₹200, so today it can trade only between ₹190 and ₹210. If good news pushes it to ₹210 with lakhs of buy orders and no sellers, it is “locked in upper circuit” — holders are happy, but buyers wait in a queue that may not fill.',
   tags: ['circuit-breaker', 'surveillance', 'market-structure'],
   related: ['order-book-and-matching', 'stock-market-indices', 'margin-and-leverage'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Trading curb — Wikipedia', u: 'https://en.wikipedia.org/wiki/Trading_curb', k: 'wiki' },
-    { t: 'NSE — official website', u: 'https://www.nseindia.com/', k: 'official' }
+    { t: 'NSE — Equity market circuit breakers', u: 'https://www.nseindia.com/static/products-services/equity-market-circuit-breakers', k: 'official' },
+    { t: 'NSE — Equity market price bands', u: 'https://www.nseindia.com/static/products-services/equity-market-price-bands', k: 'official' },
+    { t: 'Trading curb — Wikipedia', u: 'https://en.wikipedia.org/wiki/Trading_curb', k: 'wiki', unverified: true },
+    { t: 'NSE — official website', u: 'https://www.nseindia.com/', k: 'official', unverified: true }
   ]
 },
 {
@@ -363,9 +403,11 @@ window.SITE.concepts.push(
   viz: 'compounding-sip',
   tags: ['compounding', 'beginner', 'long-term'],
   related: ['mutual-funds-and-sip', 'drawdown-and-recovery', 'etfs-and-index-funds'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Compound interest — Wikipedia', u: 'https://en.wikipedia.org/wiki/Compound_interest', k: 'wiki' },
-    { t: 'Rule of 72 — Wikipedia', u: 'https://en.wikipedia.org/wiki/Rule_of_72', k: 'wiki' }
+    { t: 'Compound interest — Wikipedia', u: 'https://en.wikipedia.org/wiki/Compound_interest', k: 'wiki', unverified: true },
+    { t: 'Rule of 72 — Wikipedia', u: 'https://en.wikipedia.org/wiki/Rule_of_72', k: 'wiki', unverified: true }
   ]
 }
 );

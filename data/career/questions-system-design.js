@@ -13,8 +13,8 @@ window.SITE.questions.push({
   tags: ['system-design', 'interview-approach'],
   related: ['q-sd-scaling-basics', 'q-sd-url-shortener'],
   sources: [
-    { t: 'Back-of-the-envelope calculation — Wikipedia', u: 'https://en.wikipedia.org/wiki/Back-of-the-envelope_calculation', k: 'wiki' },
-    { t: 'Scalability — Wikipedia', u: 'https://en.wikipedia.org/wiki/Scalability', k: 'wiki' }
+    { t: 'Back-of-the-envelope calculation — Wikipedia', u: 'https://en.wikipedia.org/wiki/Back-of-the-envelope_calculation', k: 'wiki', unverified: true },
+    { t: 'Scalability — Wikipedia', u: 'https://en.wikipedia.org/wiki/Scalability', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-sd-scaling-basics',
@@ -30,8 +30,8 @@ window.SITE.questions.push({
   tags: ['system-design', 'scalability'],
   related: ['q-net-load-balancer', 'q-sd-caching-strategies', 'q-db-sharding-replication'],
   sources: [
-    { t: 'Scalability — Wikipedia', u: 'https://en.wikipedia.org/wiki/Scalability', k: 'wiki' },
-    { t: 'The Twelve-Factor App', u: 'https://12factor.net/', k: 'reference' }
+    { t: 'Scalability — Wikipedia', u: 'https://en.wikipedia.org/wiki/Scalability', k: 'wiki', unverified: true },
+    { t: 'The Twelve-Factor App', u: 'https://12factor.net/', k: 'reference', unverified: true }
   ]
 }, {
   id: 'q-sd-url-shortener',
@@ -49,8 +49,8 @@ window.SITE.questions.push({
   tags: ['system-design', 'case-study'],
   related: ['q-sd-unique-id', 'q-sd-caching-strategies', 'q-sd-approach'],
   sources: [
-    { t: 'URL shortening — Wikipedia', u: 'https://en.wikipedia.org/wiki/URL_shortening', k: 'wiki' },
-    { t: 'Base62 — Wikipedia', u: 'https://en.wikipedia.org/wiki/Base62', k: 'wiki' }
+    { t: 'URL shortening — Wikipedia', u: 'https://en.wikipedia.org/wiki/URL_shortening', k: 'wiki', unverified: true },
+    { t: 'Base62 — Wikipedia', u: 'https://en.wikipedia.org/wiki/Base62', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-sd-rate-limiter',
@@ -67,8 +67,8 @@ window.SITE.questions.push({
   tags: ['system-design', 'case-study', 'api'],
   related: ['q-sd-distributed-cache', 'q-net-http-methods-status'],
   sources: [
-    { t: 'Token bucket — Wikipedia', u: 'https://en.wikipedia.org/wiki/Token_bucket', k: 'wiki' },
-    { t: 'Rate limiting — Wikipedia', u: 'https://en.wikipedia.org/wiki/Rate_limiting', k: 'wiki' }
+    { t: 'Token bucket — Wikipedia', u: 'https://en.wikipedia.org/wiki/Token_bucket', k: 'wiki', unverified: true },
+    { t: 'Rate limiting — Wikipedia', u: 'https://en.wikipedia.org/wiki/Rate_limiting', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-sd-chat-app',
@@ -79,7 +79,7 @@ window.SITE.questions.push({
     '**Requirements:** 1:1 and group chat, sent/delivered/read ticks, last seen/online, offline delivery, media sharing, message history. Huge scale, low latency; ordering within a conversation matters.',
     '**Connections:** each online client keeps a persistent **WebSocket** (or MQTT-style) connection to a **chat gateway** server. A presence/session store (Redis) maps `user_id → gateway server`.',
     '**Send flow:** A sends a message → gateway → chat service assigns a per-conversation sequence number / timestamp and **persists** it → looks up B’s gateway → pushes it. B’s client ACKs → “delivered” tick sent back to A. If B is offline, the message waits in B’s inbox, and a push notification goes via FCM/APNs; on reconnect B syncs everything after its last seen sequence number.',
-    '**Storage:** messages in a wide-column store partitioned by `conversation_id` and sorted by sequence (Cassandra/HBase style) — write-heavy and naturally time-ordered. Media goes to object storage plus a CDN; messages carry only the media URL. (WhatsApp itself keeps messages on servers only until delivered, plus end-to-end encryption — worth a mention.)',
+    '**Storage:** messages in a wide-column store partitioned by `conversation_id` and sorted by sequence (Cassandra/HBase style) — write-heavy and naturally time-ordered. Media goes to object storage plus a CDN; messages carry only the media URL. (WhatsApp uses end-to-end encryption based on the Signal Protocol, so servers cannot read message content — worth a mention; check its security whitepaper for what the servers retain.)',
     '**Groups:** fan-out on write to each member’s inbox for small groups; for very large groups, store once and have members pull.',
     '- Presence: heartbeats with TTL keys; publish status changes only to contacts who are online, and throttle them.\n- Idempotent message IDs generated on the client let retries avoid duplicates.'
   ],
@@ -87,8 +87,8 @@ window.SITE.questions.push({
   tags: ['system-design', 'case-study', 'real-time'],
   related: ['q-net-websockets-polling', 'q-sd-notification-system', 'q-sd-message-queues'],
   sources: [
-    { t: 'RFC 6455: The WebSocket Protocol', u: 'https://www.rfc-editor.org/rfc/rfc6455', k: 'reference' },
-    { t: 'WhatsApp — Wikipedia', u: 'https://en.wikipedia.org/wiki/WhatsApp', k: 'wiki' }
+    { t: 'RFC 6455: The WebSocket Protocol', u: 'https://www.rfc-editor.org/rfc/rfc6455', k: 'reference', unverified: true },
+    { t: 'WhatsApp — Wikipedia', u: 'https://en.wikipedia.org/wiki/WhatsApp', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-sd-news-feed',
@@ -107,7 +107,7 @@ window.SITE.questions.push({
   tags: ['system-design', 'case-study'],
   related: ['q-sd-caching-strategies', 'q-sd-message-queues'],
   sources: [
-    { t: 'Cache (computing) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cache_(computing)', k: 'wiki' },
+    { t: 'Cache (computing) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cache_(computing)', k: 'wiki', unverified: true },
     { t: 'Redis documentation', u: 'https://redis.io/docs/latest/', k: 'docs' }
   ]
 }, {
@@ -124,8 +124,8 @@ window.SITE.questions.push({
   tags: ['system-design', 'case-study', 'payments'],
   related: ['q-db-acid', 'q-net-http-methods-status', 'q-sd-message-queues'],
   sources: [
-    { t: 'Unified Payments Interface — Wikipedia', u: 'https://en.wikipedia.org/wiki/Unified_Payments_Interface', k: 'wiki' },
-    { t: 'Idempotence — Wikipedia', u: 'https://en.wikipedia.org/wiki/Idempotence', k: 'wiki' }
+    { t: 'Unified Payments Interface — Wikipedia', u: 'https://en.wikipedia.org/wiki/Unified_Payments_Interface', k: 'wiki', unverified: true },
+    { t: 'Idempotence — Wikipedia', u: 'https://en.wikipedia.org/wiki/Idempotence', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-sd-ticket-booking',
@@ -143,8 +143,8 @@ window.SITE.questions.push({
   tags: ['system-design', 'case-study', 'concurrency'],
   related: ['q-db-locking', 'q-sd-payment-system', 'q-sd-rate-limiter'],
   sources: [
-    { t: 'Indian Railway Catering and Tourism Corporation — Wikipedia', u: 'https://en.wikipedia.org/wiki/Indian_Railway_Catering_and_Tourism_Corporation', k: 'wiki' },
-    { t: 'Optimistic concurrency control — Wikipedia', u: 'https://en.wikipedia.org/wiki/Optimistic_concurrency_control', k: 'wiki' }
+    { t: 'Indian Railway Catering and Tourism Corporation — Wikipedia', u: 'https://en.wikipedia.org/wiki/Indian_Railway_Catering_and_Tourism_Corporation', k: 'wiki', unverified: true },
+    { t: 'Optimistic concurrency control — Wikipedia', u: 'https://en.wikipedia.org/wiki/Optimistic_concurrency_control', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-sd-ride-hailing',
@@ -162,8 +162,8 @@ window.SITE.questions.push({
   tags: ['system-design', 'case-study', 'geo'],
   related: ['q-sd-chat-app', 'q-sd-message-queues'],
   sources: [
-    { t: 'Geohash — Wikipedia', u: 'https://en.wikipedia.org/wiki/Geohash', k: 'wiki' },
-    { t: 'Quadtree — Wikipedia', u: 'https://en.wikipedia.org/wiki/Quadtree', k: 'wiki' }
+    { t: 'Geohash — Wikipedia', u: 'https://en.wikipedia.org/wiki/Geohash', k: 'wiki', unverified: true },
+    { t: 'Quadtree — Wikipedia', u: 'https://en.wikipedia.org/wiki/Quadtree', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-sd-notification-system',
@@ -179,8 +179,8 @@ window.SITE.questions.push({
   tags: ['system-design', 'case-study', 'queues'],
   related: ['q-sd-message-queues', 'q-sd-rate-limiter', 'q-net-websockets-polling'],
   sources: [
-    { t: 'Message queue — Wikipedia', u: 'https://en.wikipedia.org/wiki/Message_queue', k: 'wiki' },
-    { t: 'Firebase Cloud Messaging documentation', u: 'https://firebase.google.com/docs/cloud-messaging', k: 'docs' }
+    { t: 'Message queue — Wikipedia', u: 'https://en.wikipedia.org/wiki/Message_queue', k: 'wiki', unverified: true },
+    { t: 'Firebase Cloud Messaging documentation', u: 'https://firebase.google.com/docs/cloud-messaging', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-sd-video-streaming',
@@ -189,15 +189,15 @@ window.SITE.questions.push({
   level: 'hard',
   answer: [
     '**Video on demand:** uploads go to object storage → a **transcoding pipeline** (queue + workers) converts each video into several resolutions and bitrates (240p to 4K) and cuts it into small segments (a few seconds each) with manifests for **HLS/DASH** → segments are served through a **CDN**. Players use **adaptive bitrate streaming**: they switch quality segment by segment based on measured bandwidth — essential on variable mobile networks.',
-    '**Live streaming at cricket scale:** the source feed is encoded live into segments; origin servers push to many CDN edges, often across multiple CDN providers. Indian OTT platforms have reported concurrent viewers in the crores for big matches, so:\n- Pre-scale everything **before** the match; load-test with synthetic traffic.\n- Protect the origin with multi-tier caching so millions of viewers hit edges, not origin.\n- Graceful degradation: turn off non-essential features (recommendations, comments) under load, lower default bitrate.\n- Expect spikes at toss, wickets and innings breaks when users refresh and reconnect.',
+    '**Live streaming at cricket scale:** the source feed is encoded live into segments; origin servers push to many CDN edges, often across multiple CDN providers. Disney+ Hotstar reported about 5.9 crore (59 million) peak concurrent viewers for the 2023 World Cup final, so:\n- Pre-scale everything **before** the match; load-test with synthetic traffic.\n- Protect the origin with multi-tier caching so millions of viewers hit edges, not origin.\n- Graceful degradation: turn off non-essential features (recommendations, comments) under load, lower default bitrate.\n- Expect spikes at toss, wickets and innings breaks when users refresh and reconnect.',
     '**Other services:** metadata DB, search, recommendations, watch-history, DRM and entitlement checks, analytics through a streaming pipeline.'
   ],
   followups: ['How does adaptive bitrate streaming work?', 'Why segment videos into small chunks?', 'How do you reduce live-stream latency?'],
   tags: ['system-design', 'case-study', 'cdn'],
   related: ['q-sd-caching-strategies', 'q-sd-message-queues'],
   sources: [
-    { t: 'Adaptive bitrate streaming — Wikipedia', u: 'https://en.wikipedia.org/wiki/Adaptive_bitrate_streaming', k: 'wiki' },
-    { t: 'Content delivery network — Wikipedia', u: 'https://en.wikipedia.org/wiki/Content_delivery_network', k: 'wiki' }
+    { t: 'Adaptive bitrate streaming — Wikipedia', u: 'https://en.wikipedia.org/wiki/Adaptive_bitrate_streaming', k: 'wiki', unverified: true },
+    { t: 'Content delivery network — Wikipedia', u: 'https://en.wikipedia.org/wiki/Content_delivery_network', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-sd-search-autocomplete',
@@ -215,8 +215,8 @@ window.SITE.questions.push({
   tags: ['system-design', 'case-study', 'search'],
   related: ['q-trie', 'q-js-debounce-throttle', 'q-top-k-frequent'],
   sources: [
-    { t: 'Trie — Wikipedia', u: 'https://en.wikipedia.org/wiki/Trie', k: 'wiki' },
-    { t: 'Autocomplete — Wikipedia', u: 'https://en.wikipedia.org/wiki/Autocomplete', k: 'wiki' }
+    { t: 'Trie — Wikipedia', u: 'https://en.wikipedia.org/wiki/Trie', k: 'wiki', unverified: true },
+    { t: 'Autocomplete — Wikipedia', u: 'https://en.wikipedia.org/wiki/Autocomplete', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-sd-caching-strategies',
@@ -233,7 +233,7 @@ window.SITE.questions.push({
   tags: ['system-design', 'caching'],
   related: ['q-sd-distributed-cache', 'q-lru-cache'],
   sources: [
-    { t: 'Cache (computing) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cache_(computing)', k: 'wiki' },
+    { t: 'Cache (computing) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cache_(computing)', k: 'wiki', unverified: true },
     { t: 'Redis documentation', u: 'https://redis.io/docs/latest/', k: 'docs' }
   ]
 }, {
@@ -245,14 +245,14 @@ window.SITE.questions.push({
     '**Naive sharding** with `hash(key) % N` breaks when N changes: adding one node remaps almost every key, causing a flood of cache misses that can overload the database.',
     '**Consistent hashing:** place both nodes and keys on a hash ring (e.g. 0 to 2³² − 1). A key belongs to the first node clockwise from its position. Adding or removing a node moves only about 1/N of the keys — those between it and its neighbour. **Virtual nodes** (each physical node appears at many points on the ring) spread load evenly and let stronger machines take more.',
     '**Rest of the design:**\n- Each node is an in-memory hash map with LRU eviction and TTLs.\n- **Replication** of each key to the next one or two nodes on the ring for availability.\n- Clients (or a proxy) know the ring layout via a config service.\n- Handle hot keys (replicate or add local caching) and node failures (health checks, rebalancing).',
-    'Real systems: Memcached client libraries use consistent hashing; Redis Cluster instead uses 16,384 **hash slots** assigned to nodes, a related idea. DynamoDB and Cassandra use consistent hashing for data partitioning.'
+    'Real systems: Memcached client libraries (e.g. libketama) use consistent hashing; Redis Cluster instead uses 16,384 **hash slots** assigned to nodes, a related idea. Dynamo-style stores such as Cassandra use a consistent-hashing token ring for data partitioning.'
   ],
   followups: ['What are virtual nodes and why use them?', 'How does Redis Cluster differ from consistent hashing?', 'How do you handle a hot key?'],
   tags: ['system-design', 'caching', 'distributed-systems'],
   related: ['q-sd-caching-strategies', 'q-db-sharding-replication'],
   sources: [
-    { t: 'Consistent hashing — Wikipedia', u: 'https://en.wikipedia.org/wiki/Consistent_hashing', k: 'wiki' },
-    { t: 'Redis Cluster specification', u: 'https://redis.io/docs/latest/operate/oss_and_stack/reference/cluster-spec/', k: 'docs' }
+    { t: 'Consistent hashing — Wikipedia', u: 'https://en.wikipedia.org/wiki/Consistent_hashing', k: 'wiki', unverified: true },
+    { t: 'Redis Cluster specification', u: 'https://redis.io/docs/latest/operate/oss_and_stack/reference/cluster-spec/', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-sd-message-queues',
@@ -269,8 +269,8 @@ window.SITE.questions.push({
   tags: ['system-design', 'queues', 'kafka'],
   related: ['q-sd-notification-system', 'q-sd-payment-system'],
   sources: [
-    { t: 'Apache Kafka documentation', u: 'https://kafka.apache.org/documentation/', k: 'docs' },
-    { t: 'RabbitMQ documentation', u: 'https://www.rabbitmq.com/docs', k: 'docs' }
+    { t: 'Apache Kafka documentation', u: 'https://kafka.apache.org/documentation/', k: 'docs', unverified: true },
+    { t: 'RabbitMQ documentation', u: 'https://www.rabbitmq.com/docs', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-sd-microservices-vs-monolith',
@@ -288,7 +288,7 @@ window.SITE.questions.push({
   tags: ['system-design', 'architecture'],
   related: ['q-sd-message-queues', 'q-k8s-pod-deployment-service'],
   sources: [
-    { t: 'Microservices — Wikipedia', u: 'https://en.wikipedia.org/wiki/Microservices', k: 'wiki' },
+    { t: 'Microservices — Wikipedia', u: 'https://en.wikipedia.org/wiki/Microservices', k: 'wiki', unverified: true },
     { t: 'Microservices — Martin Fowler', u: 'https://martinfowler.com/articles/microservices.html', k: 'blog' }
   ]
 }, {
@@ -305,8 +305,8 @@ window.SITE.questions.push({
   tags: ['system-design', 'distributed-systems', 'consistency'],
   related: ['q-db-cap-theorem', 'q-db-sharding-replication'],
   sources: [
-    { t: 'Eventual consistency — Wikipedia', u: 'https://en.wikipedia.org/wiki/Eventual_consistency', k: 'wiki' },
-    { t: 'Consistency model — Wikipedia', u: 'https://en.wikipedia.org/wiki/Consistency_model', k: 'wiki' }
+    { t: 'Eventual consistency — Wikipedia', u: 'https://en.wikipedia.org/wiki/Eventual_consistency', k: 'wiki', unverified: true },
+    { t: 'Consistency model — Wikipedia', u: 'https://en.wikipedia.org/wiki/Consistency_model', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-sd-unique-id',
@@ -322,7 +322,7 @@ window.SITE.questions.push({
   tags: ['system-design', 'distributed-systems'],
   related: ['q-sd-url-shortener', 'q-db-clustered-index'],
   sources: [
-    { t: 'Snowflake ID — Wikipedia', u: 'https://en.wikipedia.org/wiki/Snowflake_ID', k: 'wiki' },
+    { t: 'Snowflake ID — Wikipedia', u: 'https://en.wikipedia.org/wiki/Snowflake_ID', k: 'wiki', unverified: true },
     { t: 'RFC 9562: Universally Unique IDentifiers (UUIDs)', u: 'https://www.rfc-editor.org/rfc/rfc9562', k: 'reference' }
   ]
 }, {
@@ -340,8 +340,8 @@ window.SITE.questions.push({
   tags: ['system-design', 'case-study', 'storage'],
   related: ['q-sd-notification-system', 'q-sd-consistency-models'],
   sources: [
-    { t: 'Object storage — Wikipedia', u: 'https://en.wikipedia.org/wiki/Object_storage', k: 'wiki' },
-    { t: 'Amazon S3 documentation', u: 'https://docs.aws.amazon.com/s3/', k: 'docs' }
+    { t: 'Object storage — Wikipedia', u: 'https://en.wikipedia.org/wiki/Object_storage', k: 'wiki', unverified: true },
+    { t: 'Amazon S3 documentation', u: 'https://docs.aws.amazon.com/s3/', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-sd-food-delivery',
@@ -358,7 +358,9 @@ window.SITE.questions.push({
   tags: ['system-design', 'case-study'],
   related: ['q-sd-ride-hailing', 'q-sd-payment-system', 'q-sd-message-queues'],
   sources: [
-    { t: 'Geohash — Wikipedia', u: 'https://en.wikipedia.org/wiki/Geohash', k: 'wiki' },
-    { t: 'Apache Kafka documentation', u: 'https://kafka.apache.org/documentation/', k: 'docs' }
-  ]
+    { t: 'Geohash — Wikipedia', u: 'https://en.wikipedia.org/wiki/Geohash', k: 'wiki', unverified: true },
+    { t: 'Apache Kafka documentation', u: 'https://kafka.apache.org/documentation/', k: 'docs', unverified: true }
+  ],
+  confidence: 'medium',
+  checked: '2026-12',
 });

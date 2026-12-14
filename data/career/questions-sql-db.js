@@ -13,9 +13,11 @@ window.SITE.questions.push({
   followups: ['Find employees who earn more than their managers.', 'What is the difference between a condition in ON and in WHERE for a LEFT JOIN?', 'How many rows does a join of 5 and 3 rows return in each type?'],
   tags: ['sql', 'joins'],
   related: ['q-sql-second-highest-salary', 'q-sql-where-vs-having'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Joins Between Tables — PostgreSQL documentation', u: 'https://www.postgresql.org/docs/current/tutorial-join.html', k: 'docs' },
-    { t: 'Join (SQL) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Join_(SQL)', k: 'wiki' }
+    { t: 'Joins Between Tables — PostgreSQL documentation', u: 'https://www.postgresql.org/docs/current/tutorial-join.html', k: 'docs', unverified: true },
+    { t: 'Join (SQL) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Join_(SQL)', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-sql-second-highest-salary',
@@ -30,8 +32,9 @@ window.SITE.questions.push({
   followups: ['Find the highest salary in each department.', 'Return NULL when there is no second highest.', 'Why DENSE_RANK and not ROW_NUMBER here?'],
   tags: ['sql', 'window-functions'],
   related: ['q-sql-window-functions', 'q-sql-top-n-per-group'],
+  checked: '2026-12',
   sources: [
-    { t: 'LIMIT and OFFSET — PostgreSQL documentation', u: 'https://www.postgresql.org/docs/current/queries-limit.html', k: 'docs' },
+    { t: 'LIMIT and OFFSET — PostgreSQL documentation', u: 'https://www.postgresql.org/docs/current/queries-limit.html', k: 'docs', unverified: true },
     { t: 'Window Functions — PostgreSQL documentation', u: 'https://www.postgresql.org/docs/current/functions-window.html', k: 'docs' }
   ]
 }, {
@@ -48,6 +51,7 @@ window.SITE.questions.push({
   followups: ['Find users who logged in on 3 consecutive days.', 'Compute each product’s share of its category revenue.', 'Difference between ROWS and RANGE frames?'],
   tags: ['sql', 'window-functions', 'analytics'],
   related: ['q-sql-second-highest-salary', 'q-sql-top-n-per-group'],
+  checked: '2026-12',
   sources: [
     { t: 'Window Functions tutorial — PostgreSQL documentation', u: 'https://www.postgresql.org/docs/current/tutorial-window.html', k: 'docs' },
     { t: 'Window Functions — PostgreSQL documentation', u: 'https://www.postgresql.org/docs/current/functions-window.html', k: 'docs' }
@@ -66,6 +70,7 @@ window.SITE.questions.push({
   followups: ['Return the department name too, including departments with no employees.', 'Find the latest order per customer.'],
   tags: ['sql', 'window-functions'],
   related: ['q-sql-window-functions', 'q-sql-second-highest-salary'],
+  checked: '2026-12',
   sources: [
     { t: 'Window Functions tutorial — PostgreSQL documentation', u: 'https://www.postgresql.org/docs/current/tutorial-window.html', k: 'docs' }
   ]
@@ -83,9 +88,11 @@ window.SITE.questions.push({
   followups: ['Can you use HAVING without GROUP BY?', 'Why can’t you use a SELECT alias in WHERE?'],
   tags: ['sql', 'aggregation'],
   related: ['q-sql-find-delete-duplicates', 'q-sql-joins'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Aggregate Functions tutorial — PostgreSQL documentation', u: 'https://www.postgresql.org/docs/current/tutorial-agg.html', k: 'docs' },
-    { t: 'Table Expressions — PostgreSQL documentation', u: 'https://www.postgresql.org/docs/current/queries-table-expressions.html', k: 'docs' }
+    { t: 'Aggregate Functions tutorial — PostgreSQL documentation', u: 'https://www.postgresql.org/docs/current/tutorial-agg.html', k: 'docs', unverified: true },
+    { t: 'Table Expressions — PostgreSQL documentation', u: 'https://www.postgresql.org/docs/current/queries-table-expressions.html', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-sql-find-delete-duplicates',
@@ -101,6 +108,7 @@ window.SITE.questions.push({
   followups: ['How would you de-duplicate case-insensitively?', 'How do you delete 50 million rows without locking the table for long?'],
   tags: ['sql', 'data-cleaning'],
   related: ['q-sql-where-vs-having', 'q-sql-window-functions'],
+  checked: '2026-12',
   sources: [
     { t: 'DELETE — PostgreSQL documentation', u: 'https://www.postgresql.org/docs/current/sql-delete.html', k: 'docs' },
     { t: 'Window Functions — PostgreSQL documentation', u: 'https://www.postgresql.org/docs/current/functions-window.html', k: 'docs' }
@@ -119,6 +127,7 @@ window.SITE.questions.push({
   followups: ['How do you stop infinite recursion on cyclic data?', 'Difference between a CTE, a subquery and a temporary table?'],
   tags: ['sql', 'cte', 'hierarchy'],
   related: ['q-sql-joins'],
+  checked: '2026-12',
   sources: [
     { t: 'WITH Queries (Common Table Expressions) — PostgreSQL documentation', u: 'https://www.postgresql.org/docs/current/queries-with.html', k: 'docs' }
   ]
@@ -135,9 +144,11 @@ window.SITE.questions.push({
   followups: ['Can TRUNCATE be used on a table referenced by a foreign key?', 'Why is UNION slower than UNION ALL?'],
   tags: ['sql'],
   related: ['q-sql-joins'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Combining Queries (UNION, INTERSECT, EXCEPT) — PostgreSQL documentation', u: 'https://www.postgresql.org/docs/current/queries-union.html', k: 'docs' },
-    { t: 'TRUNCATE — PostgreSQL documentation', u: 'https://www.postgresql.org/docs/current/sql-truncate.html', k: 'docs' }
+    { t: 'Combining Queries (UNION, INTERSECT, EXCEPT) — PostgreSQL documentation', u: 'https://www.postgresql.org/docs/current/queries-union.html', k: 'docs', unverified: true },
+    { t: 'TRUNCATE — PostgreSQL documentation', u: 'https://www.postgresql.org/docs/current/sql-truncate.html', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-db-indexes',
@@ -146,7 +157,7 @@ window.SITE.questions.push({
   level: 'medium',
   answer: [
     'An **index** is a separate data structure that lets the database find rows without scanning the whole table — like the index at the back of a book. Without it, `WHERE phone = \'98…\'` on 50 million rows is a full table scan.',
-    'Most relational indexes are **B-trees** (strictly B+ trees): balanced, very wide trees whose leaves hold sorted keys with pointers to rows. Because each node holds hundreds of keys, even a billion rows need only about 4–5 levels, so a lookup touches only a few pages. Sorted leaves also make **range queries** (`BETWEEN`, `>`), `ORDER BY` and prefix `LIKE \'abc%\'` efficient.',
+    'Most relational indexes are **B-trees** (strictly B+ trees): balanced, very wide trees whose leaves hold sorted keys with pointers to rows. Because each node holds hundreds of keys, even a billion rows need only about 4–5 levels, so a lookup touches only a few pages. Sorted leaves also make **range queries** (`BETWEEN`, `>`), `ORDER BY` and left-anchored `LIKE \'abc%\'` efficient (in PostgreSQL, outside the C locale this needs an index with `text_pattern_ops`).',
     '**Costs:** extra disk space; every INSERT/UPDATE/DELETE must also update each index (slower writes); too many indexes confuse the optimiser and bloat memory.',
     '**When an index is not used:** a function on the column (`WHERE LOWER(email) = …` — create an expression index instead), a leading wildcard (`LIKE \'%abc\'`), implicit type conversion, low-selectivity columns such as `gender`, or when the optimiser decides a scan is cheaper for a large fraction of rows.',
     '- Other types: hash (equality only), GIN (full-text, JSONB, arrays), GiST, BRIN (huge naturally ordered tables).'
@@ -154,8 +165,9 @@ window.SITE.questions.push({
   followups: ['Why B+ trees and not binary search trees or hash tables?', 'What is a covering index?', 'How do you decide which columns to index?'],
   tags: ['database', 'indexes'],
   related: ['q-db-composite-index', 'q-db-clustered-index', 'q-db-explain-slow-query'],
+  checked: '2026-12',
   sources: [
-    { t: 'Indexes — PostgreSQL documentation', u: 'https://www.postgresql.org/docs/current/indexes.html', k: 'docs' },
+    { t: 'Indexes — PostgreSQL documentation', u: 'https://www.postgresql.org/docs/current/indexes.html', k: 'docs', unverified: true },
     { t: 'B-tree — Wikipedia', u: 'https://en.wikipedia.org/wiki/B-tree', k: 'wiki' }
   ]
 }, {
@@ -164,13 +176,14 @@ window.SITE.questions.push({
   topic: 'sql',
   level: 'medium',
   answer: [
-    '- A **clustered index** determines the physical order in which the table’s rows are stored — the leaf level of the index *is* the data. There can be only one per table. In MySQL’s InnoDB, the primary key is always the clustered index.\n- A **non-clustered (secondary) index** is a separate structure whose leaves store the key plus a pointer to the row. In InnoDB, that pointer is the **primary key value**, so a secondary lookup is a two-step search (secondary index → primary key → row).',
+    '- A **clustered index** determines the physical order in which the table’s rows are stored — the leaf level of the index *is* the data. There can be only one per table. In MySQL’s InnoDB, the primary key is the clustered index (if none is defined, InnoDB uses the first UNIQUE NOT NULL index, or a hidden generated row ID).\n- A **non-clustered (secondary) index** is a separate structure whose leaves store the key plus a pointer to the row. In InnoDB, that pointer is the **primary key value**, so a secondary lookup is a two-step search (secondary index → primary key → row).',
     '**Practical consequences:**\n- In InnoDB, keep primary keys short and ideally increasing (auto-increment or time-ordered IDs). Random UUIDv4 keys cause page splits and bloat every secondary index.\n- Range scans on the clustered key are very fast because rows are stored together.\n- A **covering index** — one that contains all columns a query needs (e.g. `INCLUDE` in PostgreSQL/SQL Server) — avoids the extra lookup to the table.',
     'PostgreSQL is different: tables are unordered heaps and every index is secondary; the `CLUSTER` command reorders a table once but the order is not maintained.'
   ],
   followups: ['Why are random UUID primary keys bad for InnoDB?', 'What is an index-only scan?'],
   tags: ['database', 'indexes', 'mysql'],
   related: ['q-db-indexes', 'q-db-composite-index'],
+  checked: '2026-12',
   sources: [
     { t: 'Clustered and Secondary Indexes — MySQL 8.0 Reference Manual', u: 'https://dev.mysql.com/doc/refman/8.0/en/innodb-index-types.html', k: 'docs' },
     { t: 'Database index — Wikipedia', u: 'https://en.wikipedia.org/wiki/Database_index', k: 'wiki' }
@@ -182,13 +195,14 @@ window.SITE.questions.push({
   level: 'medium',
   answer: [
     'A **composite (multi-column) index** on `(city, age)` is sorted by city first, then by age within each city — like a phone book sorted by surname, then first name.',
-    '- `WHERE city = \'Pune\'` → uses the index (leftmost column).\n- `WHERE city = \'Pune\' AND age > 30` → uses both columns efficiently.\n- `WHERE age = 30` alone → generally cannot seek on it, because ages are scattered across all cities (some databases can do a “skip scan”, and PostgreSQL may scan the whole index).\n- `WHERE city = \'Pune\' ORDER BY age` → can avoid a sort.',
+    '- `WHERE city = \'Pune\'` → uses the index (leftmost column).\n- `WHERE city = \'Pune\' AND age > 30` → uses both columns efficiently.\n- `WHERE age = 30` alone → traditionally cannot seek on it, because ages are scattered across all cities. Some databases can do a “skip scan” (PostgreSQL 18 added one for B-tree indexes, used when the planner thinks it pays off — mainly when the leading column has few distinct values); otherwise the whole index may be scanned.\n- `WHERE city = \'Pune\' ORDER BY age` → can avoid a sort.',
     '**Column order rule of thumb:** equality columns first, then range or sort columns. Higher selectivity first helps only among equality columns. Once a column is used with a range (`>`, `BETWEEN`), later columns cannot be used for seeking.',
     '- One composite index on (a, b) also serves queries on `a` alone — so a separate index on `a` is usually redundant.\n- Design indexes from your real query patterns (slow query log, `pg_stat_statements`).'
   ],
   followups: ['Would an index on (age, city) be better for `city = ? AND age > ?`?', 'What is index selectivity?'],
   tags: ['database', 'indexes'],
   related: ['q-db-indexes', 'q-db-explain-slow-query'],
+  checked: '2026-12',
   sources: [
     { t: 'Multicolumn Indexes — PostgreSQL documentation', u: 'https://www.postgresql.org/docs/current/indexes-multicolumn.html', k: 'docs' }
   ]
@@ -199,15 +213,17 @@ window.SITE.questions.push({
   level: 'hard',
   answer: [
     '**1. Confirm and measure:** find it in the slow-query log or `pg_stat_statements`; note frequency, average and p99 time. Check whether data volume, a deploy, or a change in parameters triggered it.',
-    '**2. Read the plan:** `EXPLAIN` shows the estimated plan; `EXPLAIN ANALYZE` (PostgreSQL) or `EXPLAIN ANALYZE` in MySQL 8 runs it and shows actual rows and time. Look for sequential scans on big tables, nested loops over many rows, sorts or hashes spilling to disk, and big gaps between estimated and actual row counts (stale statistics — run `ANALYZE`).',
+    '**2. Read the plan:** `EXPLAIN` shows the estimated plan; `EXPLAIN ANALYZE` (PostgreSQL) or `EXPLAIN ANALYZE` in MySQL (8.0.18 and later) runs it and shows actual rows and time. Look for sequential scans on big tables, nested loops over many rows, sorts or hashes spilling to disk, and big gaps between estimated and actual row counts (stale statistics — run `ANALYZE`).',
     '**3. Fix, in order of cost:**\n- Add or adjust an index (composite, covering, partial or expression index).\n- Rewrite the query: avoid functions on indexed columns, `SELECT *`, `OR` across columns (try `UNION ALL`), and deep `OFFSET` pagination (use keyset pagination: `WHERE id > last_seen_id LIMIT 50`).\n- Fix **N+1** query patterns in the ORM (one query per row in a loop) with joins or batch fetching.\n- Cache hot, rarely-changing results; add read replicas for read-heavy load.\n- For very large tables: partitioning, archiving old data, or pre-aggregated summary tables.',
     '**4. Verify:** compare plans and timings before and after; watch write performance after adding indexes.'
   ],
   followups: ['What is the N+1 query problem?', 'Why is OFFSET pagination slow for page 10,000?', 'What are table statistics and why do they go stale?'],
   tags: ['database', 'performance'],
   related: ['q-db-indexes', 'q-db-composite-index'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Using EXPLAIN — PostgreSQL documentation', u: 'https://www.postgresql.org/docs/current/using-explain.html', k: 'docs' }
+    { t: 'Using EXPLAIN — PostgreSQL documentation', u: 'https://www.postgresql.org/docs/current/using-explain.html', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-db-normalisation',
@@ -222,6 +238,7 @@ window.SITE.questions.push({
   followups: ['Design tables for a library or a college management system.', 'What is a star schema?', 'What are insert, update and delete anomalies?'],
   tags: ['database', 'design'],
   related: ['q-db-sql-vs-nosql', 'q-db-acid'],
+  checked: '2026-12',
   sources: [
     { t: 'Database normalization — Wikipedia', u: 'https://en.wikipedia.org/wiki/Database_normalization', k: 'wiki' }
   ]
@@ -239,9 +256,10 @@ window.SITE.questions.push({
   followups: ['How does a write-ahead log provide durability?', 'How do you keep two microservices consistent without distributed transactions?'],
   tags: ['database', 'transactions'],
   related: ['q-db-isolation-levels', 'q-db-locking'],
+  checked: '2026-12',
   sources: [
     { t: 'ACID — Wikipedia', u: 'https://en.wikipedia.org/wiki/ACID', k: 'wiki' },
-    { t: 'Transactions tutorial — PostgreSQL documentation', u: 'https://www.postgresql.org/docs/current/tutorial-transactions.html', k: 'docs' }
+    { t: 'Transactions tutorial — PostgreSQL documentation', u: 'https://www.postgresql.org/docs/current/tutorial-transactions.html', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-db-isolation-levels',
@@ -257,9 +275,10 @@ window.SITE.questions.push({
   followups: ['What is MVCC?', 'How would you prevent overselling the last item in stock?', 'What is write skew?'],
   tags: ['database', 'transactions', 'concurrency'],
   related: ['q-db-acid', 'q-db-locking'],
+  checked: '2026-12',
   sources: [
     { t: 'Transaction Isolation — PostgreSQL documentation', u: 'https://www.postgresql.org/docs/current/transaction-iso.html', k: 'docs' },
-    { t: 'Isolation (database systems) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Isolation_(database_systems)', k: 'wiki' }
+    { t: 'Isolation (database systems) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Isolation_(database_systems)', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-db-locking',
@@ -275,9 +294,11 @@ window.SITE.questions.push({
   followups: ['How does JPA’s @Version work?', 'How would you avoid deadlocks when locking two rows?', 'What does SKIP LOCKED do?'],
   tags: ['database', 'concurrency'],
   related: ['q-db-isolation-levels', 'q-sd-ticket-booking'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
     { t: 'Explicit Locking — PostgreSQL documentation', u: 'https://www.postgresql.org/docs/current/explicit-locking.html', k: 'docs' },
-    { t: 'Optimistic concurrency control — Wikipedia', u: 'https://en.wikipedia.org/wiki/Optimistic_concurrency_control', k: 'wiki' }
+    { t: 'Optimistic concurrency control — Wikipedia', u: 'https://en.wikipedia.org/wiki/Optimistic_concurrency_control', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-db-sql-vs-nosql',
@@ -293,8 +314,10 @@ window.SITE.questions.push({
   followups: ['Which database would you use for a chat app’s messages, and why?', 'How does DynamoDB partition data?'],
   tags: ['database', 'nosql', 'design'],
   related: ['q-db-normalisation', 'q-db-cap-theorem', 'q-db-sharding-replication'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'NoSQL — Wikipedia', u: 'https://en.wikipedia.org/wiki/NoSQL', k: 'wiki' },
+    { t: 'NoSQL — Wikipedia', u: 'https://en.wikipedia.org/wiki/NoSQL', k: 'wiki', unverified: true },
     { t: 'Relational database — Wikipedia', u: 'https://en.wikipedia.org/wiki/Relational_database', k: 'wiki' }
   ]
 }, {
@@ -311,9 +334,11 @@ window.SITE.questions.push({
   followups: ['What is eventual consistency?', 'What does a quorum mean, and why R + W > N?', 'Where would a single-node PostgreSQL fit in CAP?'],
   tags: ['distributed-systems', 'database'],
   related: ['q-db-sql-vs-nosql', 'q-sd-consistency-models'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'CAP theorem — Wikipedia', u: 'https://en.wikipedia.org/wiki/CAP_theorem', k: 'wiki' },
-    { t: 'PACELC theorem — Wikipedia', u: 'https://en.wikipedia.org/wiki/PACELC_theorem', k: 'wiki' }
+    { t: 'CAP theorem — Wikipedia', u: 'https://en.wikipedia.org/wiki/CAP_theorem', k: 'wiki', unverified: true },
+    { t: 'PACELC theorem — Wikipedia', u: 'https://en.wikipedia.org/wiki/PACELC_design_principle', k: 'wiki' }
   ]
 }, {
   id: 'q-db-sharding-replication',
@@ -329,8 +354,10 @@ window.SITE.questions.push({
   followups: ['How would you choose a shard key for an e-commerce orders table?', 'How do you re-shard without downtime?', 'What is replication lag and how do you handle it?'],
   tags: ['database', 'scalability', 'distributed-systems'],
   related: ['q-db-sql-vs-nosql', 'q-sd-distributed-cache', 'q-db-cap-theorem'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Shard (database architecture) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Shard_(database_architecture)', k: 'wiki' },
+    { t: 'Shard (database architecture) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Shard_(database_architecture)', k: 'wiki', unverified: true },
     { t: 'Replication (computing) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Replication_(computing)', k: 'wiki' }
   ]
 });

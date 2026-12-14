@@ -183,10 +183,10 @@ window.SITE_STATS = {
  "career": {
   "entries": 275,
   "scored": 275,
-  "checked": 109,
-  "medium": 127,
-  "pending": 39,
-  "logs": 12,
+  "checked": 120,
+  "medium": 136,
+  "pending": 19,
+  "logs": 13,
   "byCollection": {
    "checklists": {
     "label": "Checklists",
@@ -207,9 +207,9 @@ window.SITE_STATS = {
    "questions": {
     "label": "Question bank",
     "entries": 214,
-    "checked": 83,
-    "medium": 92,
-    "pending": 39,
+    "checked": 94,
+    "medium": 101,
+    "pending": 19,
     "scored": true
    },
    "roadmaps": {
@@ -229,6 +229,6 @@ window.SITE_STATS = {
     "scored": true
    }
   },
-  "pct": 85.8
+  "pct": 93.1
  }
 };

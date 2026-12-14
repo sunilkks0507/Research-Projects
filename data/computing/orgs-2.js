@@ -7,6 +7,7 @@ window.SITE.orgs.push(
     founded: '2015',
     hq: 'San Francisco, USA',
     website: 'https://www.cncf.io',
+    checked: '2026-12',
     summary: 'A Linux Foundation sub-foundation that hosts Kubernetes and many other "cloud-native" open-source projects, such as Prometheus (monitoring), Envoy (proxy) and etcd (configuration store).',
     body: [
       'Google donated Kubernetes to the newly created CNCF in 2015. Projects move through maturity levels — sandbox, incubating, graduated — so users can judge how production-ready they are.',
@@ -26,10 +27,11 @@ window.SITE.orgs.push(
     founded: '2013',
     hq: 'San Francisco, USA',
     website: 'https://www.abetterinternet.org',
+    checked: '2026-12',
     summary: 'The non-profit that runs Let’s Encrypt, a free, automated certificate authority that has issued certificates for hundreds of millions of websites and helped make HTTPS the default.',
     body: [
       'ISRG’s founding sponsors included Mozilla, the Electronic Frontier Foundation, the University of Michigan, Cisco and Akamai. Let’s Encrypt began issuing certificates in 2015 using the ACME protocol, which lets software prove control of a domain and renew certificates without human involvement.',
-      'Let’s Encrypt certificates are short-lived (90 days), which encourages automation. ISRG has also funded memory-safe rewrites of core Internet software (the Prossimo project).'
+      'Let’s Encrypt certificates are short-lived, which encourages automation. ISRG has also funded memory-safe rewrites of core Internet software (the Prossimo project).'
     ],
     tags: ['security', 'tls', 'nonprofit'],
     related: ['lets-encrypt-2015', 'org-mozilla', 'tls-1-3-2018'],
@@ -45,6 +47,7 @@ window.SITE.orgs.push(
     founded: '2009',
     hq: 'San Francisco, USA',
     website: 'https://www.cloudflare.com',
+    checked: '2026-12',
     summary: 'A large content-delivery network (CDN) and security company that sits in front of millions of websites, caching content close to users and absorbing attacks — a good example of how CDNs work.',
     body: [
       'A **CDN** stores copies of a site’s files in data centres around the world (including several Indian cities), so a user in Chennai gets them from nearby rather than from a server in the US. Cloudflare also filters malicious traffic such as DDoS (distributed denial-of-service) floods.',
@@ -64,7 +67,8 @@ window.SITE.orgs.push(
     founded: '2006',
     hq: 'Seattle, USA',
     website: 'https://aws.amazon.com',
-    summary: 'Amazon’s cloud-computing business, which pioneered renting servers and storage by the hour with S3 and EC2 in 2006 and remains the largest public cloud provider.',
+    checked: '2026-12',
+    summary: 'Amazon’s cloud-computing business, which pioneered renting servers and storage by the hour with S3 and EC2 in 2006 and is one of the largest public cloud providers.',
     body: [
       'AWS offers hundreds of services — virtual machines (EC2), object storage (S3), managed databases (RDS, DynamoDB), serverless functions (Lambda) and more — billed on a pay-as-you-go basis.',
       'It has data-centre regions in Mumbai (opened 2016) and Hyderabad (2022), used by Indian start-ups, banks and government projects that need data stored in India. Competitors include Microsoft Azure and Google Cloud.'
@@ -73,7 +77,8 @@ window.SITE.orgs.push(
     related: ['aws-s3-ec2-2006', 'dynamo-paper-2007', 'amazon-founded-1994'],
     sources: [
       { t: 'AWS — official site', u: 'https://aws.amazon.com', k: 'official' },
-      { t: 'Amazon Web Services — Wikipedia', u: 'https://en.wikipedia.org/wiki/Amazon_Web_Services', k: 'wiki' }
+      { t: 'Amazon Web Services — Wikipedia', u: 'https://en.wikipedia.org/wiki/Amazon_Web_Services', k: 'wiki', unverified: true },
+      { t: 'Now Open – AWS Asia Pacific (Mumbai) Region — AWS News Blog', u: 'https://aws.amazon.com/blogs/aws/now-open-aws-asia-pacific-mumbai-region/', k: 'official' }
     ]
   },
   {
@@ -83,6 +88,7 @@ window.SITE.orgs.push(
     founded: '1998',
     hq: 'Mountain View, California, USA',
     website: 'https://about.google',
+    checked: '2026-12',
     summary: 'The search company, now part of Alphabet, whose infrastructure research (GFS, MapReduce, Bigtable, Spanner, Kubernetes) and products (Search, Android, Chrome, Google Cloud) shaped modern computing.',
     body: [
       'Google pioneered building huge, reliable systems from cheap commodity machines and publishing papers about them, which inspired open-source projects like Hadoop. It also created Android, the Chrome browser, the Go language and the Transformer neural-network design.',
@@ -91,7 +97,7 @@ window.SITE.orgs.push(
     tags: ['company', 'search', 'cloud'],
     related: ['google-founded-1998', 'gfs-mapreduce-papers-2004', 'kubernetes-2014', 'android-2008', 'jeff-dean-sanjay-ghemawat'],
     sources: [
-      { t: 'About Google — official site', u: 'https://about.google', k: 'official' },
+      { t: 'About Google — official site', u: 'https://about.google', k: 'official', unverified: true },
       { t: 'Google — Wikipedia', u: 'https://en.wikipedia.org/wiki/Google', k: 'wiki' }
     ]
   },
@@ -102,6 +108,7 @@ window.SITE.orgs.push(
     founded: '1975',
     hq: 'Redmond, Washington, USA',
     website: 'https://www.microsoft.com',
+    checked: '2026-12',
     summary: 'Founded by Bill Gates and Paul Allen, Microsoft dominated PC software with MS-DOS, Windows and Office, and is now one of the largest cloud providers through Azure.',
     body: [
       'Its 1980 deal to supply the operating system for the IBM PC, while keeping the right to license it to others, made Microsoft the centre of the PC industry. Windows and Office became standard in offices worldwide, including in India.',
@@ -110,7 +117,7 @@ window.SITE.orgs.push(
     tags: ['company', 'os', 'cloud'],
     related: ['ibm-pc-1981', 'org-ibm', 'chatgpt-2022'],
     sources: [
-      { t: 'Microsoft — official site', u: 'https://www.microsoft.com', k: 'official' },
+      { t: 'Microsoft — official site', u: 'https://www.microsoft.com', k: 'official', unverified: true },
       { t: 'Microsoft — Wikipedia', u: 'https://en.wikipedia.org/wiki/Microsoft', k: 'wiki' }
     ]
   },
@@ -119,8 +126,10 @@ window.SITE.orgs.push(
     title: 'IBM',
     type: 'company',
     founded: '1911 (as CTR; named IBM in 1924)',
-    hq: 'Armonk, New York, USA',
+    hq: 'New York State, USA',
     website: 'https://www.ibm.com',
+    confidence: 'medium',
+    checked: '2026-12',
     summary: 'The company that dominated mainframe computing for decades and whose researchers invented the relational database, SQL and many storage technologies; it also launched the IBM PC in 1981.',
     body: [
       'IBM’s System/360 (1964) introduced a family of compatible computers, so software could move from a small model to a large one — an enormously influential idea. Its research labs produced Codd’s relational model, System R and SQL, the hard disk drive, and much else.',
@@ -140,6 +149,7 @@ window.SITE.orgs.push(
     founded: '1968',
     hq: 'Santa Clara, California, USA',
     website: 'https://www.intel.com',
+    checked: '2026-12',
     summary: 'The chipmaker founded by Robert Noyce and Gordon Moore that created the first commercial microprocessor (the 4004, 1971) and the x86 processor family inside most PCs and servers.',
     body: [
       'Intel began by making memory chips; the 4004, built for a Japanese calculator company, put a whole processor on one chip. The x86 line, starting with the 8086 (1978) and used in the IBM PC (via the 8088), became the dominant PC architecture.',
@@ -149,7 +159,8 @@ window.SITE.orgs.push(
     related: ['robert-noyce', 'gordon-moore', 'moores-law-1965', 'vinod-dham', 'ibm-pc-1981'],
     sources: [
       { t: 'Intel — official site', u: 'https://www.intel.com', k: 'official' },
-      { t: 'Intel — Wikipedia', u: 'https://en.wikipedia.org/wiki/Intel', k: 'wiki' }
+      { t: 'Intel — Wikipedia', u: 'https://en.wikipedia.org/wiki/Intel', k: 'wiki', unverified: true },
+      { t: 'The Intel 8086 and the IBM PC — Intel', u: 'https://www.intel.com/content/www/us/en/history/virtual-vault/articles/the-8086-and-the-ibm-pc.html', k: 'official' }
     ]
   },
   {
@@ -159,6 +170,7 @@ window.SITE.orgs.push(
     founded: '1984',
     hq: 'San Jose, California, USA',
     website: 'https://www.cisco.com',
+    checked: '2026-12',
     summary: 'The networking company, founded by Stanford staff Leonard Bosack and Sandy Lerner, whose routers and switches carried much of the Internet’s growth and whose certifications (CCNA, CCNP) are a standard career path for network engineers.',
     body: [
       'Cisco’s multi-protocol routers let organisations connect different kinds of networks over TCP/IP at the moment the Internet was commercialising. Briefly, in 2000, it was among the world’s most valuable companies.',
@@ -178,6 +190,7 @@ window.SITE.orgs.push(
     founded: '2003',
     hq: 'New Delhi, India',
     website: 'https://nixi.in',
+    checked: '2026-12',
     summary: 'A not-for-profit company under India’s IT ministry that runs Internet exchange points where Indian networks swap traffic locally, operates the .in domain registry, and runs IRINN, India’s registry for IP addresses.',
     body: [
       'An **Internet exchange point (IXP)** is a place where ISPs connect directly to exchange traffic. Without one, an email between two Indian ISPs might travel abroad and back, adding delay and cost. NIXI was set up so domestic traffic stays in India; it now runs exchange points in many cities.',
@@ -197,6 +210,7 @@ window.SITE.orgs.push(
     founded: '2004',
     hq: 'New Delhi, India',
     website: 'https://www.cert-in.org.in',
+    checked: '2026-12',
     summary: 'India’s national agency for cyber-security incident response, under the Ministry of Electronics and Information Technology, with statutory powers under Section 70B of the IT Act.',
     body: [
       'CERT-In issues vulnerability notes and advisories, coordinates the response to major attacks, runs drills and audits, and empanels security auditors. Organisations can report incidents to it, and since 2022 many are required to do so within six hours.',
@@ -205,7 +219,7 @@ window.SITE.orgs.push(
     tags: ['india', 'security', 'government'],
     related: ['cert-in-2004', 'it-act-india-2000', 'morris-worm-1988'],
     sources: [
-      { t: 'CERT-In — official site', u: 'https://www.cert-in.org.in', k: 'gov' },
+      { t: 'CERT-In — official site', u: 'https://www.cert-in.org.in', k: 'gov', unverified: true },
       { t: 'Indian Computer Emergency Response Team — Wikipedia', u: 'https://en.wikipedia.org/wiki/Indian_Computer_Emergency_Response_Team', k: 'wiki' }
     ]
   },
@@ -216,6 +230,7 @@ window.SITE.orgs.push(
     founded: '1988',
     hq: 'Pune, India',
     website: 'https://www.cdac.in',
+    checked: '2026-12',
     summary: 'India’s government R&D organisation for advanced computing, created after the US restricted supercomputer exports; it built the PARAM supercomputer series and works on Indian-language computing and cyber-security.',
     body: [
       'In the late 1980s India was refused permission to buy a Cray supercomputer. The government set up C-DAC in Pune, which delivered the **PARAM 8000** around 1991 using many processors working in parallel — a major achievement at the time.',
@@ -235,6 +250,7 @@ window.SITE.orgs.push(
     founded: '2008',
     hq: 'Mumbai, India',
     website: 'https://www.npci.org.in',
+    checked: '2026-12',
     summary: 'A not-for-profit company promoted by the Reserve Bank of India and the Indian Banks’ Association that runs India’s retail payment rails, including UPI, IMPS, RuPay cards, FASTag tolls and Aadhaar-enabled payments.',
     body: [
       'NPCI builds shared infrastructure that all banks and payment apps plug into, rather than each building its own. **IMPS** (2010) enabled 24×7 instant bank transfers; **RuPay** (2012) is a domestic card network; **UPI** (2016) brought instant payments to phone apps.',
@@ -252,8 +268,9 @@ window.SITE.orgs.push(
     title: 'ERNET India',
     type: 'government',
     founded: '1986 (project); 1998 (society)',
-    hq: 'New Delhi, India',
+    hq: 'Delhi, India',
     website: 'https://www.ernet.in',
+    checked: '2026-12',
     summary: 'India’s education and research network, which started in 1986 as the country’s first academic computer network and still connects universities and runs the .ac.in and .edu.in domains.',
     body: [
       'ERNET began as a project of the Department of Electronics, supported by the UNDP, linking institutions such as the IITs and IISc. It brought email and then Internet access to Indian researchers years before public Internet service arrived in 1995.',
@@ -273,6 +290,7 @@ window.SITE.orgs.push(
     founded: '1992',
     hq: 'Amsterdam, Netherlands',
     website: 'https://www.ripe.net',
+    checked: '2026-12',
     summary: 'The Regional Internet Registry for Europe, the Middle East and parts of Central Asia — one of five RIRs that allocate IP addresses and autonomous-system numbers to networks in their region.',
     body: [
       'The five **RIRs** are AFRINIC (Africa), APNIC (Asia-Pacific), ARIN (North America), LACNIC (Latin America and Caribbean) and RIPE NCC. They receive large address blocks from IANA and allocate them to members such as ISPs, following policies set by their regional communities.',
@@ -282,7 +300,8 @@ window.SITE.orgs.push(
     related: ['org-iana', 'org-apnic'],
     sources: [
       { t: 'RIPE NCC — official site', u: 'https://www.ripe.net', k: 'official' },
-      { t: 'Regional Internet registry — Wikipedia', u: 'https://en.wikipedia.org/wiki/Regional_Internet_registry', k: 'wiki' }
+      { t: 'Regional Internet registry — Wikipedia', u: 'https://en.wikipedia.org/wiki/Regional_Internet_registry', k: 'wiki', unverified: true },
+      { t: '25 Years of the RIPE NCC: The First Hours — RIPE Labs', u: 'https://labs.ripe.net/author/dfk/25-years-of-the-ripe-ncc-the-first-hours', k: 'official' }
     ]
   },
   {
@@ -292,6 +311,7 @@ window.SITE.orgs.push(
     founded: '1993',
     hq: 'Brisbane, Australia',
     website: 'https://www.apnic.net',
+    checked: '2026-12',
     summary: 'The Regional Internet Registry for the Asia-Pacific region, including India, which allocates IPv4 and IPv6 addresses and AS numbers to ISPs and organisations directly or through national registries such as India’s IRINN.',
     body: [
       'APNIC was the first RIR to run short of ordinary IPv4 allocations, in April 2011, because of the region’s fast Internet growth. Since then it hands out only small amounts of IPv4 under strict rules, and encourages IPv6.',

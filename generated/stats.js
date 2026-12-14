@@ -98,8 +98,8 @@ window.SITE_STATS = {
   "entries": 160,
   "scored": 20,
   "checked": 0,
-  "medium": 15,
-  "pending": 5,
+  "medium": 16,
+  "pending": 4,
   "logs": 3,
   "byCollection": {
    "glossary": {
@@ -114,20 +114,20 @@ window.SITE_STATS = {
     "label": "Topics",
     "entries": 20,
     "checked": 0,
-    "medium": 15,
-    "pending": 5,
+    "medium": 16,
+    "pending": 4,
     "scored": true
    }
   },
-  "pct": 75
+  "pct": 80
  },
  "computing": {
   "entries": 403,
   "scored": 253,
-  "checked": 99,
-  "medium": 38,
-  "pending": 116,
-  "logs": 6,
+  "checked": 114,
+  "medium": 39,
+  "pending": 100,
+  "logs": 7,
   "byCollection": {
    "concepts": {
     "label": "Concepts",
@@ -156,9 +156,9 @@ window.SITE_STATS = {
    "orgs": {
     "label": "Organisations",
     "entries": 33,
-    "checked": 17,
-    "medium": 0,
-    "pending": 16,
+    "checked": 32,
+    "medium": 1,
+    "pending": 0,
     "scored": true
    },
    "people": {
@@ -178,7 +178,7 @@ window.SITE_STATS = {
     "scored": true
    }
   },
-  "pct": 54.2
+  "pct": 60.5
  },
  "career": {
   "entries": 275,

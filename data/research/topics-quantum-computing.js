@@ -9,9 +9,9 @@ window.SITE.topics.push({
     'Physicist **Richard Feynman** proposed simulating nature with quantum computers in a 1981 lecture (published 1982).',
     '**Shor’s algorithm** (1994) showed a large enough quantum computer could factor big numbers efficiently, which would break RSA encryption widely used on the internet.',
     'In October 2019 Google claimed “quantum supremacy”: its 53-qubit Sycamore chip did a contrived sampling task in about 200 seconds that it estimated would take a supercomputer 10,000 years (IBM disputed the estimate).',
-    'Superconducting quantum chips operate at around **10–15 millikelvin** — colder than outer space — inside dilution refrigerators.',
+    'Superconducting quantum chips operate at a tiny fraction of a degree above **absolute zero** — far colder than outer space — inside dilution refrigerators.',
     'In August 2024 the US standards body **NIST** published its first three post-quantum cryptography standards (FIPS 203, 204 and 205).',
-    'India’s **National Quantum Mission**, approved in April 2023, has an outlay of about ₹6,000 crore from 2023–24 to 2030–31.',
+    'India’s **National Quantum Mission**, approved by the Union Cabinet on 19 April 2023, has an outlay of about ₹6,000 crore (₹6,003.65 crore) from 2023–24 to 2030–31.',
     'Useful, fault-tolerant machines are expected to need thousands of high-quality **logical qubits**, each built from many physical qubits — likely hundreds of thousands to millions of physical qubits in total.'
   ],
   sections: [
@@ -35,7 +35,7 @@ window.SITE.topics.push({
     {
       h: 'The hardware race and the error problem',
       p: [
-        'Several very different technologies compete to be the best qubit. **Superconducting circuits** (Google, IBM, and others) are fast and built with chip-making techniques but need extreme cooling. **Trapped ions** (Quantinuum, IonQ) are very accurate but slower. **Neutral atoms** held by laser “tweezers” (QuEra, Pasqal, Atom Computing) can be packed in large arrays. **Photonic** systems (PsiQuantum, Xanadu) use particles of light. Microsoft is pursuing exotic **topological** qubits; its February 2025 “Majorana 1” announcement was met with scepticism from many physicists about whether the claimed physics had been demonstrated.',
+        'Several very different technologies compete to be the best qubit. **Superconducting circuits** (Google, IBM, and others) are fast and built with chip-making techniques but need extreme cooling. **Trapped ions** (Quantinuum, IonQ) are very accurate but slower. **Neutral atoms** held by laser “tweezers” (QuEra, Pasqal, Atom Computing) can be packed in large arrays. **Photonic** systems (PsiQuantum, Xanadu) use particles of light. Microsoft is pursuing exotic **topological** qubits; its 2025 “Majorana 1” announcement was met with scepticism from many physicists about whether the claimed physics had been demonstrated.',
         'The central problem is **noise**. Qubits are fragile: stray heat, vibration or electromagnetic interference destroys superposition (**decoherence**) within microseconds to seconds, and every operation has a small chance of error — typically around 0.1% to 1% for today’s best two-qubit gates. A useful algorithm may need billions of operations, so raw qubits are far too unreliable.',
         'The answer is **quantum error correction**: spreading one **logical qubit** across many physical qubits so that errors can be detected and fixed faster than they build up. This only works if physical error rates are below a threshold. In December 2024 Google reported that its 105-qubit **Willow** chip achieved error rates that fell as the error-correcting code was made larger — an important “below threshold” milestone. Other groups, including a Harvard–QuEra team in 2023 and Quantinuum, have demonstrated growing numbers of logical qubits. Still, estimates suggest that running Shor’s algorithm on real-world key sizes needs on the order of a million noisy physical qubits, far beyond today’s machines of roughly a hundred to a thousand.'
       ]
@@ -60,8 +60,8 @@ window.SITE.topics.push({
     {
       h: 'India angle: the National Quantum Mission',
       p: [
-        'In April 2023 the Union Cabinet approved the **National Quantum Mission (NQM)**, run by the Department of Science and Technology, with about ₹6,000 crore for 2023–24 to 2030–31. Its stated goals include developing intermediate-scale quantum computers with roughly 50 to 1,000 physical qubits over about eight years on platforms such as superconducting and photonic qubits, satellite-based secure quantum communication over long distances, quantum sensors and atomic clocks, and quantum materials.',
-        'The mission is organised around four **thematic hubs** hosted by leading institutions — IISc Bengaluru (quantum computing), IIT Madras with C-DOT (communication), IIT Bombay (sensing and metrology) and IIT Delhi (materials and devices). Research groups at TIFR, IISc and elsewhere have built small superconducting qubit devices, and startups such as QpiAI in Bengaluru have announced Indian-built quantum computers in the tens of qubits.',
+        'On 19 April 2023 the Union Cabinet approved the **National Quantum Mission (NQM)**, run by the Department of Science and Technology, with about ₹6,000 crore (₹6,003.65 crore) for 2023–24 to 2030–31. Its stated goals include developing intermediate-scale quantum computers with roughly 50 to 1,000 physical qubits over about eight years on platforms such as superconducting and photonic qubits, satellite-based secure quantum communication over long distances, quantum sensors and atomic clocks, and quantum materials.',
+        'The mission is organised around four **thematic hubs** (announced in 2024) hosted by leading institutions — IISc Bengaluru (quantum computing), IIT Madras with C-DOT (communication), IIT Bombay (sensing and metrology) and IIT Delhi (materials and devices). Research groups at TIFR, IISc and elsewhere have built small superconducting qubit devices, and startups such as QpiAI in Bengaluru have announced Indian-built quantum computers in the tens of qubits.',
         'For most Indian organisations the immediate task is not building quantum computers but **migrating to post-quantum cryptography**: taking inventory of where RSA and elliptic-curve cryptography are used (banking, Aadhaar-linked systems, UPI, defence communication) and planning upgrades. Regulators and CERT-In have begun flagging quantum readiness, and this transition is likely to take a decade.'
       ]
     }
@@ -94,15 +94,21 @@ window.SITE.topics.push({
     { t: 'Post-quantum cryptography — Wikipedia', u: 'https://en.wikipedia.org/wiki/Post-quantum_cryptography', k: 'wiki' }
   ],
   sources: [
-    { t: 'Quantum computing — Wikipedia', u: 'https://en.wikipedia.org/wiki/Quantum_computing', k: 'wiki' },
-    { t: 'Qubit — Wikipedia', u: 'https://en.wikipedia.org/wiki/Qubit', k: 'wiki' },
-    { t: 'Shor’s algorithm — Wikipedia', u: 'https://en.wikipedia.org/wiki/Shor%27s_algorithm', k: 'wiki' },
-    { t: 'Quantum error correction — Wikipedia', u: 'https://en.wikipedia.org/wiki/Quantum_error_correction', k: 'wiki' },
-    { t: 'NIST Post-Quantum Cryptography project', u: 'https://csrc.nist.gov/projects/post-quantum-cryptography', k: 'gov' },
+    { t: 'Quantum computing — Wikipedia', u: 'https://en.wikipedia.org/wiki/Quantum_computing', k: 'wiki', unverified: true },
+    { t: 'Qubit — Wikipedia', u: 'https://en.wikipedia.org/wiki/Qubit', k: 'wiki', unverified: true },
+    { t: 'Shor’s algorithm — Wikipedia', u: 'https://en.wikipedia.org/wiki/Shor%27s_algorithm', k: 'wiki', unverified: true },
+    { t: 'Quantum error correction — Wikipedia', u: 'https://en.wikipedia.org/wiki/Quantum_error_correction', k: 'wiki', unverified: true },
+    { t: 'NIST Post-Quantum Cryptography project', u: 'https://csrc.nist.gov/projects/post-quantum-cryptography', k: 'gov', unverified: true },
     { t: 'Department of Science and Technology, Government of India', u: 'https://dst.gov.in/', k: 'gov' },
-    { t: 'The Nobel Prize in Physics 2025 — NobelPrize.org', u: 'https://www.nobelprize.org/prizes/physics/2025/summary/', k: 'official' }
+    { t: 'National Quantum Mission (NQM) — DST', u: 'https://dst.gov.in/national-quantum-mission-nqm', k: 'gov' },
+    { t: 'The Nobel Prize in Physics 2025 — NobelPrize.org', u: 'https://www.nobelprize.org/prizes/physics/2025/summary/', k: 'official', unverified: true },
+    { t: 'Press release: The Nobel Prize in Physics 2025 — NobelPrize.org', u: 'https://www.nobelprize.org/prizes/physics/2025/press-release/', k: 'official' },
+    { t: 'Quantum supremacy using a programmable superconducting processor — Nature (2019)', u: 'https://www.nature.com/articles/s41586-019-1666-5', k: 'paper' },
+    { t: 'Meet Willow, our state-of-the-art quantum chip — Google', u: 'https://blog.google/innovation-and-ai/technology/research/google-willow-quantum-chip/', k: 'official' }
   ],
   tags: ['quantum', 'cryptography', 'physics', 'national quantum mission'],
   related: ['ransomware-economy', 'large-language-models'],
-  updated: '2026-12'
+  updated: '2026-12',
+  confidence: 'medium',
+  checked: '2026-12'
 });

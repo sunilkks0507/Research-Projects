@@ -371,46 +371,6 @@ window.SITE.places.push({
   ],
   confidence: 'medium', checked: '2026-12'
 }, {
-  id: 'uttari-betta',
-  title: 'Uttari Betta (another name for Huthridurga)',
-  type: 'trek',
-  district: 'Tumakuru (Kunigal taluk)',
-  state: 'Karnataka',
-  lat: 12.9640, lng: 77.0450,
-  distanceKm: 75, driveTime: '2h',
-  difficulty: 'moderate',
-  bestMonths: [9, 10, 11, 12, 1, 2],
-  fees: 'No formal fee known (check locally)',
-  timings: 'Daylight only; popular at sunrise',
-  howToReach: [
-    'Uttari Betta is the same hill as Huthridurga, about 15 km south-east of Kunigal. Drive via Magadi Road and Magadi towards Kunigal, or via Tumakuru Road (NH 48) and Kunigal; use a map pin for the base village.',
-    'KSRTC buses run Bengaluru–Magadi–Kunigal; local transport to the base village is limited.'
-  ],
-  safety: [
-    'Rock steps and slabs near the top are steep and slippery when wet.',
-    'Little shade and no water on the hill — carry at least 2 litres.',
-    'Go in a group, start early and leave before dark.'
-  ],
-  highlights: [
-    'Fortified hill with ruined walls and gateways (see the Huthridurga entry)',
-    'Shankareshwara temple on the summit',
-    'Popular sunrise trek from Bengaluru'
-  ],
-  summary: 'Uttari Betta is the local name trekkers use for Huthridurga, the fortified hill near Kunigal with a Shiva temple on top — a popular sunrise trek.',
-  body: [
-    'Trek operators and travel sites often list “Uttari Betta” separately, but it is the same fortified hill as Huthridurga in Kunigal taluk, Tumakuru district, rising to roughly 1,140 m. Old fort walls, gateways and rock-cut steps lead to the Shankareshwara temple on the summit.',
-    'It is best as a sunrise outing — leave Bengaluru very early. Facilities are minimal, so carry water and breakfast, and take your litter home. See the Huthridurga entry for history and route details.'
-  ],
-  tags: ['trek', 'sunrise', 'fort', 'kunigal'],
-  related: ['huthridurga'],
-  sources: [
-    { t: 'Ramanagara district (official)', u: 'https://ramanagara.nic.in/', k: 'gov', unverified: true },
-    { t: 'Karnataka Tourism (official)', u: 'https://www.karnatakatourism.org/', k: 'official', unverified: true },
-    { t: 'Hutridurga — Wikipedia', u: 'https://en.wikipedia.org/wiki/Hutridurga', k: 'wiki' },
-    { t: 'Hutridurga Trek – Uttari Betta Trekking — I\'m Voyager', u: 'https://imvoyager.com/hutridurga-trek-uttari-betta-trekking/', k: 'blog' }
-  ],
-  confidence: 'medium', checked: '2026-12'
-}, {
   id: 'big-banyan-tree',
   title: 'Big Banyan Tree (Dodda Alada Mara)',
   type: 'daytrip',
@@ -491,7 +451,7 @@ window.SITE.places.push({
   confidence: 'medium', checked: '2026-12'
 }, {
   id: 'huthridurga',
-  title: 'Huthridurga',
+  title: 'Huthridurga (Uttari Betta)',
   type: 'fort',
   district: 'Tumakuru (Kunigal taluk)',
   state: 'Karnataka',
@@ -521,7 +481,6 @@ window.SITE.places.push({
     'The climb takes 1.5–2 hours up through gateways, steps and rock. It sees far fewer visitors than Savandurga, making it a good choice for a quiet weekend morning.'
   ],
   tags: ['fort', 'trek', 'kempegowda', 'offbeat'],
-  related: ['uttari-betta'],
   sources: [
     { t: 'Huthridurga — Wikipedia', u: 'https://en.wikipedia.org/wiki/Huthridurga', k: 'wiki', unverified: true },
     { t: 'Karnataka Tourism (official)', u: 'https://www.karnatakatourism.org/', k: 'official', unverified: true },

@@ -68,10 +68,10 @@ window.SITE_STATS = {
   "pct": 50.6
  },
  "explore": {
-  "entries": 112,
-  "scored": 112,
+  "entries": 111,
+  "scored": 111,
   "checked": 21,
-  "medium": 46,
+  "medium": 45,
   "pending": 45,
   "logs": 4,
   "byCollection": {
@@ -85,14 +85,14 @@ window.SITE_STATS = {
    },
    "places": {
     "label": "Places",
-    "entries": 104,
+    "entries": 103,
     "checked": 21,
-    "medium": 46,
+    "medium": 45,
     "pending": 37,
     "scored": true
    }
   },
-  "pct": 59.8
+  "pct": 59.5
  },
  "research": {
   "entries": 160,

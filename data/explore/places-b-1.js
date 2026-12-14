@@ -9,9 +9,9 @@ window.SITE.places.push({
   distanceKm: 25, driveTime: '1h 15m',
   difficulty: 'none',
   bestMonths: [10, 11, 12, 1, 2, 3],
-  fees: 'Zoo roughly ₹100–150 per adult; zoo + non-AC bus safari roughly ₹350–500; butterfly park and AC/jeep safari extra; camera and parking charged separately (2024 approximations — weekend rates are higher, check the official site)',
+  fees: 'Zoo about ₹120 per adult and ₹60 per child on weekdays after a 20% hike from August 2025; zoo + non-AC bus safari was about ₹350 per adult before the hike; butterfly park and jeep safaris extra; camera and parking charged separately. Weekend and holiday rates are higher — check the official site for current fees.',
   permits: 'Tickets at the counter or online on the Bannerghatta Biological Park website; safari only in park buses/jeeps — no private vehicles inside the safari zone.',
-  timings: 'About 9:30 am – 5 pm; closed on Tuesdays (check for holiday changes)',
+  timings: 'Zoo and butterfly park about 9:30 am – 5 pm, safari about 10 am – 4:30 pm; closed on Tuesdays',
   howToReach: [
     'Drive south from MG Road via Bannerghatta Road through Jayadeva, Arekere and Hulimavu; the park gate is right at the end of the road. Weekend traffic on Bannerghatta Road can be slow, so leave early.',
     'BMTC buses run from Majestic (Kempegowda Bus Station), Shivajinagar and Banashankari to Bannerghatta. If you use the metro, get off at the station closest to Bannerghatta Road and take a bus or cab for the rest; the metro does not reach the park.'
@@ -37,8 +37,11 @@ window.SITE.places.push({
   tags: ['zoo', 'safari', 'family', 'half-day', 'wildlife'],
   sources: [
     { t: 'Bannerghatta National Park — Wikipedia', u: 'https://en.wikipedia.org/wiki/Bannerghatta_National_Park', k: 'wiki' },
-    { t: 'Bannerghatta Biological Park (official)', u: 'https://bannerghattabiopark.org/', k: 'official' }
-  ]
+    { t: 'Bannerghatta Biological Park (official)', u: 'https://bannerghattabiopark.org/', k: 'official', unverified: true },
+    { t: 'Bannerghatta National Park — Karnataka Tourism', u: 'https://karnatakatourism.org/en/attractions/bannerghatta-national-park', k: 'official' },
+    { t: 'Bannerghatta Biological Park to hike ticket prices by 20% from August 1 — Asianet Newsable', u: 'https://newsable.asianetnews.com/karnataka-news/bengaluru-bannerghatta-biological-park-to-hike-ticket-prices-by-20-from-august-1-articleshow-pfi21dc', k: 'news' }
+  ],
+  checked: '2026-12'
 }, {
   id: 'muthyala-maduvu',
   title: 'Muthyala Maduvu (Pearl Valley)',
@@ -62,20 +65,22 @@ window.SITE.places.push({
     'Weekend crowds and litter — carry your waste back.'
   ],
   highlights: [
-    'Short flight of steps down to a small seasonal waterfall',
+    'A flight of steps (counts vary from about 150 to 300) down to a seasonal waterfall',
     'Shiva temple at the base of the falls',
     'Quick half-day trip that can be combined with Bannerghatta'
   ],
   summary: 'A small seasonal waterfall in a wooded valley near Anekal, worth a short visit just after the monsoon.',
   body: [
     'The name means “pool of pearls”, from the way water droplets sparkle as they fall over the rock. The valley is a pocket of green in otherwise dry, rocky country on the southern fringe of Bengaluru, with a small Shiva temple at the foot of the falls.',
-    'From the parking area a flight of steps leads down to the pool. The flow depends entirely on rain: August to October is best; by February there may be little more than a trickle. Go early on a weekday to avoid crowds, and pair it with a visit to Bannerghatta or the Anekal countryside.'
+    'From the parking area a long flight of steps, wet and slippery in places, leads down to the pool. The flow depends entirely on rain: August to October is best; by February there may be little more than a trickle. Go early on a weekday to avoid crowds, and pair it with a visit to Bannerghatta or the Anekal countryside.'
   ],
   tags: ['waterfall', 'half-day', 'monsoon', 'temple'],
   sources: [
     { t: 'Muthyala Maduvu — Wikipedia', u: 'https://en.wikipedia.org/wiki/Muthyala_Maduvu', k: 'wiki' },
-    { t: 'Karnataka Tourism (official)', u: 'https://www.karnatakatourism.org/', k: 'official' }
-  ]
+    { t: 'Karnataka Tourism (official)', u: 'https://www.karnatakatourism.org/', k: 'official', unverified: true },
+    { t: 'Muthyala Maduvu — Incredible India', u: 'https://incredibleindia.gov.in/en/karnataka/bengaluru/muthyala-maduvu', k: 'gov' }
+  ],
+  confidence: 'medium', checked: '2026-12'
 }, {
   id: 'turahalli-forest',
   title: 'Turahalli Forest',
@@ -86,7 +91,7 @@ window.SITE.places.push({
   distanceKm: 18, driveTime: '50m',
   difficulty: 'easy',
   bestMonths: [7, 8, 9, 10, 11, 12, 1, 2],
-  fees: 'Free (as of 2024; the forest department has developed parts of the area and rules can change)',
+  fees: 'No entry fee known (rules can change — check locally)',
   permits: 'No permit for walking on the public trails; fires, camping and night entry are not allowed in reserve forest.',
   timings: 'Early morning to evening; avoid after dark',
   howToReach: [
@@ -107,14 +112,17 @@ window.SITE.places.push({
   ],
   summary: 'One of the last patches of reserve forest on Bengaluru’s southern edge — a short drive for a sunrise walk, a bird walk or easy mountain-biking.',
   body: [
-    'Turahalli is a patch of dry scrub and eucalyptus with granite outcrops, off Kanakapura Road. It became a cause for city conservationists around 2019 when a plan to build a “tree park” here met protests; the forest department has since developed parts of it, so expect some fenced areas.',
+    'Turahalli is a patch of dry scrub and eucalyptus with granite outcrops, off Kanakapura Road. It became a cause for city conservationists in February 2021, when a state plan to turn about 400 acres of it into a “tree park” met large protests; the plan was put on hold and work moved to an existing tree park next to the reserve forest, so expect some fenced areas at the edges.',
     'Mornings are the best time: walkers, runners and cyclists use the dirt trails, peacocks call from the bushes, and the rocky top gives a wide view of the city skyline. Treat it as a nature walk, not a trek — most loops are an hour or two.'
   ],
   tags: ['city-forest', 'sunrise', 'cycling', 'birding', 'half-day'],
   sources: [
-    { t: 'Turahalli Forest — Wikipedia', u: 'https://en.wikipedia.org/wiki/Turahalli_Forest', k: 'wiki' },
-    { t: 'Karnataka Forest Department — Aranya Vihaara', u: 'https://aranyavihaara.karnataka.gov.in/', k: 'gov' }
-  ]
+    { t: 'Turahalli Forest — Wikipedia', u: 'https://en.wikipedia.org/wiki/Turahalli_Forest', k: 'wiki', unverified: true },
+    { t: 'Karnataka Forest Department — Aranya Vihaara', u: 'https://aranyavihaara.karnataka.gov.in/', k: 'gov', unverified: true },
+    { t: 'Why has the ‘tree park’ plan in Turahalli forest irked Bengaluru? — Citizen Matters', u: 'https://citizenmatters.in/why-has-the-governments-proposed-tree-park-in-turahalli-forest-irked-residents-56607', k: 'news' },
+    { t: 'Turahalli forest spared for now as works begin on adjoining park — Deccan Herald', u: 'https://www.deccanherald.com/india/karnataka/bengaluru/turahalli-forest-spared-for-now-as-works-begin-on-adjoining-park-962054.html', k: 'news' }
+  ],
+  confidence: 'medium', checked: '2026-12'
 }, {
   id: 'manchanabele-dam',
   title: 'Manchanabele Dam',
@@ -125,7 +133,7 @@ window.SITE.places.push({
   distanceKm: 40, driveTime: '1h 15m',
   difficulty: 'none',
   bestMonths: [8, 9, 10, 11, 12, 1],
-  fees: 'Free (no formal ticket as of 2024)',
+  fees: 'No formal ticket known (check locally)',
   permits: 'Access to the dam structure itself is sometimes restricted by the irrigation department; obey signboards.',
   timings: 'Daylight hours',
   howToReach: [
@@ -133,7 +141,7 @@ window.SITE.places.push({
     'There is no direct public transport; KSRTC buses to Magadi stop at the nearest junctions, from where you need a local auto.'
   ],
   safety: [
-    'Do not swim in the reservoir — drownings are reported almost every year here.',
+    'Do not swim or take coracles out on the reservoir — it is very deep in places and drownings have been reported repeatedly, several of them after coracles capsized.',
     'Banks are muddy and steep in places; keep children close.',
     'Isolated after dark; leave by sunset.',
     'No shops or toilets — carry water and food and bring your litter back.'
@@ -145,15 +153,18 @@ window.SITE.places.push({
   ],
   summary: 'A quiet reservoir on the Arkavathi river west of Bengaluru, surrounded by scrubby hills — a scenic stop rather than a destination in itself.',
   body: [
-    'The Manchanabele dam holds back the Arkavathi river near Magadi. The water body, framed by rocky hills and with Savandurga on the horizon, is popular with photographers and sunset seekers, and the surrounding country has several farm stays and camps.',
+    'The Manchanabele dam holds back the Arkavathi river in Magadi taluk and supplies water to Magadi town. The water body, framed by rocky hills and with Savandurga on the horizon, is popular with photographers and sunset seekers, and the surrounding country has several farm stays and camps.',
     'There is little infrastructure: no ticket counter, no cafes, just a viewpoint near the dam. It is best combined with the Savandurga trek or the Big Banyan Tree on the same half-day loop.'
   ],
   tags: ['reservoir', 'sunset', 'photography', 'arkavathi'],
   related: ['savandurga', 'big-banyan-tree'],
   sources: [
-    { t: 'Arkavathy River — Wikipedia', u: 'https://en.wikipedia.org/wiki/Arkavathy_River', k: 'wiki' },
-    { t: 'Ramanagara district (official)', u: 'https://ramanagara.nic.in/', k: 'gov' }
-  ]
+    { t: 'Arkavathy River — Wikipedia', u: 'https://en.wikipedia.org/wiki/Arkavathy_River', k: 'wiki', unverified: true },
+    { t: 'Ramanagara district (official)', u: 'https://ramanagara.nic.in/', k: 'gov', unverified: true },
+    { t: 'Manchanabele — Wikipedia', u: 'https://en.wikipedia.org/wiki/Manchanabele', k: 'wiki' },
+    { t: 'Casual trip to dam ends in disaster — Deccan Herald', u: 'https://www.deccanherald.com/india/karnataka/bengaluru/casual-trip-dam-ends-disaster-2289447', k: 'news' }
+  ],
+  confidence: 'medium', checked: '2026-12'
 }, {
   id: 'savandurga',
   title: 'Savandurga',
@@ -164,9 +175,9 @@ window.SITE.places.push({
   distanceKm: 60, driveTime: '1h 45m',
   difficulty: 'moderate',
   bestMonths: [10, 11, 12, 1, 2],
-  fees: 'Small forest-department entry/trek fee may apply (rules have changed in recent years — check before visiting); parking near the temples',
+  fees: 'Forest-department trek fee — reports range from a small on-site fee to several hundred rupees for an online permit; check the Aranya Vihaara portal for current fees. Parking near the temples',
   permits: 'Trekking is allowed only in daylight; the forest department may close the trail during rain or fire season. Check the Aranya Vihaara portal or the local forest office for current rules.',
-  timings: 'Trek roughly 6 am – 4 pm entry; descend before dark',
+  timings: 'Daylight only; start early and descend before dark (check permit slot times)',
   howToReach: [
     'Drive via Magadi Road to Magadi town and follow signs south for Savandurga (about 12 km), or go via Kengeri–Kumbalgodu–Big Banyan Tree road. The trek starts behind the Lakshmi Narasimha temple at the base.',
     'KSRTC buses run to Magadi from Majestic; from Magadi take an auto or local bus to the base village.'
@@ -179,13 +190,13 @@ window.SITE.places.push({
   ],
   highlights: [
     'One of the largest granite monoliths in Asia (often quoted as about 1,226 m above sea level)',
-    'Ruined fort walls from the Magadi Kempegowda era along the climb',
+    'Ruined fort walls from the era of the Magadi chiefs along the climb',
     'Twin hills Karigudda (black) and Biligudda (white)',
     'Narasimha and Veerabhadra temples at the base'
   ],
   summary: 'A steep half-day climb up a huge granite monolith west of Bengaluru, with old fort walls and wide views of Manchanabele reservoir.',
   body: [
-    'Savandurga is made of two domes, Karigudda and Biligudda. Fort walls built by the chieftains of Magadi in the Kempegowda period climb up the rock, and later the hill was taken by Hyder Ali and Tipu Sultan. At the base are the Savandi Veerabhadreswara and Lakshmi Narasimha temples, which draw pilgrims at weekends.',
+    'Savandurga is made of two domes, Karigudda and Biligudda. The hill was a secondary capital of the Magadi chiefs of the Kempegowda line, whose fort walls climb up the rock; the Wodeyars of Mysore took it in 1728, and it later came under Hyder Ali and Tipu Sultan. At the base are the Savandi Veerabhadreswara and Lakshmi Narasimha temples, which draw pilgrims at weekends.',
     'The usual route up Biligudda takes 1.5–2 hours to the top and about as long to come down. It is steep, exposed slab-walking with a few scrambles — not technical, but tiring and unforgiving if you slip. The view takes in the Arkavathi valley and the Manchanabele reservoir.',
     'Carry at least 2 litres of water per person, start at sunrise, and turn back if it starts to rain. Combine with Manchanabele dam or the Big Banyan Tree on the drive home.'
   ],
@@ -193,8 +204,10 @@ window.SITE.places.push({
   related: ['manchanabele-dam', 'big-banyan-tree'],
   sources: [
     { t: 'Savandurga — Wikipedia', u: 'https://en.wikipedia.org/wiki/Savandurga', k: 'wiki' },
-    { t: 'Karnataka Forest Department — Aranya Vihaara (trek bookings)', u: 'https://aranyavihaara.karnataka.gov.in/', k: 'gov' }
-  ]
+    { t: 'Karnataka Forest Department — Aranya Vihaara (trek bookings)', u: 'https://aranyavihaara.karnataka.gov.in/', k: 'gov' },
+    { t: 'The Complete Guide to Savandurga Trek — Indiahikes', u: 'https://indiahikes.com/documented-trek/savandurga-trek', k: 'guide' }
+  ],
+  confidence: 'medium', checked: '2026-12'
 }, {
   id: 'ramadevara-betta',
   title: 'Ramadevara Betta (vulture sanctuary)',
@@ -205,9 +218,9 @@ window.SITE.places.push({
   distanceKm: 52, driveTime: '1h 30m',
   difficulty: 'easy',
   bestMonths: [10, 11, 12, 1, 2, 3],
-  fees: 'Small forest-department entry fee and parking (roughly ₹20–50 per person, 2024; check locally)',
+  fees: 'Entry about ₹20–25 per person plus a small parking charge (visitor reports; cash usually — check locally)',
   permits: 'Part of the Ramadevara Betta Vulture Sanctuary; do not leave the temple path or disturb nesting cliffs.',
-  timings: 'About 8 am – 5:30 pm',
+  timings: 'About 9 am – 5 pm (reports vary)',
   howToReach: [
     'Take the Bengaluru–Mysuru Expressway (NH 275) to Ramanagara; exit for the town and follow signs for Ramadevara Betta, about 3 km from the town centre.',
     'Ramanagara railway station is on the Bengaluru–Mysuru line and frequent KSRTC buses stop at Ramanagara; an auto covers the last stretch.'
@@ -219,22 +232,25 @@ window.SITE.places.push({
     'Stay away from cliff edges and do not use drones — vultures nest on these rock faces.'
   ],
   highlights: [
-    'India’s only sanctuary set up for the long-billed vulture (notified 2012)',
-    'Sri Rama temple and pond on the hilltop',
+    'India’s first vulture sanctuary, set up for the long-billed vulture (2012)',
+    'Rama temple and pond on the hilltop',
     'Granite landscape made famous by the film Sholay',
     'View over Ramanagara town and the hills'
   ],
   summary: 'A temple-topped granite hill outside Ramanagara, protected as a vulture sanctuary and known as the boulder country where Sholay was filmed.',
   body: [
     'The rocky hills around Ramanagara are home to a small breeding population of the critically endangered long-billed vulture, along with Egyptian vultures. To protect their nesting cliffs, the Karnataka government notified the Ramadevara Betta Vulture Sanctuary in 2012.',
-    'Visitors climb a flight of steps to the Pattabhirama temple and a small pond near the summit. The boulder-strewn scenery is instantly recognisable to fans of Sholay (1975), much of which was filmed around Ramanagara. Seeing vultures needs luck and binoculars — early morning, when birds ride the first thermals, is the best bet.'
+    'Visitors climb a flight of steps to the Rama temple and a small pond near the summit. The boulder-strewn scenery is instantly recognisable to fans of Sholay (1975), much of which was filmed around Ramanagara. Seeing vultures needs luck and binoculars — early morning, when birds ride the first thermals, is the best bet.'
   ],
   tags: ['vultures', 'birding', 'temple', 'sholay', 'half-day'],
   related: ['srs-betta'],
   sources: [
-    { t: 'Ramadevara Betta Vulture Sanctuary — Wikipedia', u: 'https://en.wikipedia.org/wiki/Ramadevara_Betta_Vulture_Sanctuary', k: 'wiki' },
-    { t: 'Ramanagara district (official)', u: 'https://ramanagara.nic.in/', k: 'gov' }
-  ]
+    { t: 'Ramadevara Betta Vulture Sanctuary — Wikipedia', u: 'https://en.wikipedia.org/wiki/Ramadevara_Betta_Vulture_Sanctuary', k: 'wiki', unverified: true },
+    { t: 'Ramanagara district (official)', u: 'https://ramanagara.nic.in/', k: 'gov', unverified: true },
+    { t: 'Ramadevarabetta Vulture Sanctuary — Wikipedia', u: 'https://en.wikipedia.org/wiki/Ramadevarabetta_Vulture_Sanctuary', k: 'wiki' },
+    { t: 'Ramdevara Betta — Karnataka Tourism', u: 'https://karnatakatourism.org/en/attractions/ramdevara-betta', k: 'official' }
+  ],
+  confidence: 'medium', checked: '2026-12'
 }, {
   id: 'srs-betta',
   title: 'Sri Revanasiddeshwara Betta (SRS Betta)',
@@ -245,12 +261,12 @@ window.SITE.places.push({
   distanceKm: 55, driveTime: '1h 40m',
   difficulty: 'moderate',
   bestMonths: [10, 11, 12, 1, 2],
-  fees: 'Temple visit free; the guided forest-department trek, when offered, is booked online at roughly ₹300–500 per person (approximate; check the Aranya Vihaara portal)',
+  fees: 'Temple visit free; the forest-department trek, when offered, is booked online — fees vary by age group, so check the Aranya Vihaara portal for current fees',
   permits: 'The trek is run as a forest-department eco-trail with online slots on the Aranya Vihaara portal; walking off the temple route without a booking may be stopped.',
   timings: 'Trek slots start early morning; temple open in daylight hours',
   howToReach: [
     'Drive on the Bengaluru–Mysuru Expressway (NH 275) to Ramanagara, then take the Magadi road north-west towards Kootagal; the hill is signposted from there.',
-    'Trains and KSRTC buses reach Ramanagara; hire an auto or cab for the final 10 km.'
+    'Trains and KSRTC buses reach Ramanagara; hire an auto or cab for the final 10 km or so.'
   ],
   safety: [
     'Steep rock slabs and boulder scrambles — grip shoes essential; skip it in rain.',
@@ -265,15 +281,17 @@ window.SITE.places.push({
   ],
   summary: 'A rocky Ramanagara hill crowned by the Revanasiddeshwara temple, offered as a guided forest-department trek with great granite scenery.',
   body: [
-    'SRS Betta is named after the 12th-century Shaiva saint Revanasiddeshwara, associated with the Veerashaiva tradition; the hilltop temple and a small cave shrine are still active places of worship, especially on Mondays and festival days.',
+    'SRS Betta is named after the Shaiva saint Revanasiddeshwara, revered in the Veerashaiva tradition; the hilltop temple and a small cave shrine are still active places of worship, especially on Mondays and festival days.',
     'The trek winds up between huge boulders and across bare slabs — short in distance but steep, typically 2–3 hours up and down. It feels wild for a hill so close to the expressway, with vulture and raptor sightings possible. Book the official trail slot in advance on weekends, when batches fill up.'
   ],
   tags: ['trek', 'temple', 'boulders', 'ramanagara'],
   related: ['ramadevara-betta'],
   sources: [
     { t: 'Karnataka Forest Department — Aranya Vihaara (trek bookings)', u: 'https://aranyavihaara.karnataka.gov.in/', k: 'gov' },
-    { t: 'Ramanagara — Wikipedia', u: 'https://en.wikipedia.org/wiki/Ramanagara', k: 'wiki' }
-  ]
+    { t: 'Ramanagara — Wikipedia', u: 'https://en.wikipedia.org/wiki/Ramanagara', k: 'wiki', unverified: true },
+    { t: 'Karnataka trek permit process — Indiahikes', u: 'https://indiahikes.com/blog/karnataka-treks-permit-process', k: 'guide' }
+  ],
+  confidence: 'medium', checked: '2026-12'
 }, {
   id: 'kanva-reservoir',
   title: 'Kanva Reservoir',
@@ -284,10 +302,10 @@ window.SITE.places.push({
   distanceKm: 65, driveTime: '1h 45m',
   difficulty: 'none',
   bestMonths: [8, 9, 10, 11, 12, 1],
-  fees: 'Free (as of 2024)',
+  fees: 'No entry fee known (check locally)',
   timings: 'Daylight hours',
   howToReach: [
-    'Drive the Bengaluru–Mysuru Expressway or the old highway to Channapatna, then go about 10 km north-west towards Kanva village; the dam is signposted.',
+    'Drive the Bengaluru–Mysuru Expressway or the old highway to Channapatna; the reservoir is about 10 km from Channapatna railway station and signposted.',
     'Channapatna has a railway station and frequent KSRTC buses; take an auto to the reservoir.'
   ],
   safety: [
@@ -297,19 +315,21 @@ window.SITE.places.push({
   ],
   highlights: [
     'Quiet reservoir framed by low hills and coconut groves',
-    'Named after the sage Kanva, with a small temple nearby',
+    'Birdwatching along the bund and wooded hills around it',
     'Easy stop with Channapatna wooden-toy shops on the highway'
   ],
   summary: 'A peaceful reservoir near Channapatna, good for a short picnic stop on the way to or from Mysuru.',
   body: [
-    'Kanva reservoir stores water from the Kanva river, a small tributary in the Arkavathi–Shimsha country, for irrigation around Channapatna. Local tradition links the area with the sage Kanva, who is said to have meditated here.',
+    'Kanva reservoir was formed by a dam on the Kanva river, a tributary in the Kaveri basin, completed in 1946 for irrigation around Channapatna; it covers roughly 776 hectares when full.',
     'There is not much to do beyond walking the bund and watching birds, but after a good monsoon the full reservoir and green fields make a pleasant detour. Stop at a Channapatna lacquerware shop on the highway for the town’s famous wooden toys.'
   ],
   tags: ['reservoir', 'picnic', 'channapatna'],
   sources: [
-    { t: 'Channapatna — Wikipedia', u: 'https://en.wikipedia.org/wiki/Channapatna', k: 'wiki' },
-    { t: 'Ramanagara district (official)', u: 'https://ramanagara.nic.in/', k: 'gov' }
-  ]
+    { t: 'Channapatna — Wikipedia', u: 'https://en.wikipedia.org/wiki/Channapatna', k: 'wiki', unverified: true },
+    { t: 'Ramanagara district (official)', u: 'https://ramanagara.nic.in/', k: 'gov', unverified: true },
+    { t: 'Kanva Reservoir — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kanva_Reservoir', k: 'wiki' }
+  ],
+  confidence: 'medium', checked: '2026-12'
 }, {
   id: 'bilikal-rangaswamy-betta',
   title: 'Bilikal Rangaswamy Betta',
@@ -320,8 +340,8 @@ window.SITE.places.push({
   distanceKm: 70, driveTime: '2h',
   difficulty: 'moderate',
   bestMonths: [9, 10, 11, 12, 1, 2],
-  fees: 'No formal fee known; the hill lies in reserve forest and access rules can change (check with the Kanakapura forest range or the Aranya Vihaara portal)',
-  permits: 'Reserve-forest land: the forest department may require permission or restrict entry, especially in fire season (Feb–May). Do not trek without checking.',
+  fees: 'No formal fee known; the hill is forest-department land and access rules can change (check with the forest office before going)',
+  permits: 'Forest-department land in elephant country: guides say prior permission from the forest office (reportedly the Bannerghatta range) is needed, and entry may be restricted, especially in fire season (Feb–May). Do not trek without checking.',
   timings: 'Daylight only',
   howToReach: [
     'Drive via Kanakapura Road (NH 948) to Harohalli, then take village roads west towards the base hamlet; local directions help, as the start is not well signposted.',
@@ -345,9 +365,11 @@ window.SITE.places.push({
   ],
   tags: ['trek', 'forest', 'temple', 'offbeat', 'kanakapura'],
   sources: [
-    { t: 'Kanakapura — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kanakapura', k: 'wiki' },
-    { t: 'Karnataka Forest Department — Aranya Vihaara', u: 'https://aranyavihaara.karnataka.gov.in/', k: 'gov' }
-  ]
+    { t: 'Kanakapura — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kanakapura', k: 'wiki', unverified: true },
+    { t: 'Karnataka Forest Department — Aranya Vihaara', u: 'https://aranyavihaara.karnataka.gov.in/', k: 'gov', unverified: true },
+    { t: 'Bilikal Rangaswamy Betta — Wikipedia', u: 'https://en.wikipedia.org/wiki/Bilikal_Rangaswamy_Betta', k: 'wiki' }
+  ],
+  confidence: 'medium', checked: '2026-12'
 }, {
   id: 'uttari-betta',
   title: 'Uttari Betta',

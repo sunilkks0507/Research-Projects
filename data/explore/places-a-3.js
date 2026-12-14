@@ -11,8 +11,8 @@ window.SITE.places.push({
   difficulty: 'none',
   bestMonths: [10, 11, 12, 1, 2],
   fees: 'Free entry (protected monument; working temple). Authorised guides charge a fee.',
-  permits: 'None. Footwear off inside; photography of the murals is generally allowed without flash — check the current rule at the gate.',
-  timings: 'Roughly 6 am to 6 pm, with the sanctum closed for part of the afternoon (approximate).',
+  permits: 'None. Footwear off inside. Photography is reported to be allowed mainly in the outer complex and often restricted inside the inner premises — check the current rule at the gate.',
+  timings: 'Roughly 6 am to 6 pm daily (travel-site listings; may change on festival and eclipse days).',
   howToReach: [
     'Drive north on NH 44 (Hyderabad highway) past Chikkaballapur and Bagepalli into Andhra Pradesh; shortly after the Kodikonda checkpost turn left and drive about 15 km to Lepakshi.',
     'Hindupur, about 15 km away, is the nearest railway station with trains from Bengaluru; then a bus or auto.'
@@ -30,17 +30,20 @@ window.SITE.places.push({
   ],
   summary: 'A 16th-century Vijayanagara temple famous for its hanging pillar, ceiling murals, giant Naga linga and huge monolithic Nandi.',
   body: [
-    'The Veerabhadra temple was built in the 1530s by the brothers Virupanna and Viranna, governors under the Vijayanagara king Achyuta Deva Raya, on a low granite hill called Kurmasaila (tortoise hill). The village name is linked to the Ramayana: Rama is said to have told the wounded bird Jatayu “le pakshi” — “rise, bird”.',
+    'The Veerabhadra temple was built around 1530 (some sources say up to 1540) by the brothers Virupanna and Viranna, governors under the Vijayanagara king Achyuta Deva Raya, on a low granite hill called Kurmasaila (tortoise hill). The village name is linked to the Ramayana: Rama is said to have told the wounded bird Jatayu “le pakshi” — “rise, bird”.',
     'Inside, look for the hanging pillar in the dance hall, the brightly painted ceiling murals depicting epics and court life, the unfinished Kalyana Mantapa and the giant serpent-hooded linga carved from a single rock. About 200 m away stands a massive monolithic Nandi facing the temple.',
-    'Hire a guide or read up before you go; the stories bring the carving to life. Lepakshi is on UNESCO’s tentative list for World Heritage status.'
+    'Hire a guide or read up before you go; the stories bring the carving to life. The temple and its monolithic Nandi were added to UNESCO’s tentative list for World Heritage status in 2022.'
   ],
   tags: ['temple', 'heritage', 'vijayanagara', 'murals', 'asi'],
   related: ['penukonda-fort'],
   sources: [
     { t: 'Lepakshi — Wikipedia', u: 'https://en.wikipedia.org/wiki/Lepakshi', k: 'wiki' },
     { t: 'Veerabhadra Temple, Lepakshi — Wikipedia', u: 'https://en.wikipedia.org/wiki/Veerabhadra_Temple,_Lepakshi', k: 'wiki' },
-    { t: 'Archaeological Survey of India', u: 'https://asi.nic.in/', k: 'gov' }
-  ]
+    { t: 'Archaeological Survey of India', u: 'https://asi.nic.in/', k: 'gov', unverified: true },
+    { t: 'Sri Veerabhadra Temple and Monolithic Bull (Nandi), Lepakshi — UNESCO Tentative List', u: 'https://whc.unesco.org/en/tentativelists/6607', k: 'official' },
+    { t: 'Lepakshi Temple — Incredible India', u: 'https://www.incredibleindia.gov.in/en/andhra-pradesh/anantapur/lepakshi-temple', k: 'official' }
+  ],
+  checked: '2026-12'
 }, {
   id: 'penukonda-fort',
   title: 'Penukonda Fort',
@@ -52,7 +55,7 @@ window.SITE.places.push({
   driveTime: '2h 45m',
   difficulty: 'easy',
   bestMonths: [10, 11, 12, 1, 2],
-  fees: 'Free for most of the town monuments; a small ticket may apply at some (approx.). Check locally.',
+  fees: 'Free for most of the town monuments as far as reported; check locally for any ticketed site.',
   permits: 'None.',
   timings: 'Daylight hours.',
   howToReach: [
@@ -71,16 +74,18 @@ window.SITE.places.push({
   ],
   summary: 'A former Vijayanagara capital beside NH 44 with a hill fort, the Gagan Mahal palace and a mix of temples, a Jain shrine and a dargah.',
   body: [
-    'Penukonda was an important stronghold of the Vijayanagara empire and became one of its capitals after Hampi was sacked following the Battle of Talikota in 1565. Walls run up the hill above the town and down around it.',
-    'The Gagan Mahal palace shows the blend of Hindu and Islamic styles typical of late Vijayanagara buildings. The town also has a Parshvanatha Jain temple, the Babayya dargah and several temples, reflecting its long, mixed history.',
+    'Penukonda was an important stronghold of the Vijayanagara empire and became its capital after Hampi was sacked following the Battle of Talikota in 1565, when Tirumala moved the court here (it stayed the capital until about 1592). Walls run up the hill above the town and down around it.',
+    'The Gagan Mahal palace (usually dated to about 1575) shows the blend of Hindu and Islamic styles typical of late Vijayanagara buildings. The town also has a Parshvanatha Jain temple, the Babayya dargah and several temples, reflecting its long, mixed history.',
     'It pairs naturally with Lepakshi on the same NH 44 trip.'
   ],
   tags: ['fort', 'heritage', 'vijayanagara'],
   related: ['lepakshi'],
   sources: [
     { t: 'Penukonda — Wikipedia', u: 'https://en.wikipedia.org/wiki/Penukonda', k: 'wiki' },
-    { t: 'Andhra Pradesh Tourism', u: 'https://tourism.ap.gov.in/', k: 'official' }
-  ]
+    { t: 'Andhra Pradesh Tourism', u: 'https://tourism.ap.gov.in/', k: 'official', unverified: true },
+    { t: 'Penukonda Fort — Incredible India', u: 'https://www.incredibleindia.gov.in/en/andhra-pradesh/anantapur/penukonda-fort', k: 'official' }
+  ],
+  checked: '2026-12'
 }, {
   id: 'horsley-hills',
   title: 'Horsley Hills',
@@ -105,13 +110,13 @@ window.SITE.places.push({
     'Cold and windy at night in winter; carry a jacket.'
   ],
   highlights: [
-    'Hill station at about 1,265 m with views over the Rayalaseema plains',
-    'Old eucalyptus tree called Kalyani, planted in the 19th century',
+    'Hill station at about 1,265–1,290 m with views over the Rayalaseema plains',
+    'Old eucalyptus tree called Kalyani, said to be more than 160 years old and planted by W. D. Horsley',
     'Andhra Pradesh tourism resort, small zoo and adventure activities'
   ],
   summary: 'A small Andhra hill station near Madanapalle, named after a British collector, with viewpoints, old eucalyptus trees and a state tourism resort.',
   body: [
-    'Horsley Hills is named after W. D. Horsley, a 19th-century British collector of Cuddapah district who built a summer residence here. Locally it is known as Enugu Mallamma Konda, after a legend about an elephant and a woman named Mallamma.',
+    'Horsley Hills is named after W. D. Horsley, a 19th-century British collector of Cuddapah district who built a summer residence here (dates given range from 1863 to about 1870). Locally it is known as Yenugu Mallamma Konda, after a legend of a saintly woman named Mallamma who lived on the hill and was fed by elephants.',
     'The top has viewpoints, gardens, a small zoo, a Haritha resort run by Andhra Pradesh tourism and some adventure activities. The famous Kalyani eucalyptus tree is one of the oldest in the area.',
     'It is best as an overnight trip for a quiet sunset and sunrise. Weekend crowds are smaller than at Nandi Hills.'
   ],
@@ -119,8 +124,10 @@ window.SITE.places.push({
   related: ['kaundinya-wildlife-sanctuary'],
   sources: [
     { t: 'Horsley Hills — Wikipedia', u: 'https://en.wikipedia.org/wiki/Horsley_Hills', k: 'wiki' },
-    { t: 'Andhra Pradesh Tourism', u: 'https://tourism.ap.gov.in/', k: 'official' }
-  ]
+    { t: 'Andhra Pradesh Tourism', u: 'https://tourism.ap.gov.in/', k: 'official', unverified: true },
+    { t: 'Trekking, birdwatching, scenic views: AP’s Horsley Hills — The News Minute', u: 'https://www.thenewsminute.com/andhra-pradesh/trekking-birdwatching-scenic-views-ap-s-horsley-hills-peaceful-retreat-154160', k: 'news' }
+  ],
+  checked: '2026-12'
 }, {
   id: 'kaundinya-wildlife-sanctuary',
   title: 'Kaundinya Wildlife Sanctuary',
@@ -151,7 +158,7 @@ window.SITE.places.push({
   ],
   summary: 'An elephant sanctuary in the hills between Palamaner and Kuppam, part of a corridor linking Karnataka and Tamil Nadu forests; access for visitors is limited.',
   body: [
-    'Kaundinya Wildlife Sanctuary was notified in 1990 to protect a population of Asian elephants that move between Andhra Pradesh, Karnataka and Tamil Nadu. It covers dry forest and rocky hills drained by the Kaundinya and Kaigal streams.',
+    'Kaundinya Wildlife Sanctuary was notified in December 1990 to protect a population of Asian elephants that move between Andhra Pradesh, Karnataka and Tamil Nadu. It covers about 360 sq km of dry forest and rocky hills drained by the Kaundinya and Kaigal (Malattar) streams, tributaries of the Palar.',
     'There is little tourist infrastructure; most visitors see the forest from the highway or at the Kaigal waterfall, which flows mainly after the monsoon. Wildlife sightings are a matter of luck, and elephant-human conflict is a real issue in the area.',
     'Treat this as a scenic drive with a short stop rather than a safari destination, and check locally before planning to go deeper.'
   ],
@@ -159,8 +166,10 @@ window.SITE.places.push({
   related: ['horsley-hills'],
   sources: [
     { t: 'Koundinya Wildlife Sanctuary — Wikipedia', u: 'https://en.wikipedia.org/wiki/Koundinya_Wildlife_Sanctuary', k: 'wiki' },
-    { t: 'Andhra Pradesh Tourism', u: 'https://tourism.ap.gov.in/', k: 'official' }
-  ]
+    { t: 'Andhra Pradesh Tourism', u: 'https://tourism.ap.gov.in/', k: 'official', unverified: true },
+    { t: 'Kaundinya Wildlife Sanctuary — Andhra Pradesh Forest Department', u: 'https://forests.ap.gov.in/kaundinya.php', k: 'gov' }
+  ],
+  checked: '2026-12'
 }, {
   id: 'talakona-waterfall',
   title: 'Talakona Waterfall',
@@ -172,9 +181,9 @@ window.SITE.places.push({
   driveTime: '5h',
   difficulty: 'easy',
   bestMonths: [8, 9, 10, 11, 12, 1],
-  fees: 'Forest department entry fee per person and per vehicle (roughly ₹20–100; approx.); canopy walk and other activities extra. Check at the gate.',
+  fees: 'Forest department entry fee per person and per vehicle; reported amounts vary widely, so check the official site or the forest gate for current fees.',
   permits: 'Inside Sri Venkateswara National Park: stay on the path, no plastic, no alcohol; overnight stays only at the forest guest house with booking.',
-  timings: 'Roughly 9 am to 5 pm (approximate).',
+  timings: 'Sunrise to sunset (Incredible India); forest department rules can vary the hours.',
   howToReach: [
     'Drive via Hoskote, Chintamani and Madanapalle, then towards Piler and Bhakarapet, and on to the Talakona forest gate (about 230–240 km). A long day; better as an overnight trip.',
     'Tirupati is the nearest major railway station (about 50 km); taxis and occasional buses go to Talakona.'
@@ -188,7 +197,7 @@ window.SITE.places.push({
   highlights: [
     'Highest waterfall in Andhra Pradesh, dropping about 80 m',
     'Walk of about 1.5–2 km through the forest from the Siddheswara temple',
-    'Canopy walk and forest guest house run by the forest department'
+    'Forest guest house run by the forest department; a 240 m canopy rope walk existed but may no longer operate'
   ],
   summary: 'Andhra Pradesh’s highest waterfall, inside Sri Venkateswara National Park near Tirupati — a long drive best done as an overnight trip.',
   body: [
@@ -199,8 +208,11 @@ window.SITE.places.push({
   tags: ['waterfall', 'forest', 'national-park', 'overnight'],
   sources: [
     { t: 'Talakona — Wikipedia', u: 'https://en.wikipedia.org/wiki/Talakona', k: 'wiki' },
-    { t: 'Andhra Pradesh Tourism', u: 'https://tourism.ap.gov.in/', k: 'official' }
-  ]
+    { t: 'Andhra Pradesh Tourism', u: 'https://tourism.ap.gov.in/', k: 'official', unverified: true },
+    { t: 'Talakona Waterfall — Incredible India', u: 'https://www.incredibleindia.gov.in/en/andhra-pradesh/tirupati/talakona-waterfall', k: 'official' }
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 }, {
   id: 'yelagiri',
   title: 'Yelagiri',
@@ -225,23 +237,26 @@ window.SITE.places.push({
     'Weekend crowds and traffic in season; book stays early.'
   ],
   highlights: [
-    'Punganoor lake with boating',
+    'Man-made Yelagiri lake with boating',
     'Swamimalai, the highest point, as a short trek',
     'Jalagamparai waterfall on the edge of the plateau',
     'Paragliding and adventure sports at times (operator-dependent)'
   ],
-  summary: 'A small, relaxed Tamil Nadu hill station at about 1,100 m, reached by 14 hairpin bends, with a lake, orchards and easy treks.',
+  summary: 'A small, relaxed Tamil Nadu hill station at roughly 900–1,100 m (sources differ), reached by 14 hairpin bends, with a lake, orchards and easy treks.',
   body: [
-    'Yelagiri is a cluster of villages on a plateau in the Eastern Ghats, once a private estate. It is quieter and less developed than Ooty or Kodaikanal, which is its main appeal.',
-    'Popular stops include Punganoor lake, the Nature Park, the Swamimalai trek and Jalagamparai waterfall. The ghat road itself, with its numbered hairpins named after Tamil poets, has fine views.',
+    'Yelagiri is a cluster of villages on a plateau in the Eastern Ghats, once the private property of the zamindars of Yelagiri and taken over by the government after independence. It is quieter and less developed than Ooty or Kodaikanal, which is its main appeal.',
+    'Popular stops include the lake, the Nature Park, the Swamimalai trek and Jalagamparai waterfall. The ghat road itself, with its numbered hairpins named after Tamil poets, has fine views.',
     'It works as a long day trip but is better overnight. The weather is pleasant most of the year, but April–May can still be warm.'
   ],
   tags: ['hill-station', 'lake', 'overnight', 'family'],
   related: ['jalagamparai-falls', 'javadhu-hills'],
   sources: [
     { t: 'Yelagiri — Wikipedia', u: 'https://en.wikipedia.org/wiki/Yelagiri', k: 'wiki' },
-    { t: 'Tamil Nadu Tourism', u: 'https://www.tamilnadutourism.tn.gov.in/', k: 'official' }
-  ]
+    { t: 'Tamil Nadu Tourism', u: 'https://www.tamilnadutourism.tn.gov.in/', k: 'official' },
+    { t: 'Yelagiri Hills — Tamil Nadu Tourism', u: 'https://tamilnadutourism.tn.gov.in/destinations/yelagiri-hills', k: 'official' }
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 }, {
   id: 'jalagamparai-falls',
   title: 'Jalagamparai Falls',
@@ -253,11 +268,11 @@ window.SITE.places.push({
   driveTime: '3h 30m',
   difficulty: 'easy',
   bestMonths: [10, 11, 12, 1],
-  fees: 'Small forest entry fee (approx.). Check at the entrance.',
+  fees: 'Most sources report free entry; a few list a small fee. Check locally.',
   permits: 'Forest area: follow forest department rules; bathing may be restricted when the flow is high.',
   timings: 'Daylight hours (roughly 9 am to 5 pm).',
   howToReach: [
-    'From Yelagiri, a forest trail of about 5 km leads down to the falls (go with a local guide). By road, approach from the Tirupattur side via the Jalagamparai road at the foot of the hills.',
+    'From Yelagiri, drive to Nilavoor; from there a forest trek of about 6 km leads to the falls (go with a local guide). A motorable road to the falls exists but is reported to be closed most of the time.',
     'Tirupattur and Jolarpettai have railway stations; then a taxi.'
   ],
   safety: [
@@ -267,21 +282,24 @@ window.SITE.places.push({
   ],
   highlights: [
     'Waterfall on the Attaru river flowing off the Yelagiri plateau',
-    'Small Murugan temple near the falls',
+    'Murugan temple, built in the shape of a linga, beside the falls',
     'Forest trek option from Yelagiri'
   ],
-  summary: 'A seasonal waterfall at the foot of the Yelagiri hills, best after the north-east monsoon, reached by road from Tirupattur or by a forest trail from Yelagiri.',
+  summary: 'A seasonal waterfall at the foot of the Yelagiri hills, best after the north-east monsoon, usually reached by a forest trek of about 6 km from Nilavoor on Yelagiri.',
   body: [
     'Jalagamparai is formed by the Attaru river as it drops off the Yelagiri hills. Its flow depends on the north-east monsoon, which brings most of the rain to this part of Tamil Nadu from October to December.',
-    'There is a small temple to Murugan near the falls and a short walk from the road head. Adventurous visitors trek down from Yelagiri through the forest.',
+    'There is a temple to Murugan beside the falls. Most visitors trek in from Nilavoor on the Yelagiri plateau through the forest, as the road is usually closed.',
     'Outside the rainy months the falls can dry to a trickle, so check recent reports before making the trip.'
   ],
   tags: ['waterfall', 'monsoon', 'forest'],
   related: ['yelagiri'],
   sources: [
     { t: 'Yelagiri — Wikipedia', u: 'https://en.wikipedia.org/wiki/Yelagiri', k: 'wiki' },
-    { t: 'Tamil Nadu Tourism', u: 'https://www.tamilnadutourism.tn.gov.in/', k: 'official' }
-  ]
+    { t: 'Tamil Nadu Tourism', u: 'https://www.tamilnadutourism.tn.gov.in/', k: 'official' },
+    { t: 'Jalagamparai Waterfalls — Tamil Nadu Tourism', u: 'https://www.tamilnadutourism.tn.gov.in/destinations/jalagamparai-waterfalls', k: 'official' }
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 }, {
   id: 'krishnagiri-fort',
   title: 'Krishnagiri Fort (Syed Basha Hill)',

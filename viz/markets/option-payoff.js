@@ -21,7 +21,7 @@
     caption: 'Pick a strategy, then move the strikes and premiums to see where it makes or loses money at expiry.',
     mount: function (el) {
       var U = window.VIZU;
-      var st = { s: 'lc', spot: 22000, k1: 22000, k2: 22400, p1: 150, p2: 80, w: 300, pw: 30, lot: 75 };
+      var st = { s: 'lc', spot: 22000, k1: 22000, k2: 22400, p1: 150, p2: 80, w: 300, pw: 30, lot: 65 };
       var W = 360, H = 230, L = 46, R = 18, T = 12, B = 30;
       var svg = U.svgRoot(el, W, H, 'Profit and loss at expiry versus underlying price');
       svg.style.maxWidth = '640px'; svg.style.margin = '0 auto';

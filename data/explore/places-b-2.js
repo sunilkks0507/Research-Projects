@@ -241,7 +241,7 @@ window.SITE.places.push({
   related: ['thonnur-lake', 'kunti-betta'],
   sources: [
     { t: 'Melukote — Wikipedia', u: 'https://en.wikipedia.org/wiki/Melukote', k: 'wiki' },
-    { t: 'Mandya district (official)', u: 'https://mandya.nic.in/', k: 'gov', unverified: true },
+    { t: 'Mandya district (official)', u: 'https://mandya.nic.in/', k: 'gov' },
     { t: 'Melkote Cheluvanarayana Swamy Temple — Karnataka Tourism', u: 'https://karnatakatourism.org/tour-item/melkote-cheluvanarayana-swamy-temple', k: 'official' }
   ],
   confidence: 'medium', checked: '2026-12'
@@ -321,7 +321,7 @@ window.SITE.places.push({
   related: ['thonnur-lake', 'melukote'],
   sources: [
     { t: 'Kunti Betta — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kunti_Betta', k: 'wiki' },
-    { t: 'Mandya district (official)', u: 'https://mandya.nic.in/', k: 'gov', unverified: true },
+    { t: 'Mandya district (official)', u: 'https://mandya.nic.in/', k: 'gov' },
     { t: 'A Complete Guide to the Kunti Betta Trek — Indiahikes', u: 'https://indiahikes.com/documented-trek/kunti-betta-trek', k: 'blog' },
     { t: 'Restrictions on trekking in Kunti Betta (The Hindu, via inkl)', u: 'https://www.inkl.com/news/restrictions-on-trekking-in-kunti-betta-puts-adventure-sports-ngo-in-a-spot', k: 'news' }
   ],

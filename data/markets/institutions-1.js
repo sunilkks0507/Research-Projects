@@ -191,13 +191,15 @@ window.SITE.institutions.push(
     summary: 'The RBI is India’s central bank: it sets interest rates, manages the rupee and foreign-exchange rules, regulates banks and NBFCs, and runs the government-bond market — all of which strongly influence share prices.',
     body: [
       'Changes in the RBI’s policy **repo rate** — the rate at which it lends to banks — affect borrowing costs across the economy and are closely watched by stock investors. Its foreign-exchange rules shape how foreigners invest in India and how Indians invest abroad (for example, the Liberalised Remittance Scheme).',
-      'The RBI regulates government securities, money markets and currency derivatives, sometimes jointly with SEBI. Many market crises — the 1992 scam, CRB, IL&FS, DHFL and Yes Bank — involved banks or NBFCs under its supervision. Since 2021 its Retail Direct scheme lets individuals buy government bonds directly.'
+      'The RBI regulates government securities, money markets and currency derivatives, sometimes jointly with SEBI. Many market crises — the 1992 scam, CRB, IL&FS, DHFL and Yes Bank — involved banks or NBFCs under its supervision. Since November 2021 its Retail Direct scheme lets individuals open a gilt account with the RBI and buy government bonds directly.'
     ],
     tags: ['regulator', 'central-bank', 'rbi', 'interest-rates'],
     related: ['rbi-founded-1935', 'securities-scam-1992', 'yes-bank-crisis-2020', 'dhfl-collapse-2019'],
+    checked: '2026-12',
     sources: [
       { t: 'Reserve Bank of India — Wikipedia', u: 'https://en.wikipedia.org/wiki/Reserve_Bank_of_India', k: 'wiki' },
-      { t: 'Reserve Bank of India — official site', u: 'https://www.rbi.org.in/', k: 'official' }
+      { t: 'Reserve Bank of India — official site', u: 'https://www.rbi.org.in/', k: 'official' },
+      { t: 'Retail Direct Scheme: allowing retail investors to open gilt accounts with RBI — RBI press release', u: 'https://www.rbi.org.in/scripts/BS_PressReleaseDisplay.aspx?prid=51883', k: 'official' }
     ]
   },
   {
@@ -208,25 +210,28 @@ window.SITE.institutions.push(
     hq: 'Hyderabad',
     website: 'https://irdai.gov.in/',
     summary: 'IRDAI regulates insurance companies, including how they invest policyholders’ money in shares and bonds and how market-linked products like ULIPs are sold.',
-    body: 'Insurers — LIC above all — are among the largest investors in Indian markets. In 2009–10 SEBI and IRDAI clashed publicly over who should regulate ULIPs (unit-linked insurance plans), which combine insurance with market investment; the government settled the dispute in IRDAI’s favour.',
+    body: 'Insurers — LIC above all — are among the largest investors in Indian markets. In 2010 SEBI and IRDAI clashed publicly over who should regulate ULIPs (unit-linked insurance plans), which combine insurance with market investment: in April 2010 SEBI barred 14 insurers from selling them, and in June 2010 a government ordinance — later passed by Parliament — settled the dispute in IRDAI’s favour.',
     tags: ['regulator', 'insurance'],
     related: ['lic', 'sebi'],
+    checked: '2026-12',
     sources: [
       { t: 'Insurance Regulatory and Development Authority — Wikipedia', u: 'https://en.wikipedia.org/wiki/Insurance_Regulatory_and_Development_Authority', k: 'wiki' },
-      { t: 'IRDAI — official site', u: 'https://irdai.gov.in/', k: 'official' }
+      { t: 'IRDAI — official site', u: 'https://irdai.gov.in/', k: 'official', unverified: true },
+      { t: 'IRDA wins Ulip battle — Business Standard', u: 'https://www.business-standard.com/article/finance/irda-wins-ulip-battle-110062000012_1.html', k: 'news' }
     ]
   },
   {
     id: 'pfrda',
     title: 'Pension Fund Regulatory and Development Authority (PFRDA)',
     type: 'regulator',
-    founded: '2003 (statutory since 2014)',
+    founded: '2003 (interim); statutory since 2014',
     hq: 'New Delhi',
     website: 'https://www.pfrda.org.in/',
     summary: 'PFRDA regulates the National Pension System (NPS) and Atal Pension Yojana; NPS money is managed by pension fund managers who invest part of it in shares, making NPS a steady source of long-term equity investment.',
-    body: 'NPS started in 2004 for new central-government employees and was opened to all citizens in 2009. Subscribers choose how much goes to equities (subject to caps) and which fund manager handles it.',
+    body: 'NPS started on 1 January 2004 for new central-government employees and was opened to all citizens on 1 May 2009. PFRDA itself began as an interim body in 2003 and became statutory when the PFRDA Act, 2013 came into force on 1 February 2014. Subscribers choose how much goes to equities (subject to caps) and which fund manager handles it.',
     tags: ['regulator', 'pension', 'nps'],
     related: ['ministry-of-finance-dea'],
+    checked: '2026-12',
     sources: [
       { t: 'Pension Fund Regulatory and Development Authority — Wikipedia', u: 'https://en.wikipedia.org/wiki/Pension_Fund_Regulatory_and_Development_Authority', k: 'wiki' },
       { t: 'PFRDA — official site', u: 'https://www.pfrda.org.in/', k: 'official' }
@@ -239,10 +244,11 @@ window.SITE.institutions.push(
     founded: '2020',
     hq: 'GIFT City, Gandhinagar (Gujarat)',
     website: 'https://ifsca.gov.in/',
-    summary: 'IFSCA, set up in 2020 under a 2019 Act, is the single regulator for banking, capital markets, insurance and funds in India’s International Financial Services Centres, currently GIFT City.',
+    summary: 'IFSCA, set up on 27 April 2020 under the International Financial Services Centres Authority Act, 2019, is the single regulator for banking, capital markets, insurance and funds in India’s International Financial Services Centres, currently GIFT City.',
     body: 'Before IFSCA, financial firms at GIFT City answered to the RBI, SEBI, IRDAI and PFRDA separately. A single regulator was meant to make GIFT City competitive with hubs like Singapore and Dubai. It oversees India INX and NSE IX and the trading of GIFT Nifty.',
     tags: ['regulator', 'gift-city', 'ifsc'],
     related: ['gift-city-exchanges-2017', 'india-inx', 'nse-ix', 'gift-nifty-2023'],
+    checked: '2026-12',
     sources: [
       { t: 'International Financial Services Centres Authority — Wikipedia', u: 'https://en.wikipedia.org/wiki/International_Financial_Services_Centres_Authority', k: 'wiki' },
       { t: 'IFSCA — official site', u: 'https://ifsca.gov.in/', k: 'official' }
@@ -254,43 +260,49 @@ window.SITE.institutions.push(
     type: 'regulator',
     founded: '1953',
     hq: 'Mumbai',
-    summary: 'The FMC regulated commodity futures under the Forward Contracts (Regulation) Act, 1952 for more than six decades, until it was merged into SEBI in September 2015.',
-    body: 'The FMC sat under a ministry rather than being an independent regulator, and had limited powers. The NSEL crisis of 2013 — in a spot market that fell outside its direct remit — strengthened the case for moving commodity derivatives to SEBI.',
+    summary: 'The FMC regulated commodity futures under the Forward Contracts (Regulation) Act, 1952 for more than six decades, until it was merged into SEBI on 28 September 2015.',
+    body: 'The FMC sat under a ministry (Consumer Affairs, and from 2013 Finance) rather than being an independent regulator, and had limited powers. The 2015–16 Union Budget announced the merger, and the 1952 Act was repealed with effect from 29 September 2015. The NSEL crisis of 2013 — in a spot market that fell outside its direct remit — strengthened the case for moving commodity derivatives to SEBI.',
     tags: ['regulator', 'commodities', 'history'],
     related: ['fmc-merger-2015', 'nsel-scam-2013', 'mcx', 'ncdex'],
+    checked: '2026-12',
     sources: [
       { t: 'Forward Markets Commission — Wikipedia', u: 'https://en.wikipedia.org/wiki/Forward_Markets_Commission', k: 'wiki' },
-      { t: 'SEBI — official site', u: 'https://www.sebi.gov.in/', k: 'official' }
+      { t: 'SEBI — official site', u: 'https://www.sebi.gov.in/', k: 'official' },
+      { t: 'Finance Minister unveils merger of FMC with SEBI — SEBI press release', u: 'https://www.sebi.gov.in/media/press-releases/sep-2015/finance-minister-unveils-merger-of-fmc-with-sebi_30729.html', k: 'official' }
     ]
   },
   {
     id: 'ministry-of-finance-dea',
     title: 'Ministry of Finance — Department of Economic Affairs',
     type: 'government',
-    hq: 'New Delhi (North Block)',
+    hq: 'New Delhi (North Block; general postal address now Kartavya Bhawan-1)',
     website: 'https://dea.gov.in/',
     summary: 'The Department of Economic Affairs in the Union Finance Ministry frames policy and laws for the capital markets, prepares the Union Budget (including tax on market gains) and works with SEBI, the RBI and other regulators.',
-    body: 'Changes to securities laws such as the SCRA, the SEBI Act and the Depositories Act start here before going to Parliament, and the department also handles rules on foreign investment and the government’s own borrowing. Budget announcements on capital gains tax or the Securities Transaction Tax can move markets on the day.',
+    body: 'Its Financial Markets Division handles policy for the primary and secondary securities markets, external markets and commodity derivatives, so proposed changes to securities laws such as the SCRA, the SEBI Act and the Depositories Act are usually prepared here before going to Parliament; the DEA Secretary is also a government nominee on SEBI’s board. The department also deals with foreign investment and the government’s own borrowing. Budget announcements on capital gains tax or the Securities Transaction Tax can move markets on the day.',
     tags: ['government', 'policy', 'budget', 'tax'],
     related: ['scra-1956', 'ltcg-tax-2018', 'sebi', 'controller-of-capital-issues'],
+    checked: '2026-12',
     sources: [
       { t: 'Ministry of Finance (India) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Ministry_of_Finance_(India)', k: 'wiki' },
-      { t: 'Department of Economic Affairs — official site', u: 'https://dea.gov.in/', k: 'gov' }
+      { t: 'Department of Economic Affairs — official site', u: 'https://dea.gov.in/', k: 'gov' },
+      { t: 'Financial Markets Division — Department of Economic Affairs', u: 'https://dea.gov.in/our-organizations/financial-markets-division', k: 'gov' }
     ]
   },
   {
     id: 'sat',
     title: 'Securities Appellate Tribunal (SAT)',
     type: 'regulator',
-    founded: '1995 (under SEBI Act amendments)',
+    founded: '1995 (under Section 15K of the SEBI Act)',
     hq: 'Mumbai',
-    summary: 'SAT is a specialised tribunal that hears appeals against orders of SEBI (and of the insurance and pension regulators); its decisions can be challenged only in the Supreme Court.',
-    body: 'Anyone penalised or barred by SEBI — from a small trader to a stock exchange — can appeal to SAT. It has upheld many SEBI orders (such as in the Sahara case) and modified or overturned others (as in parts of the NSE co-location case), so it is an important check on the regulator.',
+    summary: 'SAT is a specialised tribunal, with a single bench in Mumbai, that hears appeals against orders of SEBI and of some other financial regulators such as IRDAI; further appeals against its decisions go to the Supreme Court.',
+    body: 'Anyone penalised or barred by SEBI — from a small trader to a stock exchange — can appeal to SAT. It has upheld many SEBI orders (such as the order for a Sahara company to refund about ₹14,106 crore raised through OFCDs) and modified or overturned others — in January 2023 it set aside SEBI’s roughly ₹625 crore disgorgement order against NSE in the co-location case, while directing NSE to pay ₹100 crore for lapses — so it is an important check on the regulator.',
     tags: ['tribunal', 'appeals', 'regulation'],
     related: ['sebi', 'sahara-ofcd-case', 'nse-colocation-case'],
+    confidence: 'medium', checked: '2026-12',
     sources: [
       { t: 'Securities Appellate Tribunal — Wikipedia', u: 'https://en.wikipedia.org/wiki/Securities_Appellate_Tribunal', k: 'wiki' },
-      { t: 'SEBI — official site', u: 'https://www.sebi.gov.in/', k: 'official' }
+      { t: 'SEBI — official site', u: 'https://www.sebi.gov.in/', k: 'official' },
+      { t: 'NSE co-location scam: SAT sets aside SEBI order for disgorgement — Bar & Bench', u: 'https://www.barandbench.com/news/nse-co-location-scam-sat-sets-aside-sebi-order-disgorgement-amounts-nse-chitra-ramkrishna-ravi-narain', k: 'news' }
     ]
   }
 );

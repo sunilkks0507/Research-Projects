@@ -3,10 +3,10 @@ window.SITE_STATS = {
  "markets": {
   "entries": 403,
   "scored": 255,
-  "checked": 61,
-  "medium": 78,
-  "pending": 116,
-  "logs": 6,
+  "checked": 67,
+  "medium": 79,
+  "pending": 109,
+  "logs": 7,
   "byCollection": {
    "cases": {
     "label": "Scams & Crises",
@@ -35,9 +35,9 @@ window.SITE_STATS = {
    "institutions": {
     "label": "Institutions",
     "entries": 30,
-    "checked": 0,
-    "medium": 9,
-    "pending": 21,
+    "checked": 6,
+    "medium": 10,
+    "pending": 14,
     "scored": true
    },
    "learnmore": {
@@ -65,7 +65,7 @@ window.SITE_STATS = {
     "scored": true
    }
   },
-  "pct": 54.5
+  "pct": 57.3
  },
  "explore": {
   "entries": 111,
@@ -73,7 +73,7 @@ window.SITE_STATS = {
   "checked": 35,
   "medium": 68,
   "pending": 8,
-  "logs": 4,
+  "logs": 5,
   "byCollection": {
    "guides": {
     "label": "Guides",

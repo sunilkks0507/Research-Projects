@@ -4,25 +4,29 @@ window.SITE.guides.push({
   title: 'How to book Karnataka forest-department treks (Aranya Vihaara)',
   summary: 'Many popular treks near Bengaluru, such as Skandagiri and Makalidurga, now need an online slot booked through the Karnataka Forest Department. Here is how it works and what to expect.',
   body: [
-    'After years of overcrowding, littering and accidents on hills like Skandagiri, the Karnataka Forest Department moved many treks inside forest areas to controlled, paid, guided slots. Bookings are made on the department’s eco-tourism portal, **Aranya Vihaara** ([aranyavihaara.karnataka.gov.in](https://aranyavihaara.karnataka.gov.in/)). Which treks are listed, and their fees, change from time to time, so always check the portal itself.',
-    '## Steps\n- Open the portal and choose the trek, date and batch (sunrise slots fill fastest).\n- Register with a mobile number; you will usually need the name, age and ID details of every person in the group.\n- Pay online. Fees on popular treks near Bengaluru have typically been a few hundred rupees per person (approx.).\n- Save the confirmation (screenshot and PDF) — mobile coverage at trailheads is often poor.',
-    '## On the day\n- Reach the reporting point before the batch time with the **same ID** you used for booking.\n- Expect a briefing, a bag check for plastic and alcohol, and a forest guide who sets the pace.\n- Stay with the batch; you are not allowed to leave the trail, camp or stay on the hill after the batch descends.',
-    '## Tips\n- Slots for weekends open in advance and often sell out within hours; weekday slots are much easier.\n- Read the cancellation and weather-closure rules before paying — treks close during heavy rain, fire season or wildlife activity, sometimes at short notice.\n- Book only on the official portal. Third-party “packages” may not be valid at the gate.',
+    'After years of overcrowding, littering and accidents, the Karnataka Forest Department moved treks inside forest areas to controlled, paid, guided slots. In early 2024 it temporarily stopped trekking on routes without online booking, and in late 2024 it launched its eco-tourism portal, **Aranya Vihaara** ([aranyavihaara.karnataka.gov.in](https://aranyavihaara.karnataka.gov.in/)), with daily caps on trekkers. Which treks are listed, and their fees, change from time to time, so always check the portal itself.',
+    '## Steps\n- Open the portal (English or Kannada), create a login and choose the trek, date and batch (sunrise slots fill fastest).\n- You will usually need the name, age and ID details of every person in the group; one login can book for a small group (reported as up to about ten people).\n- Pay online (UPI, card or net banking). Fees on popular treks near Bengaluru have typically been a few hundred rupees per person — for example about ₹250 for Skandagiri, plus parking — and can vary by age group.\n- Save the confirmation (screenshot and PDF) — mobile coverage at trailheads is often poor.',
+    '## On the day\n- Reach the reporting point before the batch time with the **original ID** you used for booking; staff check it against the permit.\n- Expect a briefing, a check for plastic (bottles, carry bags and snack packets may need to be left at the gate or covered by a refundable deposit) and alcohol, and a certified guide — reported as about one per ten trekkers — who sets the pace.\n- Stay with the batch; you are not allowed to leave the trail, camp or stay on the hill after the batch descends.',
+    '## Tips\n- Spot (walk-up) entry is not allowed. Weekend slots open in advance and often sell out quickly; weekday slots are much easier.\n- Read the cancellation and weather-closure rules before paying — treks close during heavy rain, fire season or wildlife activity, sometimes at short notice.\n- Book only on the official portal. Third-party “packages” and resold tickets may not be valid at the gate; the department has investigated tickets being blocked and fake tickets on Skandagiri.',
     'Places on this site that mention forest-department booking include Skandagiri and Makalidurga; check each place page and the portal for the latest status.'
   ],
   tags: ['booking', 'forest', 'planning'],
   related: ['skandagiri', 'makalidurga'],
   sources: [
     { t: 'Aranya Vihaara — Karnataka Forest Department eco-tourism booking', u: 'https://aranyavihaara.karnataka.gov.in/', k: 'official' },
-    { t: 'Karnataka Tourism', u: 'https://www.karnatakatourism.org/', k: 'official' }
-  ]
+    { t: 'Karnataka Tourism', u: 'https://www.karnatakatourism.org/', k: 'official' },
+    { t: 'Skandagiri Trek — Karnataka Tourism', u: 'https://www.karnatakatourism.org/skandagiri-trek/', k: 'official' },
+    { t: 'Karnataka treks permit process — Indiahikes', u: 'https://indiahikes.com/blog/karnataka-treks-permit-process', k: 'blog' },
+    { t: 'Going Trekking In Karnataka? Read These New Rules First — Outlook Traveller', u: 'https://www.outlooktraveller.com/travelnews/whats-new/going-trekking-in-karnataka-read-these-new-rules-first', k: 'news' }
+  ],
+  checked: '2026-12'
 }, {
   id: 'monsoon-trekking-safety',
   title: 'Monsoon trekking safety',
   summary: 'The monsoon turns Bengaluru’s granite hills green and misty — and slippery. How to trek safely between June and November.',
   body: [
-    'Around Bengaluru, the south-west monsoon brings rain from June to September and the north-east monsoon adds heavy showers in October and November (stronger on the Tamil Nadu side). This is the most beautiful season on the hills, but also when most falls and drownings happen.',
-    '## The main dangers\n- **Wet granite**: bare rock slabs that feel grippy in summer become as slippery as ice when wet or covered with a thin film of algae. Most serious falls on hills like Madhugiri and Shivagange happen on wet rock.\n- **Fog**: visibility can drop to a few metres, making it easy to lose the trail or walk towards an edge.\n- **Lightning**: summits and exposed ridges are the worst places to be in a thunderstorm.\n- **Streams and waterfalls**: water levels can rise within minutes after rain upstream.',
+    'Around Bengaluru, the south-west monsoon brings rain from June to September and the north-east monsoon follows with showers from October to December (stronger on the Tamil Nadu side). This is the most beautiful season on the hills, but also a time of many falls and drownings.',
+    '## The main dangers\n- **Wet granite**: bare rock slabs that feel grippy in summer become as slippery as ice when wet or covered with a thin film of algae. On steep rock climbs such as Madhugiri and Shivagange, wet rock is a major hazard, and guides advise avoiding Madhugiri in the monsoon.\n- **Fog**: visibility can drop to a few metres, making it easy to lose the trail or walk towards an edge.\n- **Lightning**: summits and exposed ridges are the worst places to be in a thunderstorm.\n- **Streams and waterfalls**: water levels can rise within minutes after rain upstream.',
     '## What to do\n- Check the forecast the evening before and the morning of the trek; postpone if heavy rain or thunderstorms are expected.\n- Wear shoes with deep, soft rubber lugs; avoid smooth-soled sneakers and sandals.\n- Pack a light rain jacket, a dry bag or plastic cover for your phone, and a spare pair of socks.\n- Turn back if the rock is running with water, if you hear thunder or if fog hides the trail.\n- Descend slowly, facing the slope on steep sections, keeping your weight over your feet.',
     '## Leeches, snakes and insects\nIn forested areas leeches are common; long socks and a little salt or tobacco-free leech repellent help. Snakes are more active in the rains — watch where you put your hands on rock ledges and never reach into crevices.',
     '## Closures\nThe forest department and local authorities close treks and waterfalls during heavy rain. Closures are for your safety; do not try to enter by another route.'
@@ -31,8 +35,11 @@ window.SITE.guides.push({
   related: ['madhugiri-fort', 'shivagange'],
   sources: [
     { t: 'India Meteorological Department', u: 'https://mausam.imd.gov.in/', k: 'gov' },
-    { t: 'Aranya Vihaara — Karnataka Forest Department eco-tourism booking', u: 'https://aranyavihaara.karnataka.gov.in/', k: 'official' }
-  ]
+    { t: 'Aranya Vihaara — Karnataka Forest Department eco-tourism booking', u: 'https://aranyavihaara.karnataka.gov.in/', k: 'official' },
+    { t: 'Madhugiri Fort trek — Indiahikes', u: 'https://indiahikes.com/documented-trek/madhugiri-fort', k: 'blog' }
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 }, {
   id: 'trek-etiquette-leave-no-trace',
   title: 'Trek etiquette and Leave No Trace',

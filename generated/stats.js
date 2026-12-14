@@ -70,17 +70,17 @@ window.SITE_STATS = {
  "explore": {
   "entries": 111,
   "scored": 111,
-  "checked": 35,
-  "medium": 68,
-  "pending": 8,
+  "checked": 36,
+  "medium": 69,
+  "pending": 6,
   "logs": 6,
   "byCollection": {
    "guides": {
     "label": "Guides",
     "entries": 8,
-    "checked": 0,
-    "medium": 0,
-    "pending": 8,
+    "checked": 1,
+    "medium": 1,
+    "pending": 6,
     "scored": true
    },
    "places": {
@@ -92,7 +92,7 @@ window.SITE_STATS = {
     "scored": true
    }
   },
-  "pct": 92.8
+  "pct": 94.6
  },
  "research": {
   "entries": 160,

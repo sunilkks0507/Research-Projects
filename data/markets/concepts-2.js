@@ -2,6 +2,7 @@
 window.SITE.concepts.push(
 {
   id: 'derivatives-and-f-and-o',
+  checked: '2026-12',
   title: 'Derivatives and F&O: an overview',
   category: 'derivatives',
   summary: 'A derivative is a contract whose value depends on (is “derived from”) something else, such as a share or an index. In India, “F&O” means exchange-traded futures and options.',
@@ -9,7 +10,7 @@ window.SITE.concepts.push(
     'A **derivative** has no value of its own; it is a contract linked to an **underlying** asset — a stock, an index like the NIFTY, a currency, a commodity or an interest rate. If the underlying moves, the contract’s value moves.',
     'India’s main equity derivatives are **futures** and **options**, together called **F&O**. NSE introduced index futures in 2000, index and stock options in 2001 and stock futures later in 2001. Today NSE is among the world’s largest derivatives exchanges by number of contracts traded, driven mainly by **index options**.',
     'Derivatives have legitimate uses. **Hedgers** use them to protect a portfolio (a fund buying NIFTY puts before an uncertain event). **Arbitrageurs** profit from small mispricings between cash and futures, which keeps prices aligned. **Speculators** use them to bet on direction or volatility with **leverage** — a small margin controls a large exposure.',
-    'That leverage is why F&O is risky. SEBI studies have found that roughly nine out of ten individual F&O traders lost money over recent multi-year periods, with aggregate losses running into lakhs of crores of rupees. In response SEBI raised minimum contract sizes, cut the number of weekly expiries and tightened margin rules from late 2024.',
+    'That leverage is why F&O is risky. A SEBI study found that about 93% of individual F&O traders lost money between FY22 and FY24, with aggregate losses of over ₹1.8 lakh crore (about 91% lost money in FY24 alone). In response SEBI raised minimum contract sizes, cut the number of weekly expiries and tightened margin rules from late 2024.',
     'Contracts are standardised: fixed **lot sizes**, fixed **expiry dates**, exchange-set strike prices and cash settlement for indices (physical delivery for stock F&O held to expiry). The clearing corporation guarantees every trade and collects **margins** daily.'
   ],
   example: 'A mutual fund holds ₹500 crore of large-cap shares and fears a sharp fall around an election result. Rather than selling everything (costly, taxable), it buys NIFTY put options. If the market falls, gains on the puts offset part of the portfolio loss; if it rises, it loses only the premium paid.',
@@ -17,11 +18,13 @@ window.SITE.concepts.push(
   related: ['futures-contracts', 'options-basics', 'margin-and-leverage', 'span-exposure-and-peak-margin'],
   sources: [
     { t: 'Derivative (finance) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Derivative_(finance)', k: 'wiki' },
-    { t: 'SEBI — official website', u: 'https://www.sebi.gov.in/', k: 'official' }
+    { t: 'SEBI — official website', u: 'https://www.sebi.gov.in/', k: 'official', unverified: true },
+    { t: 'SEBI — study on F&O losses of individual traders (FY22–FY24)', u: 'https://www.sebi.gov.in/media-and-notifications/press-releases/sep-2024/updated-sebi-study-reveals-93-of-individual-traders-incurred-losses-in-equity-fando-between-fy22-and-fy24-aggregate-losses-exceed-1-8-lakh-crores-over-three-years_86906.html', k: 'official' }
   ]
 },
 {
   id: 'futures-contracts',
+  confidence: 'medium', checked: '2026-12',
   title: 'Futures contracts',
   category: 'derivatives',
   summary: 'A futures contract is an agreement to buy or sell an asset at a fixed price on a future date. Both sides are obliged to settle, and gains and losses are paid daily through mark-to-market.',
@@ -33,16 +36,17 @@ window.SITE.concepts.push(
     'Index futures are **cash-settled** at expiry. Stock futures held into expiry are **physically settled** — a long position means you must take delivery and pay the full value — so most traders close or roll before expiry.'
   ],
   formula: 'Fair futures price ≈ Spot × (1 + r × t) − expected dividends   (t in years; continuous version: Spot × e^(r·t));  P&L = (exit price − entry price) × lot size × (+1 long / −1 short)',
-  example: 'NIFTY spot is 24,000, interest rate 7%, 30 days to expiry. Fair value ≈ 24,000 × (1 + 0.07 × 30/365) ≈ 24,138. Suppose the lot size is 75: one lot is worth about ₹18 lakh, and margin might be about ₹2–2.5 lakh. If you buy at 24,140 and the future rises to 24,340, you gain 200 × 75 = ₹15,000; if it falls 200 points you lose ₹15,000. (Lot sizes and margins change; check the exchange.)',
+  example: 'NIFTY spot is 24,000, interest rate 7%, 30 days to expiry. Fair value ≈ 24,000 × (1 + 0.07 × 30/365) ≈ 24,138. Suppose the lot size is 75: one lot is worth about ₹18 lakh, and margin might be about ₹2–2.5 lakh. If you buy at 24,140 and the future rises to 24,340, you gain 200 × 75 = ₹15,000; if it falls 200 points you lose ₹15,000. (Lot sizes and margins change — NSE cut NIFTY’s lot from 75 to 65 from late December 2025 — so check the exchange.)',
   tags: ['futures', 'derivatives', 'leverage'],
   related: ['derivatives-and-f-and-o', 'margin-and-leverage', 'options-basics', 'put-call-parity'],
   sources: [
-    { t: 'Futures contract — Wikipedia', u: 'https://en.wikipedia.org/wiki/Futures_contract', k: 'wiki' },
-    { t: 'NSE — official website', u: 'https://www.nseindia.com/', k: 'official' }
+    { t: 'Futures contract — Wikipedia', u: 'https://en.wikipedia.org/wiki/Futures_contract', k: 'wiki', unverified: true },
+    { t: 'NSE — official website', u: 'https://www.nseindia.com/', k: 'official', unverified: true }
   ]
 },
 {
   id: 'options-basics',
+  confidence: 'medium', checked: '2026-12',
   title: 'Options basics: calls, puts, strike, premium, expiry, lot size',
   category: 'derivatives',
   summary: 'An option gives the buyer the right, but not the obligation, to buy (call) or sell (put) an asset at a fixed price (strike) until expiry. The buyer pays a premium; the seller collects it and takes on the obligation.',
@@ -54,16 +58,17 @@ window.SITE.concepts.push(
     'An option premium has two parts: **intrinsic value** (how much it is worth if exercised now) and **time value** (the extra for the chance of moving further in your favour before expiry). Time value decays to zero at expiry — which is why most out-of-the-money options bought by retail traders expire worthless.'
   ],
   formula: 'Call intrinsic value = max(S − K, 0);  Put intrinsic value = max(K − S, 0);  Premium = intrinsic value + time value',
-  example: 'NIFTY is at 24,000. You buy one 24,000 call at ₹150 with a lot size of 75, paying ₹11,250. At expiry: if NIFTY is 24,400, the call is worth 400, so profit = (400 − 150) × 75 = ₹18,750. If NIFTY is 24,100, it is worth 100 → loss of ₹3,750. If NIFTY is below 24,000, it expires worthless → loss of ₹11,250. Break-even is 24,150.',
+  example: 'NIFTY is at 24,000. You buy one 24,000 call at ₹150 with a lot size of 75, paying ₹11,250. At expiry: if NIFTY is 24,400, the call is worth 400, so profit = (400 − 150) × 75 = ₹18,750. If NIFTY is 24,100, it is worth 100 → loss of ₹3,750. If NIFTY is below 24,000, it expires worthless → loss of ₹11,250. Break-even is 24,150. (Lot size 75 is illustrative; NSE has since revised NIFTY’s lot size, so check the current one.)',
   tags: ['options', 'derivatives', 'beginner'],
   related: ['option-payoff-diagrams', 'option-moneyness', 'black-scholes-intuition', 'futures-contracts'],
   sources: [
-    { t: 'Option (finance) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Option_(finance)', k: 'wiki' },
-    { t: 'Options Industry Council — options education', u: 'https://www.optionseducation.org/', k: 'course' }
+    { t: 'Option (finance) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Option_(finance)', k: 'wiki', unverified: true },
+    { t: 'Options Industry Council — options education', u: 'https://www.optionseducation.org/', k: 'course', unverified: true }
   ]
 },
 {
   id: 'option-payoff-diagrams',
+  checked: '2026-12',
   title: 'Option payoff diagrams',
   category: 'derivatives',
   summary: 'A payoff diagram plots profit or loss at expiry against the underlying price. It shows at a glance an option’s maximum loss, maximum profit and break-even point.',
@@ -75,17 +80,18 @@ window.SITE.concepts.push(
     'Remember that payoff diagrams show the value **at expiry**. Before expiry, option prices also include time value and depend on volatility, so your live P&L curve is smoother and lies between today’s position and the expiry “hockey stick”.'
   ],
   formula: 'Long call P&L = max(S − K, 0) − premium;  Long put P&L = max(K − S, 0) − premium;  Short positions = negative of these',
-  example: 'You buy a 24,000 put for ₹120 (lot 75). At expiry NIFTY is 23,700: put value 300, profit (300 − 120) × 75 = ₹13,500. At 23,880: value 120, P&L zero (break-even). At 24,000 or above: loss ₹9,000. The seller of the same put has exactly the opposite outcomes.',
+  example: 'You buy a 24,000 put for ₹120 (lot 75). At expiry NIFTY is 23,700: put value 300, profit (300 − 120) × 75 = ₹13,500. At 23,880: value 120, P&L zero (break-even). At 24,000 or above: loss ₹9,000. The seller of the same put has exactly the opposite outcomes. (Lot size 75 is illustrative; NSE has since revised NIFTY’s lot size, so check the current one.)',
   viz: 'option-payoff',
   tags: ['options', 'payoff'],
   related: ['options-basics', 'covered-call-and-protective-put', 'straddles-and-strangles', 'option-spreads-and-iron-condor'],
   sources: [
-    { t: 'Option (finance) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Option_(finance)', k: 'wiki' },
+    { t: 'Option (finance) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Option_(finance)', k: 'wiki', unverified: true },
     { t: 'Zerodha Varsity — Option Theory for Professional Trading', u: 'https://zerodha.com/varsity/module/option-theory/', k: 'course' }
   ]
 },
 {
   id: 'option-moneyness',
+  confidence: 'medium', checked: '2026-12',
   title: 'Moneyness: ITM, ATM and OTM',
   category: 'derivatives',
   summary: 'Moneyness describes where the strike is relative to the current price: in the money (has intrinsic value), at the money (strike ≈ price) or out of the money (no intrinsic value).',
@@ -100,11 +106,12 @@ window.SITE.concepts.push(
   tags: ['options', 'moneyness'],
   related: ['options-basics', 'option-delta', 'option-theta'],
   sources: [
-    { t: 'Moneyness — Wikipedia', u: 'https://en.wikipedia.org/wiki/Moneyness', k: 'wiki' }
+    { t: 'Moneyness — Wikipedia', u: 'https://en.wikipedia.org/wiki/Moneyness', k: 'wiki', unverified: true }
   ]
 },
 {
   id: 'black-scholes-intuition',
+  checked: '2026-12',
   title: 'Black–Scholes: the intuition behind option prices',
   category: 'derivatives',
   summary: 'The Black–Scholes model (1973) prices a European option from five inputs: underlying price, strike, time to expiry, interest rate and volatility. Its big insight is that an option can be replicated by continuously hedging with the underlying.',
@@ -121,11 +128,12 @@ window.SITE.concepts.push(
   related: ['implied-volatility-and-india-vix', 'option-delta', 'option-vega', 'put-call-parity'],
   sources: [
     { t: 'Black–Scholes model — Wikipedia', u: 'https://en.wikipedia.org/wiki/Black%E2%80%93Scholes_model', k: 'wiki' },
-    { t: 'Black-Scholes Model — Investopedia', u: 'https://www.investopedia.com/terms/b/blackscholes.asp', k: 'reference' }
+    { t: 'Black-Scholes Model — Investopedia', u: 'https://www.investopedia.com/terms/b/blackscholes.asp', k: 'reference', unverified: true }
   ]
 },
 {
   id: 'option-delta',
+  checked: '2026-12',
   title: 'Delta: how much an option moves with the underlying',
   category: 'greeks',
   summary: 'Delta estimates how much an option’s price changes for a ₹1 (or 1-point) move in the underlying. Call deltas range from 0 to 1, put deltas from −1 to 0.',
@@ -137,17 +145,18 @@ window.SITE.concepts.push(
     'Delta is not constant: it changes as the price, time and volatility change. The rate at which delta changes with price is **gamma**.'
   ],
   formula: 'Δ ≈ change in option price ÷ change in underlying price;  Black–Scholes: Δ(call) = N(d₁), Δ(put) = N(d₁) − 1',
-  example: 'You hold one lot (75) of a NIFTY 24,000 call priced at ₹150 with delta 0.5. NIFTY rises 100 points: the premium rises by roughly 0.5 × 100 = 50 points, to about ₹200, a gain of about 50 × 75 = ₹3,750. Your position behaves like being long about 0.5 × 75 = 37.5 units of NIFTY.',
+  example: 'You hold one lot (75) of a NIFTY 24,000 call priced at ₹150 with delta 0.5. NIFTY rises 100 points: the premium rises by roughly 0.5 × 100 = 50 points, to about ₹200, a gain of about 50 × 75 = ₹3,750. Your position behaves like being long about 0.5 × 75 = 37.5 units of NIFTY. (Lot size 75 is illustrative; NSE has since revised NIFTY’s lot size, so check the current one.)',
   viz: 'greeks-curves',
   tags: ['greeks', 'options'],
   related: ['option-gamma', 'option-theta', 'option-vega', 'option-moneyness'],
   sources: [
     { t: 'Greeks (finance) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Greeks_(finance)', k: 'wiki' },
-    { t: 'Delta — Investopedia', u: 'https://www.investopedia.com/terms/d/delta.asp', k: 'reference' }
+    { t: 'Delta — Investopedia', u: 'https://www.investopedia.com/terms/d/delta.asp', k: 'reference', unverified: true }
   ]
 },
 {
   id: 'option-gamma',
+  checked: '2026-12',
   title: 'Gamma: how fast delta changes',
   category: 'greeks',
   summary: 'Gamma measures how much delta changes for a 1-point move in the underlying. It is highest for at-the-money options close to expiry, which is why expiry-day option prices can explode or collapse.',
@@ -164,11 +173,12 @@ window.SITE.concepts.push(
   related: ['option-delta', 'option-theta', 'straddles-and-strangles'],
   sources: [
     { t: 'Greeks (finance) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Greeks_(finance)', k: 'wiki' },
-    { t: 'Gamma — Investopedia', u: 'https://www.investopedia.com/terms/g/gamma.asp', k: 'reference' }
+    { t: 'Gamma — Investopedia', u: 'https://www.investopedia.com/terms/g/gamma.asp', k: 'reference', unverified: true }
   ]
 },
 {
   id: 'option-theta',
+  checked: '2026-12',
   title: 'Theta: time decay',
   category: 'greeks',
   summary: 'Theta is how much an option’s price falls each day just because time passes, all else equal. It hurts option buyers and helps option sellers, and it speeds up as expiry nears.',
@@ -179,17 +189,18 @@ window.SITE.concepts.push(
     'Theta and gamma are two sides of one coin: long options have positive gamma and negative theta (you pay rent for the chance of big moves); short options have the reverse.'
   ],
   formula: 'Θ ≈ change in option price per day, all else constant (usually negative for long options)',
-  example: 'A NIFTY ATM call priced ₹150 has theta −12 with 10 days to expiry. If NIFTY and volatility stay unchanged for 5 days, the premium falls to roughly ₹85–95, not ₹90 exactly, because decay speeds up each day. For a lot of 75, that is a loss of about ₹4,000–5,000 without the market moving at all.',
+  example: 'A NIFTY ATM call priced ₹150 has theta −12 with 10 days to expiry. If NIFTY and volatility stay unchanged for 5 days, the premium falls to roughly ₹85–95, not ₹90 exactly, because decay speeds up each day. For a lot of 75, that is a loss of about ₹4,000–5,000 without the market moving at all. (Lot size 75 is illustrative; NSE has since revised NIFTY’s lot size, so check the current one.)',
   viz: 'greeks-curves',
   tags: ['greeks', 'options', 'time-decay'],
   related: ['option-gamma', 'option-vega', 'options-basics'],
   sources: [
     { t: 'Greeks (finance) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Greeks_(finance)', k: 'wiki' },
-    { t: 'Theta — Investopedia', u: 'https://www.investopedia.com/terms/t/theta.asp', k: 'reference' }
+    { t: 'Theta — Investopedia', u: 'https://www.investopedia.com/terms/t/theta.asp', k: 'reference', unverified: true }
   ]
 },
 {
   id: 'option-vega',
+  checked: '2026-12',
   title: 'Vega: sensitivity to volatility',
   category: 'greeks',
   summary: 'Vega is how much an option’s price changes for a 1 percentage-point change in implied volatility. Long options gain when volatility rises; short options gain when it falls.',
@@ -206,11 +217,12 @@ window.SITE.concepts.push(
   related: ['implied-volatility-and-india-vix', 'option-theta', 'straddles-and-strangles'],
   sources: [
     { t: 'Greeks (finance) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Greeks_(finance)', k: 'wiki' },
-    { t: 'Vega — Investopedia', u: 'https://www.investopedia.com/terms/v/vega.asp', k: 'reference' }
+    { t: 'Vega — Investopedia', u: 'https://www.investopedia.com/terms/v/vega.asp', k: 'reference', unverified: true }
   ]
 },
 {
   id: 'option-rho',
+  checked: '2026-12',
   title: 'Rho: sensitivity to interest rates',
   category: 'greeks',
   summary: 'Rho is how much an option’s price changes for a 1 percentage-point change in interest rates. For short-dated index options it is usually tiny; it matters more for long-dated options.',
@@ -225,11 +237,12 @@ window.SITE.concepts.push(
   related: ['option-delta', 'bonds-and-yields', 'put-call-parity'],
   sources: [
     { t: 'Greeks (finance) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Greeks_(finance)', k: 'wiki' },
-    { t: 'Rho — Investopedia', u: 'https://www.investopedia.com/terms/r/rho.asp', k: 'reference' }
+    { t: 'Rho — Investopedia', u: 'https://www.investopedia.com/terms/r/rho.asp', k: 'reference', unverified: true }
   ]
 },
 {
   id: 'implied-volatility-and-india-vix',
+  checked: '2026-12',
   title: 'Implied volatility and India VIX',
   category: 'derivatives',
   summary: 'Implied volatility (IV) is the volatility that, plugged into an option-pricing model, gives the option’s market price — the market’s forecast of future price swings. India VIX turns NIFTY option prices into a single “fear gauge”.',
@@ -246,12 +259,14 @@ window.SITE.concepts.push(
   tags: ['volatility', 'options', 'india-vix'],
   related: ['option-vega', 'black-scholes-intuition', 'straddles-and-strangles'],
   sources: [
-    { t: 'Implied volatility — Wikipedia', u: 'https://en.wikipedia.org/wiki/Implied_volatility', k: 'wiki' },
-    { t: 'VIX — Wikipedia', u: 'https://en.wikipedia.org/wiki/VIX', k: 'wiki' }
+    { t: 'Implied volatility — Wikipedia', u: 'https://en.wikipedia.org/wiki/Implied_volatility', k: 'wiki', unverified: true },
+    { t: 'VIX — Wikipedia', u: 'https://en.wikipedia.org/wiki/VIX', k: 'wiki', unverified: true },
+    { t: 'NSE — India VIX index', u: 'https://nseindia.com/products/content/equities/indices/india_vix.htm', k: 'official' }
   ]
 },
 {
   id: 'put-call-parity',
+  checked: '2026-12',
   title: 'Put–call parity',
   category: 'derivatives',
   summary: 'Put–call parity is a no-arbitrage relationship linking the prices of a European call and put with the same strike and expiry to the price of the underlying and the interest rate.',
@@ -267,11 +282,12 @@ window.SITE.concepts.push(
   related: ['black-scholes-intuition', 'futures-contracts', 'option-rho'],
   sources: [
     { t: 'Put–call parity — Wikipedia', u: 'https://en.wikipedia.org/wiki/Put%E2%80%93call_parity', k: 'wiki' },
-    { t: 'Put-Call Parity — Investopedia', u: 'https://www.investopedia.com/terms/p/putcallparity.asp', k: 'reference' }
+    { t: 'Put-Call Parity — Investopedia', u: 'https://www.investopedia.com/terms/p/putcallparity.asp', k: 'reference', unverified: true }
   ]
 },
 {
   id: 'open-interest-and-pcr',
+  confidence: 'medium', checked: '2026-12',
   title: 'Open interest and the put–call ratio (PCR)',
   category: 'derivatives',
   summary: 'Open interest is the number of derivative contracts still open (not yet closed or expired). The put–call ratio compares put open interest with call open interest and is watched as a sentiment indicator.',
@@ -286,12 +302,13 @@ window.SITE.concepts.push(
   tags: ['open-interest', 'sentiment', 'options'],
   related: ['options-basics', 'futures-contracts', 'implied-volatility-and-india-vix'],
   sources: [
-    { t: 'Open interest — Wikipedia', u: 'https://en.wikipedia.org/wiki/Open_interest', k: 'wiki' },
-    { t: 'Open Interest — Investopedia', u: 'https://www.investopedia.com/terms/o/openinterest.asp', k: 'reference' }
+    { t: 'Open interest — Wikipedia', u: 'https://en.wikipedia.org/wiki/Open_interest', k: 'wiki', unverified: true },
+    { t: 'Open Interest — Investopedia', u: 'https://www.investopedia.com/terms/o/openinterest.asp', k: 'reference', unverified: true }
   ]
 },
 {
   id: 'covered-call-and-protective-put',
+  confidence: 'medium', checked: '2026-12',
   title: 'Covered calls and protective puts',
   category: 'derivatives',
   summary: 'A covered call sells a call against shares you own to earn premium, capping your upside. A protective put buys a put on shares you own, like insurance, limiting your downside.',
@@ -306,12 +323,13 @@ window.SITE.concepts.push(
   tags: ['strategies', 'options', 'hedging'],
   related: ['option-payoff-diagrams', 'option-spreads-and-iron-condor', 'options-basics'],
   sources: [
-    { t: 'Covered call — Wikipedia', u: 'https://en.wikipedia.org/wiki/Covered_call', k: 'wiki' },
-    { t: 'Protective put — Wikipedia', u: 'https://en.wikipedia.org/wiki/Protective_put', k: 'wiki' }
+    { t: 'Covered call — Wikipedia', u: 'https://en.wikipedia.org/wiki/Covered_call', k: 'wiki', unverified: true },
+    { t: 'Protective put — Wikipedia', u: 'https://en.wikipedia.org/wiki/Protective_put', k: 'wiki', unverified: true }
   ]
 },
 {
   id: 'straddles-and-strangles',
+  checked: '2026-12',
   title: 'Straddles and strangles',
   category: 'derivatives',
   summary: 'A long straddle buys a call and a put at the same strike; a long strangle buys an OTM call and an OTM put. Both profit from a big move in either direction and lose if the market stays still.',
@@ -322,17 +340,19 @@ window.SITE.concepts.push(
     '**Short** straddles and strangles reverse this: you collect premium and profit if the market stays in a range, but face large, theoretically unlimited losses on a big move. Many retail losses come from selling strangles without hedges.'
   ],
   formula: 'Long straddle break-evens = strike ± (call premium + put premium);  Long strangle break-evens = call strike + total premium and put strike − total premium',
-  example: 'NIFTY at 24,000. Straddle: buy the 24,000 call at ₹200 and the 24,000 put at ₹180 = 380 points. Break-evens are 23,620 and 24,380; at 24,000 at expiry you lose 380 × 75 = ₹28,500. Strangle: buy the 24,300 call at ₹80 and the 23,700 put at ₹70 = 150 points; break-evens are 23,550 and 24,450.',
+  example: 'NIFTY at 24,000. Straddle: buy the 24,000 call at ₹200 and the 24,000 put at ₹180 = 380 points. Break-evens are 23,620 and 24,380; at 24,000 at expiry you lose 380 × 75 = ₹28,500. Strangle: buy the 24,300 call at ₹80 and the 23,700 put at ₹70 = 150 points; break-evens are 23,550 and 24,450. (Lot size 75 is illustrative; NSE has since revised NIFTY’s lot size, so check the current one.)',
   viz: 'option-payoff',
   tags: ['strategies', 'options', 'volatility'],
   related: ['option-vega', 'option-gamma', 'option-spreads-and-iron-condor', 'implied-volatility-and-india-vix'],
   sources: [
-    { t: 'Straddle — Wikipedia', u: 'https://en.wikipedia.org/wiki/Straddle', k: 'wiki' },
-    { t: 'Strangle (options) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Strangle_(options)', k: 'wiki' }
+    { t: 'Straddle — Wikipedia', u: 'https://en.wikipedia.org/wiki/Straddle', k: 'wiki', unverified: true },
+    { t: 'Strangle (options) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Strangle_(options)', k: 'wiki', unverified: true },
+    { t: 'Zerodha Varsity — Option Strategies', u: 'https://zerodha.com/varsity/module/option-strategies', k: 'course' }
   ]
 },
 {
   id: 'option-spreads-and-iron-condor',
+  checked: '2026-12',
   title: 'Spreads and the iron condor',
   category: 'derivatives',
   summary: 'A spread buys one option and sells another to limit both risk and reward. An iron condor combines a bull put spread and a bear call spread to profit if the market stays within a range.',
@@ -343,17 +363,19 @@ window.SITE.concepts.push(
     'Iron condors are short-vega, range-bound strategies. They win often but lose more when they lose, so position sizing and exits matter. Calendar spreads (different expiries) and butterflies are related structures.'
   ],
   formula: 'Bull call spread: max profit = strike difference − net debit; max loss = net debit.  Iron condor: max profit = net credit; max loss = wing width − net credit',
-  example: 'Bull call spread: buy 24,000 call at ₹200, sell 24,200 call at ₹110 → net debit 90. Max profit 200 − 90 = 110 points (₹8,250 for lot 75); max loss 90 points (₹6,750); break-even 24,090. Iron condor: sell 23,700 put ₹60, buy 23,500 put ₹30, sell 24,300 call ₹55, buy 24,500 call ₹25 → credit 60 points. Profit zone 23,640–24,360; max loss 200 − 60 = 140 points (₹10,500).',
+  example: 'Bull call spread: buy 24,000 call at ₹200, sell 24,200 call at ₹110 → net debit 90. Max profit 200 − 90 = 110 points (₹8,250 for lot 75); max loss 90 points (₹6,750); break-even 24,090. Iron condor: sell 23,700 put ₹60, buy 23,500 put ₹30, sell 24,300 call ₹55, buy 24,500 call ₹25 → credit 60 points. Profit zone 23,640–24,360; max loss 200 − 60 = 140 points (₹10,500). (Lot size 75 is illustrative; NSE has since revised NIFTY’s lot size, so check the current one.)',
   viz: 'option-payoff',
   tags: ['strategies', 'options', 'spreads'],
   related: ['straddles-and-strangles', 'covered-call-and-protective-put', 'option-payoff-diagrams', 'span-exposure-and-peak-margin'],
   sources: [
-    { t: 'Iron condor — Wikipedia', u: 'https://en.wikipedia.org/wiki/Iron_condor', k: 'wiki' },
-    { t: 'Vertical spread — Wikipedia', u: 'https://en.wikipedia.org/wiki/Vertical_spread', k: 'wiki' }
+    { t: 'Iron condor — Wikipedia', u: 'https://en.wikipedia.org/wiki/Iron_condor', k: 'wiki', unverified: true },
+    { t: 'Vertical spread — Wikipedia', u: 'https://en.wikipedia.org/wiki/Vertical_spread', k: 'wiki', unverified: true },
+    { t: 'Zerodha Varsity — Option Strategies', u: 'https://zerodha.com/varsity/module/option-strategies', k: 'course' }
   ]
 },
 {
   id: 'margin-and-leverage',
+  confidence: 'medium', checked: '2026-12',
   title: 'Margin and leverage',
   category: 'risk',
   summary: 'Margin is the money you must deposit to take a position larger than your cash; leverage is the ratio of position size to that margin. Leverage magnifies gains and losses equally.',
@@ -361,7 +383,7 @@ window.SITE.concepts.push(
     'With **leverage**, you control a large position with a small deposit. If ₹1 lakh of margin controls a ₹5 lakh position, leverage is 5×: a 4% move in the position becomes a 20% gain or loss on your capital.',
     'Sources of leverage in India include **futures** and **short options** (where you post margin rather than the full value), **intraday (MIS)** positions in equity, and the **Margin Trading Facility (MTF)**, where a broker lends you part of the purchase price for delivery trades and charges interest.',
     'If losses eat into your margin, you get a **margin call**: add funds or the broker will **square off** (close) your position, often at the worst moment. Losses can exceed your deposit in a gap move, leaving you owing money to the broker.',
-    'SEBI’s **peak margin** rules (fully in force from 2021) limit intraday leverage in equity to about 5× (20% margin) for most stocks, and require upfront margin for F&O. Rules on client collateral also require brokers to keep client funds and securities separate.',
+    'SEBI’s **peak margin** rules (fully in force from September 2021) require upfront collection of margin, which in practice caps intraday leverage in equity at roughly 5× (about 20% margin) for most liquid stocks; the exact figure varies by stock and broker. Rules on client collateral also require brokers to keep client funds and securities separate.',
     'Leverage does not change the odds of being right — it only changes how much each outcome matters. A strategy that survives at 1× can be wiped out at 10×.'
   ],
   formula: 'Leverage = position value ÷ margin;  % return on margin ≈ % move in underlying × leverage',
@@ -370,12 +392,14 @@ window.SITE.concepts.push(
   tags: ['margin', 'leverage', 'risk'],
   related: ['span-exposure-and-peak-margin', 'futures-contracts', 'position-sizing', 'risk-of-ruin-and-expectancy'],
   sources: [
-    { t: 'Margin (finance) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Margin_(finance)', k: 'wiki' },
-    { t: 'Leverage (finance) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Leverage_(finance)', k: 'wiki' }
+    { t: 'Margin (finance) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Margin_(finance)', k: 'wiki', unverified: true },
+    { t: 'Leverage (finance) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Leverage_(finance)', k: 'wiki', unverified: true },
+    { t: 'Peak Margin Explained — Groww', u: 'https://groww.in/blog/peak-margin', k: 'reference' }
   ]
 },
 {
   id: 'span-exposure-and-peak-margin',
+  confidence: 'medium', checked: '2026-12',
   title: 'SPAN, exposure margin and peak margin',
   category: 'regulation',
   summary: 'For F&O, Indian clearing corporations charge SPAN margin (a worst-case one-day loss estimate) plus exposure margin (an extra buffer). Peak-margin rules require this margin to be available at all times during the day, not just at the close.',
@@ -383,7 +407,7 @@ window.SITE.concepts.push(
     '**SPAN** (Standard Portfolio Analysis of Risk), a system developed by the Chicago Mercantile Exchange, estimates the largest likely one-day loss on a portfolio by testing it against a set of scenarios — the underlying moving up or down by various amounts, combined with volatility rising or falling. The worst scenario sets the **SPAN margin**. Because it looks at the whole portfolio, hedged positions (like spreads) need less margin than naked ones.',
     '**Exposure margin** is an additional percentage of the contract value charged on top of SPAN to cover risks the scenarios may miss. SPAN + exposure = **initial margin**, which must be paid upfront before you take a position.',
     'Positions are also subject to daily **mark-to-market** settlement. Extra margins can be levied in volatile periods, and options buyers pay the full premium upfront.',
-    'Before 2020, brokers often collected margin only at the end of the day, allowing very high intraday leverage. SEBI’s **peak margin** framework (phased in from December 2020 to September 2021) requires brokers to collect the required margin based on the highest requirement during the day, measured by the clearing corporation taking several random snapshots. Shortfalls attract penalties.',
+    'Before 2020, brokers often collected margin only at the end of the day, allowing very high intraday leverage. SEBI’s **peak margin** framework (phased in from December 2020 to September 2021) requires brokers to collect the required margin based on the highest requirement during the day, measured by the clearing corporation taking at least four random snapshots. Shortfalls attract penalties.',
     'Practical point: hedging first (buying the protective leg before selling) can reduce your margin, and brokers’ margin calculators show the requirement before you trade.'
   ],
   formula: 'Initial margin = SPAN margin + exposure margin',
@@ -392,8 +416,9 @@ window.SITE.concepts.push(
   tags: ['margin', 'regulation', 'f-and-o'],
   related: ['margin-and-leverage', 'futures-contracts', 'option-spreads-and-iron-condor', 'derivatives-and-f-and-o'],
   sources: [
-    { t: 'Margin (finance) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Margin_(finance)', k: 'wiki' },
-    { t: 'NSE — official website', u: 'https://www.nseindia.com/', k: 'official' }
+    { t: 'Margin (finance) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Margin_(finance)', k: 'wiki', unverified: true },
+    { t: 'NSE — official website', u: 'https://www.nseindia.com/', k: 'official', unverified: true },
+    { t: 'CME SPAN — Wikipedia', u: 'https://en.wikipedia.org/wiki/CME_SPAN', k: 'wiki' }
   ]
 }
 );

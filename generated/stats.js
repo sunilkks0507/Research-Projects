@@ -3,9 +3,9 @@ window.SITE_STATS = {
  "markets": {
   "entries": 403,
   "scored": 255,
-  "checked": 73,
-  "medium": 87,
-  "pending": 95,
+  "checked": 85,
+  "medium": 94,
+  "pending": 76,
   "logs": 8,
   "byCollection": {
    "cases": {
@@ -19,9 +19,9 @@ window.SITE_STATS = {
    "concepts": {
     "label": "Concepts",
     "entries": 52,
-    "checked": 0,
-    "medium": 0,
-    "pending": 52,
+    "checked": 12,
+    "medium": 7,
+    "pending": 33,
     "scored": true
    },
    "glossary": {
@@ -65,7 +65,7 @@ window.SITE_STATS = {
     "scored": true
    }
   },
-  "pct": 62.7
+  "pct": 70.2
  },
  "explore": {
   "entries": 111,
@@ -183,10 +183,10 @@ window.SITE_STATS = {
  "career": {
   "entries": 275,
   "scored": 275,
-  "checked": 0,
-  "medium": 0,
-  "pending": 275,
-  "logs": 0,
+  "checked": 10,
+  "medium": 6,
+  "pending": 259,
+  "logs": 1,
   "byCollection": {
    "checklists": {
     "label": "Checklists",
@@ -223,12 +223,12 @@ window.SITE_STATS = {
    "sysdesign": {
     "label": "System design",
     "entries": 30,
-    "checked": 0,
-    "medium": 0,
-    "pending": 30,
+    "checked": 10,
+    "medium": 6,
+    "pending": 14,
     "scored": true
    }
   },
-  "pct": 0
+  "pct": 5.8
  }
 };

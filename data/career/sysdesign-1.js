@@ -15,13 +15,15 @@ window.SITE.sysdesign.push(
     'Common expectations by level in Indian product companies: SDE-1 candidates may only get a low-level design (LLD) round — class diagrams for a parking lot or Splitwise. SDE-2 and above usually get at least one HLD round; senior and staff candidates are expected to drive the conversation, bring up operational concerns (deployments, monitoring, cost) and discuss alternatives without prompting.',
     'Practise by designing out loud with a timer, on a whiteboard or a simple drawing tool, and recording yourself. Use the case studies in this primer and compare your design with the trade-offs listed there.'
   ],
-  example: 'Prompt: “Design a URL shortener.” Minute 0–5: confirm 100 million new links/month, 10:1 read:write, links never expire, custom aliases optional. Minute 5–8: 100M ÷ 30 days ÷ 86,400 s ≈ 40 writes/s, ≈ 400 reads/s average, maybe 4,000/s at peak; 100M × 500 bytes ≈ 50 GB/year. Minute 8–18: API (POST /links, GET /{code}), key generation, key-value store, cache, CDN. Minute 18–38: deep dive on unique short codes and cache hit rates. Minute 38–45: hot links, abuse, analytics pipeline, monitoring.',
+  example: 'Prompt: “Design a URL shortener.” Minute 0–5: confirm 100 million new links/month, 10:1 read:write, links never expire, custom aliases optional. Minute 5–8: 100M ÷ 30 days ÷ 86,400 s ≈ 40 writes/s, ≈ 400 reads/s average, maybe 4,000/s at peak; 100M × 500 bytes ≈ 50 GB/month, so roughly 600 GB/year. Minute 8–18: API (POST /links, GET /{code}), key generation, key-value store, cache, CDN. Minute 18–38: deep dive on unique short codes and cache hit rates. Minute 38–45: hot links, abuse, analytics pipeline, monitoring.',
   tags: ['interview', 'framework', 'hld'],
   related: ['sd-estimation', 'sd-url-shortener', 'checklist-system-design-round'],
   sources: [
     { t: 'The System Design Primer (GitHub)', u: 'https://github.com/donnemartin/system-design-primer', k: 'reference' },
-    { t: 'Systems design — Wikipedia', u: 'https://en.wikipedia.org/wiki/Systems_design', k: 'wiki' }
-  ]
+    { t: 'Systems design — Wikipedia', u: 'https://en.wikipedia.org/wiki/Systems_design', unverified: true, k: 'wiki' }
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 },
 {
   id: 'sd-estimation',
@@ -41,9 +43,10 @@ window.SITE.sysdesign.push(
   tags: ['estimation', 'capacity-planning', 'interview'],
   related: ['sd-interview-framework', 'sd-latency-numbers', 'sd-big-o-at-scale'],
   sources: [
-    { t: 'Back-of-the-envelope calculation — Wikipedia', u: 'https://en.wikipedia.org/wiki/Back-of-the-envelope_calculation', k: 'wiki' },
+    { t: 'Back-of-the-envelope calculation — Wikipedia', u: 'https://en.wikipedia.org/wiki/Back-of-the-envelope_calculation', unverified: true, k: 'wiki' },
     { t: 'High availability (nines table) — Wikipedia', u: 'https://en.wikipedia.org/wiki/High_availability', k: 'wiki' }
-  ]
+  ],
+  checked: '2026-12'
 },
 {
   id: 'sd-latency-numbers',
@@ -65,7 +68,9 @@ window.SITE.sysdesign.push(
   sources: [
     { t: 'Latency numbers every programmer should know (gist)', u: 'https://gist.github.com/jboner/2841832', k: 'reference' },
     { t: 'Teach Yourself Programming in Ten Years — Peter Norvig', u: 'https://norvig.com/21-days.html', k: 'blog' }
-  ]
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 },
 {
   id: 'sd-big-o-at-scale',
@@ -85,9 +90,11 @@ window.SITE.sysdesign.push(
   tags: ['big-o', 'algorithms', 'complexity'],
   related: ['sd-estimation', 'sd-sql-vs-nosql'],
   sources: [
-    { t: 'Big O notation — Wikipedia', u: 'https://en.wikipedia.org/wiki/Big_O_notation', k: 'wiki' },
-    { t: 'Time complexity — Wikipedia', u: 'https://en.wikipedia.org/wiki/Time_complexity', k: 'wiki' }
-  ]
+    { t: 'Big O notation — Wikipedia', u: 'https://en.wikipedia.org/wiki/Big_O_notation', unverified: true, k: 'wiki' },
+    { t: 'Time complexity — Wikipedia', u: 'https://en.wikipedia.org/wiki/Time_complexity', unverified: true, k: 'wiki' }
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 },
 {
   id: 'sd-scaling',
@@ -107,9 +114,10 @@ window.SITE.sysdesign.push(
   tags: ['scalability', 'stateless', 'autoscaling'],
   related: ['sd-load-balancers', 'sd-replication', 'sd-sharding'],
   sources: [
-    { t: 'Scalability — Wikipedia', u: 'https://en.wikipedia.org/wiki/Scalability', k: 'wiki' },
+    { t: 'Scalability — Wikipedia', u: 'https://en.wikipedia.org/wiki/Scalability', unverified: true, k: 'wiki' },
     { t: 'The Twelve-Factor App: Processes', u: 'https://12factor.net/processes', k: 'reference' }
-  ]
+  ],
+  checked: '2026-12'
 },
 {
   id: 'sd-load-balancers',
@@ -131,9 +139,11 @@ window.SITE.sysdesign.push(
   tags: ['load-balancing', 'availability', 'networking'],
   related: ['sd-scaling', 'sd-consistent-hashing', 'sd-cdn'],
   sources: [
-    { t: 'Load balancing (computing) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Load_balancing_(computing)', k: 'wiki' },
-    { t: 'What is load balancing? — Cloudflare', u: 'https://www.cloudflare.com/learning/performance/what-is-load-balancing/', k: 'reference' }
-  ]
+    { t: 'Load balancing (computing) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Load_balancing_(computing)', unverified: true, k: 'wiki' },
+    { t: 'What is load balancing? — Cloudflare', u: 'https://www.cloudflare.com/learning/performance/what-is-load-balancing/', unverified: true, k: 'reference' }
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 },
 {
   id: 'sd-caching',
@@ -155,9 +165,11 @@ window.SITE.sysdesign.push(
   tags: ['caching', 'redis', 'performance'],
   related: ['sd-cdn', 'sd-distributed-cache', 'sd-latency-numbers'],
   sources: [
-    { t: 'Cache (computing) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cache_(computing)', k: 'wiki' },
-    { t: 'Redis documentation', u: 'https://redis.io/docs/latest/', k: 'docs' }
-  ]
+    { t: 'Cache (computing) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cache_(computing)', unverified: true, k: 'wiki' },
+    { t: 'Redis documentation', u: 'https://redis.io/docs/latest/', unverified: true, k: 'docs' }
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 },
 {
   id: 'sd-cdn',
@@ -179,10 +191,12 @@ window.SITE.sysdesign.push(
   tags: ['cdn', 'caching', 'latency'],
   related: ['sd-caching', 'sd-video-streaming', 'sd-latency-numbers'],
   sources: [
-    { t: 'Content delivery network — Wikipedia', u: 'https://en.wikipedia.org/wiki/Content_delivery_network', k: 'wiki' },
-    { t: 'What is a CDN? — Cloudflare', u: 'https://www.cloudflare.com/learning/cdn/what-is-a-cdn/', k: 'reference' },
-    { t: 'HTTP caching — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching', k: 'docs' }
-  ]
+    { t: 'Content delivery network — Wikipedia', u: 'https://en.wikipedia.org/wiki/Content_delivery_network', unverified: true, k: 'wiki' },
+    { t: 'What is a CDN? — Cloudflare', u: 'https://www.cloudflare.com/learning/cdn/what-is-a-cdn/', unverified: true, k: 'reference' },
+    { t: 'RFC 8246: HTTP Immutable Responses', u: 'https://www.rfc-editor.org/rfc/rfc8246', k: 'reference' },
+    { t: 'HTTP caching — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching', unverified: true, k: 'docs' }
+  ],
+  checked: '2026-12'
 },
 {
   id: 'sd-sql-vs-nosql',
@@ -203,10 +217,12 @@ window.SITE.sysdesign.push(
   tags: ['databases', 'sql', 'nosql'],
   related: ['sd-replication', 'sd-sharding', 'sd-cap-pacelc'],
   sources: [
-    { t: 'Relational database — Wikipedia', u: 'https://en.wikipedia.org/wiki/Relational_database', k: 'wiki' },
+    { t: 'Relational database — Wikipedia', u: 'https://en.wikipedia.org/wiki/Relational_database', unverified: true, k: 'wiki' },
     { t: 'NoSQL — Wikipedia', u: 'https://en.wikipedia.org/wiki/NoSQL', k: 'wiki' },
-    { t: 'ACID — Wikipedia', u: 'https://en.wikipedia.org/wiki/ACID', k: 'wiki' }
-  ]
+    { t: 'Relational vs NoSQL data — Microsoft Learn', u: 'https://learn.microsoft.com/dotnet/architecture/cloud-native/relational-vs-nosql-data', k: 'docs' },
+    { t: 'ACID — Wikipedia', u: 'https://en.wikipedia.org/wiki/ACID', unverified: true, k: 'wiki' }
+  ],
+  checked: '2026-12'
 },
 {
   id: 'sd-replication',
@@ -227,10 +243,11 @@ window.SITE.sysdesign.push(
   tags: ['replication', 'availability', 'consensus'],
   related: ['sd-sharding', 'sd-cap-pacelc', 'sd-consistency-patterns'],
   sources: [
-    { t: 'Replication (computing) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Replication_(computing)', k: 'wiki' },
+    { t: 'Replication (computing) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Replication_(computing)', unverified: true, k: 'wiki' },
     { t: 'Raft consensus algorithm', u: 'https://raft.github.io/', k: 'reference' },
-    { t: 'PostgreSQL: High Availability, Load Balancing, and Replication', u: 'https://www.postgresql.org/docs/current/high-availability.html', k: 'docs' }
-  ]
+    { t: 'PostgreSQL: High Availability, Load Balancing, and Replication', u: 'https://www.postgresql.org/docs/current/high-availability.html', unverified: true, k: 'docs' }
+  ],
+  checked: '2026-12'
 },
 {
   id: 'sd-sharding',
@@ -253,9 +270,10 @@ window.SITE.sysdesign.push(
   related: ['sd-consistent-hashing', 'sd-replication', 'sd-sql-vs-nosql'],
   sources: [
     { t: 'Shard (database architecture) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Shard_(database_architecture)', k: 'wiki' },
-    { t: 'Partition (database) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Partition_(database)', k: 'wiki' },
+    { t: 'Partition (database) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Partition_(database)', unverified: true, k: 'wiki' },
     { t: 'Vitess', u: 'https://vitess.io/', k: 'docs' }
-  ]
+  ],
+  checked: '2026-12'
 },
 {
   id: 'sd-consistent-hashing',
@@ -278,9 +296,11 @@ window.SITE.sysdesign.push(
   tags: ['hashing', 'distributed-systems', 'partitioning'],
   related: ['sd-sharding', 'sd-distributed-cache', 'sd-load-balancers'],
   sources: [
+    { t: 'Consistent Hashing and Random Trees (Karger et al., STOC 1997)', u: 'https://cs.brown.edu/courses/csci2950-u/f09/papers/chash97stoc.pdf', k: 'paper' },
     { t: 'Consistent hashing — Wikipedia', u: 'https://en.wikipedia.org/wiki/Consistent_hashing', k: 'wiki' },
-    { t: 'Rendezvous hashing — Wikipedia', u: 'https://en.wikipedia.org/wiki/Rendezvous_hashing', k: 'wiki' }
-  ]
+    { t: 'Rendezvous hashing — Wikipedia', u: 'https://en.wikipedia.org/wiki/Rendezvous_hashing', unverified: true, k: 'wiki' }
+  ],
+  checked: '2026-12'
 },
 {
   id: 'sd-cap-pacelc',
@@ -303,7 +323,8 @@ window.SITE.sysdesign.push(
   sources: [
     { t: 'CAP theorem — Wikipedia', u: 'https://en.wikipedia.org/wiki/CAP_theorem', k: 'wiki' },
     { t: 'PACELC — Wikipedia', u: 'https://en.wikipedia.org/wiki/PACELC_theorem', k: 'wiki' }
-  ]
+  ],
+  checked: '2026-12'
 },
 {
   id: 'sd-message-queues',
@@ -324,10 +345,12 @@ window.SITE.sysdesign.push(
   tags: ['queues', 'kafka', 'async', 'event-driven'],
   related: ['sd-idempotency', 'sd-notification-service', 'sd-microservices-vs-monolith'],
   sources: [
-    { t: 'Message queue — Wikipedia', u: 'https://en.wikipedia.org/wiki/Message_queue', k: 'wiki' },
-    { t: 'Apache Kafka documentation', u: 'https://kafka.apache.org/documentation/', k: 'docs' },
-    { t: 'Publish–subscribe pattern — Wikipedia', u: 'https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern', k: 'wiki' }
-  ]
+    { t: 'Message queue — Wikipedia', u: 'https://en.wikipedia.org/wiki/Message_queue', unverified: true, k: 'wiki' },
+    { t: 'Apache Kafka documentation', u: 'https://kafka.apache.org/documentation/', unverified: true, k: 'docs' },
+    { t: 'Publish–subscribe pattern — Wikipedia', u: 'https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern', unverified: true, k: 'wiki' }
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 },
 {
   id: 'sd-rate-limiting',
@@ -349,10 +372,11 @@ window.SITE.sysdesign.push(
   tags: ['rate-limiting', 'token-bucket', 'api'],
   related: ['sd-rate-limiter-design', 'sd-api-design', 'sd-big-o-at-scale'],
   sources: [
-    { t: 'Rate limiting — Wikipedia', u: 'https://en.wikipedia.org/wiki/Rate_limiting', k: 'wiki' },
-    { t: 'Token bucket — Wikipedia', u: 'https://en.wikipedia.org/wiki/Token_bucket', k: 'wiki' },
+    { t: 'Rate limiting — Wikipedia', u: 'https://en.wikipedia.org/wiki/Rate_limiting', unverified: true, k: 'wiki' },
+    { t: 'Token bucket — Wikipedia', u: 'https://en.wikipedia.org/wiki/Token_bucket', unverified: true, k: 'wiki' },
     { t: 'RFC 6585: Additional HTTP Status Codes (429)', u: 'https://www.rfc-editor.org/rfc/rfc6585', k: 'reference' }
-  ]
+  ],
+  checked: '2026-12'
 },
 {
   id: 'sd-api-design',
@@ -374,9 +398,10 @@ window.SITE.sysdesign.push(
   tags: ['api', 'rest', 'grpc', 'graphql'],
   related: ['sd-idempotency', 'sd-rate-limiting', 'sd-microservices-vs-monolith'],
   sources: [
-    { t: 'REST — Wikipedia', u: 'https://en.wikipedia.org/wiki/REST', k: 'wiki' },
+    { t: 'REST — Wikipedia', u: 'https://en.wikipedia.org/wiki/REST', unverified: true, k: 'wiki' },
     { t: 'Introduction to gRPC', u: 'https://grpc.io/docs/what-is-grpc/introduction/', k: 'docs' },
     { t: 'Learn GraphQL', u: 'https://graphql.org/learn/', k: 'docs' }
-  ]
+  ],
+  checked: '2026-12'
 }
 );

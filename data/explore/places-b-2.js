@@ -9,9 +9,9 @@ window.SITE.places.push({
   distanceKm: 140, driveTime: '3h',
   difficulty: 'none',
   bestMonths: [10, 11, 12, 1, 2, 3],
-  fees: 'ASI ticket for Indian visitors roughly ₹25–40 (2024; cashless/online ticketing also available); foreigners pay more',
+  fees: 'Small ASI ticket for Indian visitors (foreigners pay more); reported prices vary, so check the ASI site for current fees. E-tickets / QR-code tickets are available',
   permits: 'Protected monument (Archaeological Survey of India): no drones; photography without tripods is generally allowed.',
-  timings: 'About 8:30 am – 5:30 pm (sunrise to sunset, ASI)',
+  timings: 'Commonly listed as about 8:30 am – 5:30 pm (some listings say 6 am – 6 pm; check ASI)',
   howToReach: [
     'Drive via the Mysuru Expressway to Maddur, then Malavalli–Bannur to Somanathapura; or via Kanakapura–Malavalli. It is about 35 km east of Mysuru.',
     'KSRTC buses run from Mysuru to T. Narasipura and Bannur, with local connections to Somanathapura; Mysuru is the nearest major railway station.'
@@ -36,10 +36,12 @@ window.SITE.places.push({
   tags: ['hoysala', 'unesco', 'temple', 'architecture', 'asi'],
   related: ['talakadu', 'belur-chennakeshava-temple', 'halebidu-hoysaleswara-temple'],
   sources: [
-    { t: 'Chennakesava Temple, Somanathapura — Wikipedia', u: 'https://en.wikipedia.org/wiki/Chennakesava_Temple,_Somanathapura', k: 'wiki' },
-    { t: 'Sacred Ensembles of the Hoysalas — Wikipedia', u: 'https://en.wikipedia.org/wiki/Sacred_Ensembles_of_the_Hoysalas', k: 'wiki' },
-    { t: 'Archaeological Survey of India', u: 'https://asi.nic.in/', k: 'gov' }
-  ]
+    { t: 'Chennakesava Temple, Somanathapura — Wikipedia', u: 'https://en.wikipedia.org/wiki/Chennakesava_Temple,_Somanathapura', k: 'wiki', unverified: true },
+    { t: 'Sacred Ensembles of the Hoysalas — Wikipedia', u: 'https://en.wikipedia.org/wiki/Sacred_Ensembles_of_the_Hoysalas', k: 'wiki', unverified: true },
+    { t: 'Archaeological Survey of India', u: 'https://asi.nic.in/', k: 'gov', unverified: true },
+    { t: 'Keshava Temple, Somnathpura — Incredible India', u: 'https://www.incredibleindia.gov.in/en/karnataka/somnathpura/keshava-temple', k: 'gov' }
+  ],
+  confidence: 'medium', checked: '2026-12'
 }, {
   id: 'srirangapatna',
   title: 'Srirangapatna',
@@ -50,8 +52,8 @@ window.SITE.places.push({
   distanceKm: 125, driveTime: '2h 30m',
   difficulty: 'none',
   bestMonths: [10, 11, 12, 1, 2, 3],
-  fees: 'Ranganathaswamy temple free (special darshan extra); Daria Daulat Bagh is an ASI site with a small ticket (roughly ₹25–40 for Indians, 2024); most other sites free',
-  timings: 'Temple about 7:30 am – 1 pm and 4 – 8 pm; Daria Daulat Bagh about 9 am – 5 pm, closed Fridays (check ASI)',
+  fees: 'Ranganathaswamy temple free (special darshan extra); Daria Daulat Bagh has a small ticket (reported around ₹15–20 for Indians, more for foreigners — check the official site for current fees); Gumbaz free',
+  timings: 'Temple about 7:30 am – 1 pm and 4 – 8 pm; Daria Daulat Bagh about 9 am – 5 pm; Gumbaz about 8 am – 6:30 pm (check locally, hours vary)',
   howToReach: [
     'Drive the Bengaluru–Mysuru Expressway (NH 275) — Srirangapatna has its own exit about 15 km before Mysuru.',
     'Srirangapatna railway station is on the Bengaluru–Mysuru line; many KSRTC buses stop here. Autos are the easiest way between sites.'
@@ -76,9 +78,11 @@ window.SITE.places.push({
   tags: ['tipu-sultan', 'temple', 'fort', 'cauvery', 'history'],
   related: ['ranganathittu-bird-sanctuary', 'krs-dam-brindavan-gardens', 'mysore-palace'],
   sources: [
-    { t: 'Srirangapatna — Wikipedia', u: 'https://en.wikipedia.org/wiki/Srirangapatna', k: 'wiki' },
-    { t: 'Archaeological Survey of India', u: 'https://asi.nic.in/', k: 'gov' }
-  ]
+    { t: 'Srirangapatna — Wikipedia', u: 'https://en.wikipedia.org/wiki/Srirangapatna', k: 'wiki', unverified: true },
+    { t: 'Archaeological Survey of India', u: 'https://asi.nic.in/', k: 'gov', unverified: true },
+    { t: 'Srirangapatna — Karnataka Tourism', u: 'https://karnatakatourism.org/destinations/srirangapatna', k: 'official' }
+  ],
+  confidence: 'medium', checked: '2026-12'
 }, {
   id: 'ranganathittu-bird-sanctuary',
   title: 'Ranganathittu Bird Sanctuary',
@@ -89,9 +93,9 @@ window.SITE.places.push({
   distanceKm: 130, driveTime: '2h 40m',
   difficulty: 'none',
   bestMonths: [12, 1, 2, 3, 4, 5, 6],
-  fees: 'Entry roughly ₹100 per adult; shared boat ride roughly ₹100 per person, private boat more; camera fees extra (2024 approximations)',
+  fees: 'Small entry fee (reported roughly ₹50–70 per Indian adult, more for foreigners); boat ride charged separately (roughly ₹50–80 per person); camera and parking extra — figures vary, check at the counter',
   permits: 'Tickets at the gate; boats run only with forest-department boatmen.',
-  timings: 'About 9 am – 6 pm',
+  timings: 'About 9 am – 6 pm, all days (Karnataka Tourism); boating is suspended in floods',
   howToReach: [
     'Take the Bengaluru–Mysuru Expressway to Srirangapatna, then about 4 km west on the road towards KRS.',
     'Srirangapatna railway station and bus stand are 4 km away; take an auto.'
@@ -108,15 +112,18 @@ window.SITE.places.push({
   ],
   summary: 'A cluster of small islands in the Cauvery near Srirangapatna, packed with nesting water birds and basking crocodiles — best seen by boat.',
   body: [
-    'Ranganathittu was declared a protected area in 1940 at the urging of ornithologist Salim Ali, who noticed the islets formed by a weir on the Cauvery were important nesting sites. It is now a Ramsar wetland site.',
+    'Ranganathittu was declared a protected area in 1940 at the urging of ornithologist Salim Ali, who noticed the islets formed by a weir on the Cauvery were important nesting sites. It was designated a Ramsar wetland site in February 2022.',
     'The best time is from about December to June, when storks, pelicans, ibises, cormorants and herons nest. A 15-minute boat ride takes you past the islands and mugger crocodiles. Early morning offers the best light and activity; avoid noon.'
   ],
   tags: ['birding', 'cauvery', 'crocodiles', 'boat-ride', 'family'],
   related: ['srirangapatna', 'kokkrebellur'],
   sources: [
     { t: 'Ranganathittu Bird Sanctuary — Wikipedia', u: 'https://en.wikipedia.org/wiki/Ranganathittu_Bird_Sanctuary', k: 'wiki' },
-    { t: 'Karnataka Tourism (official)', u: 'https://www.karnatakatourism.org/', k: 'official' }
-  ]
+    { t: 'Karnataka Tourism (official)', u: 'https://www.karnatakatourism.org/', k: 'official' },
+    { t: 'Ranganathittu Bird Sanctuary — Karnataka Tourism', u: 'https://karnatakatourism.org/tour-item/ranganathittu-bird-sanctuary', k: 'official' },
+    { t: 'Ranganathittu Bird Sanctuary — Ramsar Sites Information Service', u: 'https://rsis.ramsar.org/ris/2473', k: 'official' }
+  ],
+  confidence: 'medium', checked: '2026-12'
 }, {
   id: 'krs-dam-brindavan-gardens',
   title: 'KRS Dam & Brindavan Gardens',
@@ -127,9 +134,9 @@ window.SITE.places.push({
   distanceKm: 145, driveTime: '3h',
   difficulty: 'none',
   bestMonths: [8, 9, 10, 11, 12, 1, 2],
-  fees: 'Garden entry roughly ₹50–100 per adult; camera and parking extra (2024 approximations; check locally)',
+  fees: 'Garden entry ₹100 per person above six years (raised from ₹50 in May 2025); parking, boating and camera extra',
   permits: 'The dam crest is usually closed to the public for security; you see it from the gardens.',
-  timings: 'Gardens roughly 6:30 am – 9 pm; musical fountain show in the evening (around 7 pm; extended on weekends) — confirm locally, as the show and gardens are sometimes closed for maintenance',
+  timings: 'Gardens roughly 6:30 am – 8 pm (to about 9 pm at weekends); musical fountain show from about 6:30 pm, running longer at weekends — confirm locally, as the show and gardens are sometimes closed for maintenance',
   howToReach: [
     'Drive the Bengaluru–Mysuru Expressway to Srirangapatna, then about 15 km west to Krishnarajasagara (KRS). From Mysuru it is about 20 km.',
     'KSRTC city buses run frequently from Mysuru’s city bus stand to Brindavan Gardens.'
@@ -154,8 +161,10 @@ window.SITE.places.push({
   related: ['srirangapatna', 'ranganathittu-bird-sanctuary', 'mysore-palace'],
   sources: [
     { t: 'Krishna Raja Sagara — Wikipedia', u: 'https://en.wikipedia.org/wiki/Krishna_Raja_Sagara', k: 'wiki' },
-    { t: 'Brindavan Gardens — Wikipedia', u: 'https://en.wikipedia.org/wiki/Brindavan_Gardens', k: 'wiki' }
-  ]
+    { t: 'Brindavan Gardens — Wikipedia', u: 'https://en.wikipedia.org/wiki/Brindavan_Gardens', k: 'wiki' },
+    { t: 'Now, pay double for entering Brindavan Gardens, parking — Star of Mysore', u: 'https://starofmysore.com/?p=453596', k: 'news' }
+  ],
+  checked: '2026-12'
 }, {
   id: 'kokkrebellur',
   title: 'Kokkrebellur',
@@ -169,7 +178,7 @@ window.SITE.places.push({
   fees: 'Free',
   timings: 'Daylight; early morning and late afternoon are best',
   howToReach: [
-    'Drive the Bengaluru–Mysuru Expressway to the Maddur exit, then about 13 km south-west towards Kokkrebellur (via Bharathinagar/K.M. Doddi road).',
+    'Drive the Bengaluru–Mysuru Expressway to the Maddur area, then roughly 15–20 km to Kokkrebellur (sources differ; the turn-off from the old highway is a few km before Maddur when coming from Bengaluru).',
     'Maddur has a railway station and KSRTC buses; take an auto to the village.'
   ],
   safety: [
@@ -184,15 +193,18 @@ window.SITE.places.push({
   ],
   summary: 'A village near Maddur where painted storks and pelicans nest in the trees above people’s homes, protected by the villagers for generations.',
   body: [
-    'Kokkrebellur (“village of storks”) is one of the best-known community bird-nesting sites in India. From around December, painted storks and spot-billed pelicans arrive to nest in tamarind and other trees in the middle of the village, feeding in nearby tanks and the Shimsha river. Villagers traditionally value the birds’ droppings as fertiliser and see them as a good omen.',
+    'Kokkrebellur (“village of storks”) is one of the best-known community bird-nesting sites in India. From around December to June, painted storks and spot-billed pelicans arrive to nest in tamarind and other trees in the middle of the village, feeding in nearby tanks and the Shimsha river. Villagers traditionally value the birds’ droppings as fertiliser and see them as a good omen.',
     'There is no ticket or visitor centre — you simply walk the village lanes and look up. Carry binoculars, keep a respectful distance and buy tea or snacks locally. Nesting peaks around January–March.'
   ],
   tags: ['birding', 'pelicans', 'painted-storks', 'community-conservation'],
   related: ['ranganathittu-bird-sanctuary'],
   sources: [
-    { t: 'Kokkare Bellur — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kokkare_Bellur', k: 'wiki' },
-    { t: 'Mandya district (official)', u: 'https://mandya.nic.in/', k: 'gov' }
-  ]
+    { t: 'Kokkare Bellur — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kokkare_Bellur', k: 'wiki', unverified: true },
+    { t: 'Mandya district (official)', u: 'https://mandya.nic.in/', k: 'gov' },
+    { t: 'Kokrebellur — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kokrebellur', k: 'wiki' },
+    { t: 'A village protects a flock round the clock — Mongabay India', u: 'https://india.mongabay.com/2024/02/a-village-protects-a-flock-round-the-clock/', k: 'news' }
+  ],
+  confidence: 'medium', checked: '2026-12'
 }, {
   id: 'melukote',
   title: 'Melukote',
@@ -204,7 +216,7 @@ window.SITE.places.push({
   difficulty: 'easy',
   bestMonths: [10, 11, 12, 1, 2, 3],
   fees: 'Free entry; special darshan and parking charges are small',
-  timings: 'Cheluvanarayana temple roughly 7:30 am – 1 pm and 4 – 8 pm; Yoganarasimha temple has similar hours (check locally)',
+  timings: 'Cheluvanarayana temple roughly 7:30 am – 1 pm, 4 – 6 pm and 7 – 8 pm; Yoganarasimha temple roughly 9:30 am – 1:30 pm and 5:30 – 8 pm (check locally; hours change on festival days)',
   howToReach: [
     'Drive the Bengaluru–Mysuru Expressway to Mandya, then north-west via Jakkanahalli to Melukote (about 35 km from Mandya). Alternatively via Nagamangala from the Hassan highway (NH 75).',
     'KSRTC buses run from Mandya and Mysuru to Melukote; the nearest railway stations are Mandya and Pandavapura.'
@@ -222,15 +234,17 @@ window.SITE.places.push({
   ],
   summary: 'A hilltop pilgrim town of Sri Vaishnavism where Ramanujacharya lived for years, with a hilltop Narasimha temple, stepped tanks and a quiet old-world feel.',
   body: [
-    'Melukote (also Tirunarayanapura) became a major Sri Vaishnava centre after the philosopher Ramanujacharya lived here for about twelve years in the early 12th century. The Cheluvanarayana Swamy temple in town and the Yoganarasimha temple on the hilltop are the main shrines; the Vairamudi festival in spring, when the deity is adorned with a diamond crown, draws huge crowds.',
+    'Melukote (also Tirunarayanapura) became a major Sri Vaishnava centre after the philosopher Ramanujacharya lived here for a number of years in the early 12th century; tradition says he recovered the temple’s lost festival image. The Cheluvanarayana Swamy temple in town and the Yoganarasimha temple on the hilltop are the main shrines; the Vairamudi festival in spring, when the deity is adorned with a diamond crown, draws huge crowds.',
     'Walk around the Kalyani tank, the unfinished Raya Gopura towers (a favourite film location) and the Academy of Sanskrit Research. Try the local puliyogare. Thonnur lake and Kunti Betta are nearby.'
   ],
   tags: ['temple', 'pilgrimage', 'ramanuja', 'heritage'],
   related: ['thonnur-lake', 'kunti-betta'],
   sources: [
     { t: 'Melukote — Wikipedia', u: 'https://en.wikipedia.org/wiki/Melukote', k: 'wiki' },
-    { t: 'Mandya district (official)', u: 'https://mandya.nic.in/', k: 'gov' }
-  ]
+    { t: 'Mandya district (official)', u: 'https://mandya.nic.in/', k: 'gov', unverified: true },
+    { t: 'Melkote Cheluvanarayana Swamy Temple — Karnataka Tourism', u: 'https://karnatakatourism.org/tour-item/melkote-cheluvanarayana-swamy-temple', k: 'official' }
+  ],
+  confidence: 'medium', checked: '2026-12'
 }, {
   id: 'thonnur-lake',
   title: 'Thonnur Lake',
@@ -254,20 +268,22 @@ window.SITE.places.push({
   ],
   highlights: [
     'Large historic tank ringed by hills',
-    'Linked by tradition with Ramanujacharya; Tipu Sultan reputedly called it Moti Talab',
+    'Linked by tradition with Ramanujacharya; also called Tirumala Sagara and Moti Talab',
     'Old Vaishnava temples in Thonnur village'
   ],
-  summary: 'A centuries-old lake near Pandavapura framed by low hills, known as Moti Talab — a calm stop between Melukote and Srirangapatna.',
+  summary: 'A centuries-old lake near Pandavapura framed by low hills, also known as Moti Talab — a calm stop between Melukote and Srirangapatna.',
   body: [
-    'Thonnur (Tondanur) was an important Vaishnava centre, and tradition credits Ramanujacharya with the construction or restoration of this large tank in the 12th century. Tipu Sultan is said to have named it Moti Talab (“lake of pearls”) for its clear water. Thonnur village has old temples, including the Nambi Narayana temple.',
+    'Thonnur (Tondanur) was an important Vaishnava centre, and tradition says this large tank was built during Ramanujacharya’s stay in the 12th century, hence its old name Tirumala Sagara. It is popularly called Moti Talab (“lake of pearls”) for its clear water. Thonnur village has old temples, including the Nambi Narayana temple, which has an inscription from about 1120 CE.',
     'Visitors come for the views, coracle rides when water is high, and a quiet picnic. It is easily combined with Melukote and Kunti Betta in a day.'
   ],
   tags: ['lake', 'heritage', 'picnic', 'mandya'],
   related: ['melukote', 'kunti-betta'],
   sources: [
     { t: 'Mandya district (official)', u: 'https://mandya.nic.in/', k: 'gov' },
-    { t: 'Pandavapura — Wikipedia', u: 'https://en.wikipedia.org/wiki/Pandavapura', k: 'wiki' }
-  ]
+    { t: 'Pandavapura — Wikipedia', u: 'https://en.wikipedia.org/wiki/Pandavapura', k: 'wiki', unverified: true },
+    { t: 'Allure of Thondanur — Deccan Herald', u: 'https://www.deccanherald.com/content/587436/allure-thondanur.html', k: 'news' }
+  ],
+  confidence: 'medium', checked: '2026-12'
 }, {
   id: 'kunti-betta',
   title: 'Kunti Betta',
@@ -278,8 +294,8 @@ window.SITE.places.push({
   distanceKm: 135, driveTime: '2h 45m',
   difficulty: 'moderate',
   bestMonths: [10, 11, 12, 1, 2],
-  fees: 'Free (as of 2024; local rules on night camping change — check before an overnight trip)',
-  permits: 'Night treks/camping have been popular, but local authorities have at times restricted them; confirm before planning one.',
+  fees: 'No entry fee reported; local rules on trekking and night camping change — check before you go',
+  permits: 'Night treks/camping have been popular, but the Pandavapura tahsildar has restricted adventure activities on the hill after villagers complained of night-time partying and damage; confirm the current rules before planning a trek.',
   timings: 'Daylight recommended',
   howToReach: [
     'Drive the Bengaluru–Mysuru Expressway to Srirangapatna, then north to Pandavapura; the hill is about 3 km from Pandavapura town.',
@@ -292,21 +308,24 @@ window.SITE.places.push({
     'Do not light fires on the dry grass.'
   ],
   highlights: [
-    'Twin rocky hills linked by legend with Kunti and the Pandavas',
+    'A pair of rocky hills (about 880 m) linked by local legend with Kunti and the Pandavas',
     'Sunrise view over Thonnur lake, sugarcane fields and canals',
-    'Short, steep climb of about 1–1.5 hours'
+    'Short, steep climb'
   ],
   summary: 'A pair of rocky hills near Pandavapura linked with the Pandavas legend, popular for sunrise and night treks above sugarcane country.',
   body: [
-    'Local legend says the Pandavas stayed here during their exile and that Kunti, their mother, bathed in a pond on the hill; the town of Pandavapura takes its name from the same story. A small temple stands near the summit.',
+    'Local legend says the Pandavas and their mother Kunti stayed here during their exile, and the town of Pandavapura takes its name from the same story. A temple stands at the foot of the hill.',
     'The trek is short but steep, over boulders and rock steps. The view at sunrise across Thonnur lake and the Visvesvaraya canal network is the reward. Combine with Thonnur lake and Melukote.'
   ],
   tags: ['trek', 'sunrise', 'night-trek', 'legend'],
   related: ['thonnur-lake', 'melukote'],
   sources: [
     { t: 'Kunti Betta — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kunti_Betta', k: 'wiki' },
-    { t: 'Mandya district (official)', u: 'https://mandya.nic.in/', k: 'gov' }
-  ]
+    { t: 'Mandya district (official)', u: 'https://mandya.nic.in/', k: 'gov', unverified: true },
+    { t: 'A Complete Guide to the Kunti Betta Trek — Indiahikes', u: 'https://indiahikes.com/documented-trek/kunti-betta-trek', k: 'blog' },
+    { t: 'Restrictions on trekking in Kunti Betta (The Hindu, via inkl)', u: 'https://www.inkl.com/news/restrictions-on-trekking-in-kunti-betta-puts-adventure-sports-ngo-in-a-spot', k: 'news' }
+  ],
+  confidence: 'medium', checked: '2026-12'
 }, {
   id: 'shravanabelagola',
   title: 'Shravanabelagola',
@@ -332,20 +351,22 @@ window.SITE.places.push({
   highlights: [
     'Monolithic statue of Gommateshwara (Bahubali), about 17 m (57 ft) tall, c. 983 CE',
     'Chandragiri hill, linked with Emperor Chandragupta Maurya',
-    'Mahamastakabhisheka head-anointing ceremony held about every 12 years',
+    'Mahamastakabhisheka head-anointing ceremony held about every 12 years (next due in 2030)',
     'Jain basadis and inscriptions spanning over a thousand years'
   ],
   summary: 'One of the great Jain pilgrimage sites, where a 17-metre monolithic statue of Bahubali, carved over a thousand years ago, stands on a granite hill.',
   body: [
     'The Gommateshwara statue on Vindhyagiri hill was commissioned around 983 CE by Chavundaraya, a minister of the Western Ganga dynasty. Carved from a single block of granite, it shows Bahubali standing in meditation with creepers winding round his limbs.',
-    'Across the town, Chandragiri hill has some of the oldest Jain basadis in South India and inscriptions; tradition holds that Chandragupta Maurya came here with the Jain teacher Bhadrabahu and ended his life by ritual fasting. Every 12 years or so the statue is anointed in the Mahamastakabhisheka (the last was in 2018).',
+    'Across the town, Chandragiri hill has some of the oldest Jain basadis in South India and inscriptions; tradition holds that Chandragupta Maurya came here with the Jain teacher Bhadrabahu and ended his life by ritual fasting. Every 12 years or so the statue is anointed in the Mahamastakabhisheka (the last was in 2018; the next is due in 2030).',
     'Start the climb at opening time, carry water (to drink at the base), and wear socks for the hot steps.'
   ],
   tags: ['jain', 'monolith', 'pilgrimage', 'ganga', 'heritage'],
   sources: [
     { t: 'Shravanabelagola — Wikipedia', u: 'https://en.wikipedia.org/wiki/Shravanabelagola', k: 'wiki' },
-    { t: 'Gommateshwara statue — Wikipedia', u: 'https://en.wikipedia.org/wiki/Gommateshwara_statue', k: 'wiki' }
-  ]
+    { t: 'Gommateshwara statue — Wikipedia', u: 'https://en.wikipedia.org/wiki/Gommateshwara_statue', k: 'wiki' },
+    { t: 'Shravanabelagola Mahamastakabhisheka — Karnataka Tourism', u: 'https://karnatakatourism.org/destinations/shravanabelagola-mahamastakabhisheka/', k: 'official' }
+  ],
+  checked: '2026-12'
 }, {
   id: 'mysore-palace',
   title: 'Mysore Palace',
@@ -356,9 +377,9 @@ window.SITE.places.push({
   distanceKm: 145, driveTime: '2h 45m',
   difficulty: 'none',
   bestMonths: [9, 10, 11, 12, 1, 2],
-  fees: 'Roughly ₹100 per adult and less for children (2024); audio guide extra; footwear deposit free',
+  fees: 'About ₹120 per adult per Karnataka Tourism (other listings differ); children under about 10 free, older children less; audio guide extra; footwear deposit free',
   permits: 'No photography inside the palace halls; shoes must be removed.',
-  timings: 'About 10 am – 5:30 pm daily; illumination on Sundays, public holidays and during Dasara, roughly 7 – 7:45 pm (check the official notice)',
+  timings: 'About 10 am – 5:30 pm daily; illumination on Sundays, public holidays and during Dasara, roughly 7 – 8 pm (some listings say 7 – 7:45 pm; check the official notice)',
   howToReach: [
     'Drive the Bengaluru–Mysuru Expressway (NH 275) to Mysuru; the palace is in the city centre with paid parking nearby.',
     'Frequent trains (Shatabdi, Vande Bharat, express and passenger) run Bengaluru–Mysuru in 2–3 hours; KSRTC buses run round the clock. The palace is 2 km from Mysuru Junction.'
@@ -384,8 +405,10 @@ window.SITE.places.push({
   related: ['chamundi-hills', 'mysore-zoo', 'karanji-lake', 'srirangapatna'],
   sources: [
     { t: 'Mysore Palace — Wikipedia', u: 'https://en.wikipedia.org/wiki/Mysore_Palace', k: 'wiki' },
-    { t: 'Mysuru district (official)', u: 'https://mysore.nic.in/', k: 'gov' }
-  ]
+    { t: 'Mysuru district (official)', u: 'https://mysore.nic.in/', k: 'gov', unverified: true },
+    { t: 'Mysuru Palace — Karnataka Tourism', u: 'https://www.karnatakatourism.org/tour-item/mysuru-palace/', k: 'official' }
+  ],
+  checked: '2026-12'
 }, {
   id: 'chamundi-hills',
   title: 'Chamundi Hills',
@@ -396,10 +419,10 @@ window.SITE.places.push({
   distanceKm: 150, driveTime: '3h',
   difficulty: 'easy',
   bestMonths: [9, 10, 11, 12, 1, 2],
-  fees: 'Free; special darshan tickets roughly ₹100–300 (2024); parking charged',
+  fees: 'Free; paid special-darshan tickets and parking charges (check the temple for current amounts)',
   timings: 'Temple roughly 7:30 am – 2 pm, 3:30 – 6 pm and 7:30 – 9 pm (check locally; extended on Fridays and festivals)',
   howToReach: [
-    'From Mysuru city centre a 13 km ghat road climbs to the top. Alternatively, climb the roughly 1,000 stone steps that start at the foot of the hill on the south-east side of the city.',
+    'From Mysuru city centre a 13 km ghat road climbs to the top. Alternatively, climb the roughly 1,000 (traditionally 1,008) stone steps that start at the foot of the hill on the south-east side of the city.',
     'Mysuru city buses (KSRTC route to Chamundi Hills) run frequently from the city bus stand.'
   ],
   safety: [
@@ -410,22 +433,25 @@ window.SITE.places.push({
   ],
   highlights: [
     'Chamundeshwari temple, home of the Wadiyars’ family deity',
-    'Monolithic Nandi bull (about 4.9 m high) on the step route, c. 1659',
+    'Monolithic Nandi bull (about 5 m / 15–16 ft high) on the step route, 17th century',
     'Mahishasura statue and city views from the top',
     'About 1,000 steps for a classic early-morning climb'
   ],
   summary: 'The hill overlooking Mysuru, topped by the Chamundeshwari temple — climb the thousand steps past a giant monolithic Nandi or drive up for city views.',
   body: [
     'Chamundi Hills (about 1,060 m) takes its name from the goddess Chamundeshwari, who in legend slew the buffalo-demon Mahishasura — from whom “Mysuru” (Mahishuru) is said to be named. The temple has been patronised by the Wadiyar kings for centuries.',
-    'The step route was built in the 17th century under Dodda Devaraja Wadiyar, who also commissioned the huge Nandi carved from a single rock about two-thirds of the way up. Many locals climb the steps at dawn as exercise.',
+    'The step route was built in the 17th century under Dodda Devaraja Wadiyar (sources date it to 1659), who also commissioned the huge Nandi carved from a single rock part-way up (dated 1659 or 1664 in different sources). Many locals climb the steps at dawn as exercise.',
     'Early morning or late afternoon is best for light and crowds; the city lights are lovely after dusk from the viewpoint on the road down.'
   ],
   tags: ['temple', 'mysuru', 'steps', 'viewpoint', 'nandi'],
   related: ['mysore-palace', 'karanji-lake'],
   sources: [
-    { t: 'Chamundi Hills — Wikipedia', u: 'https://en.wikipedia.org/wiki/Chamundi_Hills', k: 'wiki' },
-    { t: 'Mysuru district (official)', u: 'https://mysore.nic.in/', k: 'gov' }
-  ]
+    { t: 'Chamundi Hills — Wikipedia', u: 'https://en.wikipedia.org/wiki/Chamundi_Hills', k: 'wiki', unverified: true },
+    { t: 'Mysuru district (official)', u: 'https://mysore.nic.in/', k: 'gov', unverified: true },
+    { t: 'Chamundeshwari Temple — Karnataka Tourism', u: 'https://karnatakatourism.org/attractions/chamundeshwari-temple/', k: 'official' },
+    { t: 'Sri Nandi Temple, Mysuru — Incredible India', u: 'https://www.incredibleindia.gov.in/en/karnataka/mysuru/sri-nandi-temple', k: 'gov' }
+  ],
+  confidence: 'medium', checked: '2026-12'
 }, {
   id: 'karanji-lake',
   title: 'Karanji Lake',
@@ -436,8 +462,8 @@ window.SITE.places.push({
   distanceKm: 147, driveTime: '2h 50m',
   difficulty: 'none',
   bestMonths: [10, 11, 12, 1, 2, 3],
-  fees: 'Entry roughly ₹50–75 per adult; boating and camera extra (2024 approximations)',
-  timings: 'About 8:30 am – 5:30 pm (check for weekly closure)',
+  fees: 'Small entry fee (reported figures range from about ₹10 to ₹50; a combined lake–aviary–butterfly park ticket has been offered); boating and camera extra — check at the counter',
+  timings: 'About 8:30 am – 5:30 pm; closed on Tuesdays',
   howToReach: [
     'In Mysuru, about 2 km east of the palace, at the foot of Chamundi Hills, next to the Regional Museum of Natural History.',
     'Reach Mysuru by train or KSRTC bus and take an auto or city bus.'
@@ -461,8 +487,9 @@ window.SITE.places.push({
   related: ['mysore-zoo', 'mysore-palace', 'chamundi-hills'],
   sources: [
     { t: 'Karanji Lake — Wikipedia', u: 'https://en.wikipedia.org/wiki/Karanji_Lake', k: 'wiki' },
-    { t: 'Mysuru district (official)', u: 'https://mysore.nic.in/', k: 'gov' }
-  ]
+    { t: 'Mysuru district (official)', u: 'https://mysore.nic.in/', k: 'gov', unverified: true }
+  ],
+  confidence: 'medium', checked: '2026-12'
 }, {
   id: 'mysore-zoo',
   title: 'Mysore Zoo (Sri Chamarajendra Zoological Gardens)',
@@ -473,9 +500,9 @@ window.SITE.places.push({
   distanceKm: 146, driveTime: '2h 50m',
   difficulty: 'none',
   bestMonths: [10, 11, 12, 1, 2, 3],
-  fees: 'Roughly ₹120 per adult on weekdays and ₹150 on weekends, lower for children; camera fee extra (2024 approximations)',
+  fees: 'Per Karnataka Tourism: adults ₹100 on weekdays and ₹120 on weekends/holidays; children (5–12) ₹40/₹50; seniors ₹60/₹70; foreigners ₹300/₹350; camera fee extra',
   permits: 'Plastic restrictions apply; bags may be checked at the gate.',
-  timings: 'About 8:30 am – 5:30 pm; closed on Tuesdays',
+  timings: 'About 8:30 am – 5:30 pm; closed on Tuesdays (may change in peak tourist periods)',
   howToReach: [
     'In Mysuru, about 1 km east of the palace on Indra Nagar/Zoo Road.',
     'Trains and KSRTC buses to Mysuru; then auto or walk from the palace.'
@@ -488,19 +515,21 @@ window.SITE.places.push({
   highlights: [
     'One of India’s oldest zoos, founded in 1892 by the Wadiyars',
     'Gorillas, giraffes, African elephants and Indian big cats',
-    'Large, leafy enclosures across about 150 acres'
+    'Large, leafy enclosures across about 157 acres'
   ],
   summary: 'One of India’s oldest and best-kept zoos, founded by the Mysore royal family in 1892, set in shady grounds a short walk from the palace.',
   body: [
-    'The zoo began in 1892 as a royal menagerie under Maharaja Chamarajendra Wadiyar X and is now run by the Zoo Authority of Karnataka. It is well regarded for its breeding programmes and spacious, moated enclosures.',
+    'The zoo began in 1892 as the Palace Zoo on about 10 acres of the Summer Palace grounds under Maharaja Chamarajendra Wadiyar X, was renamed Sri Chamarajendra Zoological Gardens in 1909, and is now run by the Zoo Authority of Karnataka. It is well regarded for its breeding programmes and spacious, moated enclosures.',
     'Allow at least half a day, arrive at opening time to see animals active, and remember it is closed on Tuesdays. Karanji lake is next door.'
   ],
   tags: ['zoo', 'family', 'mysuru', 'wildlife'],
   related: ['karanji-lake', 'mysore-palace'],
   sources: [
     { t: 'Mysore Zoo — Wikipedia', u: 'https://en.wikipedia.org/wiki/Mysore_Zoo', k: 'wiki' },
-    { t: 'Mysuru district (official)', u: 'https://mysore.nic.in/', k: 'gov' }
-  ]
+    { t: 'Mysuru district (official)', u: 'https://mysore.nic.in/', k: 'gov', unverified: true },
+    { t: 'Sri Chamarajendra Zoological Gardens (Mysuru Zoo) — Karnataka Tourism', u: 'https://karnatakatourism.org/en/attractions/sri-chamarajendra-zoological-gardens-mysuru-zoo', k: 'official' }
+  ],
+  checked: '2026-12'
 }, {
   id: 'bandipur-national-park',
   title: 'Bandipur National Park',
@@ -511,8 +540,8 @@ window.SITE.places.push({
   distanceKm: 225, driveTime: '4h 30m',
   difficulty: 'none',
   bestMonths: [10, 11, 12, 1, 2, 3, 4, 5],
-  fees: 'Forest-department bus safari roughly ₹500–700 per person; Jungle Lodges jeep safaris and stays cost more; camera fees extra (2024 approximations — book and verify online)',
-  permits: 'Safaris only in forest-department or Jungle Lodges vehicles, booked in advance online or at the Bandipur reception. Private vehicles may not leave the highway. NH 766 through the park is closed to traffic at night (roughly 9 pm – 6 am).',
+  fees: 'From 1 September 2026: bus safari ₹1,000 per adult (₹500 for children under 12) and jeep safari ₹1,500 per adult (₹750 per child); camera (long lenses) and parking charges extra, plus 18% GST — verify when booking',
+  permits: 'Safaris only in forest-department or Jungle Lodges vehicles, booked in advance online or at the Bandipur reception. Private vehicles may not leave the highway. NH 766 through the park has been closed to traffic at night (9 pm – 6 am) since 2009.',
   timings: 'Safaris typically early morning (around 6–9 am) and afternoon (around 3–6 pm)',
   howToReach: [
     'Drive the Bengaluru–Mysuru Expressway to Mysuru, then NH 766 south via Nanjangud and Gundlupet to the Bandipur reception at Melukamanahalli (about 80 km from Mysuru).',
@@ -525,7 +554,7 @@ window.SITE.places.push({
     'Watch the clock on NH 766 — the night closure is strictly enforced at the check-posts.'
   ],
   highlights: [
-    'One of India’s best tiger reserves (Project Tiger since 1973)',
+    'One of India’s best tiger reserves (Project Tiger since 1973; a few sources say 1974)',
     'Elephants, gaur, spotted deer, dhole and leopards',
     'Part of the Nilgiri Biosphere Reserve with Nagarhole, Mudumalai and Wayanad',
     'Himavad Gopalaswamy Betta within the reserve'
@@ -540,8 +569,10 @@ window.SITE.places.push({
   related: ['himavad-gopalaswamy-betta', 'nagarhole-kabini'],
   sources: [
     { t: 'Bandipur National Park — Wikipedia', u: 'https://en.wikipedia.org/wiki/Bandipur_National_Park', k: 'wiki' },
-    { t: 'Jungle Lodges & Resorts (official)', u: 'https://www.junglelodges.com/', k: 'official' }
-  ]
+    { t: 'Jungle Lodges & Resorts (official)', u: 'https://www.junglelodges.com/', k: 'official' },
+    { t: 'Karnataka hikes Bandipur, Nagarahole safari tariffs — Daijiworld', u: 'https://daijiworld.com/news/newsDisplay?newsID=1324690', k: 'news' }
+  ],
+  checked: '2026-12'
 }, {
   id: 'himavad-gopalaswamy-betta',
   title: 'Himavad Gopalaswamy Betta',
@@ -552,9 +583,9 @@ window.SITE.places.push({
   distanceKm: 220, driveTime: '4h 30m',
   difficulty: 'none',
   bestMonths: [8, 9, 10, 11, 12, 1, 2],
-  fees: 'KSRTC bus fare from the foothills roughly ₹30–50 each way (2024); temple free',
-  permits: 'Inside Bandipur Tiger Reserve: private vehicles are not allowed up the hill — use the KSRTC/forest buses from the base. No overnight stay; no trekking off the road.',
-  timings: 'Buses and temple roughly 8:30 am – 4 pm; last bus down by late afternoon',
+  fees: 'Temple free; a small fare for the government bus from the foothills (check locally for the current fare)',
+  permits: 'Inside Bandipur Tiger Reserve: private vehicles are not allowed beyond the forest check-post — use the government (KSRTC/forest-department) buses from the base. No overnight stay; no trekking off the road.',
+  timings: 'Visitors allowed roughly 8:30 am – 4 pm; last bus down by late afternoon',
   howToReach: [
     'Drive to Gundlupet via Mysuru and NH 766, then about 10 km to Hangala and the parking area at the foot of the hill.',
     'KSRTC buses run from Mysuru to Gundlupet; local buses go to Hangala and the hill base.'
@@ -567,21 +598,24 @@ window.SITE.places.push({
   ],
   highlights: [
     'Highest point in Bandipur (about 1,450 m)',
-    'Venugopala Swamy temple, linked with the Hoysalas',
+    'Venugopala Swamy temple, dated by tradition to the 14th century',
     'Mist-covered grassland and shola views (“Himavad” means misty)',
     'Elephants often seen on the slopes'
   ],
   summary: 'The highest hill in Bandipur, wrapped in mist, with a historic Venugopala temple reached by bus through tiger country.',
   body: [
-    'The hilltop temple of Venugopala Swamy (Krishna playing the flute) is said to date back to the Hoysala period. “Himavad” refers to the mist (hima) that hangs over the summit for much of the year, especially after the monsoon.',
-    'Since about 2014 private vehicles are not allowed to drive up, to reduce disturbance in the tiger reserve; buses ferry visitors from the base. At the top there is a small temple, grassy slopes and wide views over Bandipur and towards the Nilgiris. Go on a weekday morning for the clearest views and fewer queues.'
+    'The hilltop temple of Venugopala Swamy (Krishna playing the flute) is said to date to the early 14th century (a Ministry of Tourism page says 1315 in the Hoysala era; Karnataka Tourism credits the Cholas), with later patronage from the Mysuru Wadiyars. “Himavad” refers to the mist (hima) that hangs over the summit for much of the year, especially after the monsoon.',
+    'Private vehicles are no longer allowed to drive up, to reduce disturbance in the tiger reserve; buses ferry visitors from the base. At the top there is a small temple, grassy slopes and wide views over Bandipur and towards the Nilgiris. Go on a weekday morning for the clearest views and fewer queues.'
   ],
   tags: ['hill', 'temple', 'mist', 'tiger-reserve'],
   related: ['bandipur-national-park'],
   sources: [
-    { t: 'Himavad Gopalaswamy Betta — Wikipedia', u: 'https://en.wikipedia.org/wiki/Himavad_Gopalaswamy_Betta', k: 'wiki' },
-    { t: 'Bandipur National Park — Wikipedia', u: 'https://en.wikipedia.org/wiki/Bandipur_National_Park', k: 'wiki' }
-  ]
+    { t: 'Himavad Gopalaswamy Betta — Wikipedia', u: 'https://en.wikipedia.org/wiki/Himavad_Gopalaswamy_Betta', k: 'wiki', unverified: true },
+    { t: 'Bandipur National Park — Wikipedia', u: 'https://en.wikipedia.org/wiki/Bandipur_National_Park', k: 'wiki' },
+    { t: 'Gopalaswamy Hills — Wikipedia', u: 'https://en.wikipedia.org/wiki/Gopalaswamy_Hills', k: 'wiki' },
+    { t: 'Himavad Gopalaswamy Betta — Karnataka Tourism', u: 'https://www.karnatakatourism.org/tour-item/himavad-gopalaswamy-betta/', k: 'official' }
+  ],
+  confidence: 'medium', checked: '2026-12'
 }, {
   id: 'nagarhole-kabini',
   title: 'Nagarhole National Park & Kabini',
@@ -592,9 +626,9 @@ window.SITE.places.push({
   distanceKm: 210, driveTime: '4h 30m',
   difficulty: 'none',
   bestMonths: [10, 11, 12, 1, 2, 3, 4, 5],
-  fees: 'Forest-department jeep/bus safaris roughly ₹500–1,500 per person; Jungle Lodges Kabini River Lodge packages (stay, meals, safaris) cost much more (2024 approximations — book online)',
+  fees: 'Forest-department safaris were raised from 1 September 2026 to about ₹1,000 per adult by bus and ₹1,500 per adult by jeep (children less; camera and parking extra, plus GST) — check the official portal; Jungle Lodges Kabini River Lodge packages (stay, meals, safaris) cost much more',
   permits: 'Safaris and boat rides only in authorised vehicles, booked in advance. Entry roads through the park have timed gates and close at night.',
-  timings: 'Safaris roughly 6–9 am and 3–6 pm',
+  timings: 'Safaris roughly 6–10 am and 2–6:30 pm; slots differ by gate (Veeranahosahalli, Nanachi, Kakanakote, Kabini)',
   howToReach: [
     'Drive to Mysuru via the expressway, then via H.D. Kote to Antharasanthe and Karapura/Kabini (about 80 km from Mysuru). Nagarhole’s northern gate is reached via Hunsur.',
     'KSRTC buses run Mysuru–H.D. Kote–Antharasanthe; Mysuru is the nearest major railway station.'
@@ -613,16 +647,19 @@ window.SITE.places.push({
   ],
   summary: 'Nagarhole tiger reserve and the Kabini backwaters — some of India’s best wildlife viewing, especially elephant herds along the water in summer.',
   body: [
-    'Nagarhole (officially Rajiv Gandhi National Park) borders Bandipur across the Kabini river. The Kabini reservoir, formed by a dam built in the 1970s, floods former forest; in the dry months its exposed grassy shores attract large herds of elephants, gaur and deer, and predators follow.',
+    'Nagarhole (officially Rajiv Gandhi National Park) borders Bandipur across the Kabini river. The Kabini reservoir, formed by a dam on the Kabini river, floods former forest; in the dry months its exposed grassy shores attract large herds of elephants, gaur and deer, and predators follow.',
     'The Kabini side (near Karapura) is the most popular base, with the Jungle Lodges Kabini River Lodge — originally a Mysore Maharaja’s hunting lodge — and several private resorts. Jeep safaris and boat rides run morning and afternoon. Sightings are never guaranteed, so plan at least two safaris.',
     'Book months ahead for long weekends; prices and slots are much easier mid-week.'
   ],
   tags: ['tiger-reserve', 'safari', 'elephants', 'kabini', 'boat-safari'],
   related: ['bandipur-national-park'],
   sources: [
-    { t: 'Nagarhole National Park — Wikipedia', u: 'https://en.wikipedia.org/wiki/Nagarhole_National_Park', k: 'wiki' },
-    { t: 'Jungle Lodges & Resorts (official)', u: 'https://www.junglelodges.com/', k: 'official' }
-  ]
+    { t: 'Nagarhole National Park — Wikipedia', u: 'https://en.wikipedia.org/wiki/Nagarhole_National_Park', k: 'wiki', unverified: true },
+    { t: 'Jungle Lodges & Resorts (official)', u: 'https://www.junglelodges.com/', k: 'official' },
+    { t: 'Nagarahole Tiger Reserve safari timings, tariffs revised — Star of Mysore', u: 'https://starofmysore.com/nagarahole-tiger-reserve-safari-timings-tariffs-revised/amp', k: 'news' },
+    { t: 'Karnataka hikes Bandipur, Nagarahole safari tariffs — Daijiworld', u: 'https://daijiworld.com/news/newsDisplay?newsID=1324690', k: 'news' }
+  ],
+  confidence: 'medium', checked: '2026-12'
 }, {
   id: 'br-hills',
   title: 'Biligiri Rangaswamy Temple Tiger Reserve (BR Hills)',
@@ -633,9 +670,9 @@ window.SITE.places.push({
   distanceKm: 180, driveTime: '4h',
   difficulty: 'none',
   bestMonths: [10, 11, 12, 1, 2, 3],
-  fees: 'Forest-department safari roughly ₹400–700 per person; stays at the Jungle Lodges K. Gudi camp are package-priced (2024 approximations)',
-  permits: 'Safaris only in authorised vehicles; forest check-posts on the ghat road close at night (roughly 6 pm – 6 am). No trekking without forest permission.',
-  timings: 'Temple roughly 8 am – 1:30 pm and 4 – 6 pm; safaris morning and afternoon',
+  fees: 'Jeep safaris (run by Jungle Lodges with the forest department) are charged per person — check the official site for current fees; stays at the Jungle Lodges K. Gudi camp are package-priced',
+  permits: 'Safaris only in authorised vehicles; forest check-posts on the ghat road (e.g. Gumballi) close at night — confirm timings before you set out. No trekking without forest permission.',
+  timings: 'Safaris twice daily, roughly 6 – 8 am and 4 – 6:30 pm (Karnataka Tourism); temple hours vary — check locally',
   howToReach: [
     'Drive via Kanakapura and Malavalli to Kollegal, then Yelandur and up the ghat road (about 180 km); or via Mysuru, Nanjangud and Chamarajanagar.',
     'KSRTC buses run from Chamarajanagar and Yelandur to BR Hills; the nearest railway station is Chamarajanagar.'
@@ -654,15 +691,18 @@ window.SITE.places.push({
   ],
   summary: 'A forested hill range linking the Western and Eastern Ghats, crowned by the white-cliff Biligiri Rangaswamy temple and protected as a tiger reserve.',
   body: [
-    'The hills take their name from the white (bili) cliff on which the Ranganatha temple stands. The range bridges the Western and Eastern Ghats, so its forests mix species from both, from dry scrub to evergreen shola. It became a tiger reserve in 2011.',
-    'The Soliga people are the original inhabitants, and their forest rights in the reserve were recognised under the Forest Rights Act — the first such case in a tiger reserve. Visitors usually see the temple, take a safari from K. Gudi, and enjoy the cooler climate at about 1,200–1,400 m.'
+    'The hills take their name from the white (bili) cliff on which the Ranganatha temple stands. The range bridges the Western and Eastern Ghats, so its forests mix species from both, from dry scrub to evergreen shola. It was declared a sanctuary in 1974 and a tiger reserve in 2011 (some sources say December 2010).',
+    'The Soliga people are the original inhabitants, and in 2011 their forest rights in the reserve were recognised under the Forest Rights Act — the first tribal community living inside a tiger reserve’s core area to win this. Visitors usually see the temple, take a safari from K. Gudi, and enjoy the cooler climate at about 1,200–1,400 m.'
   ],
   tags: ['tiger-reserve', 'temple', 'soliga', 'hills', 'safari'],
   related: ['male-mahadeshwara-hills'],
   sources: [
-    { t: 'Biligiriranga Hills — Wikipedia', u: 'https://en.wikipedia.org/wiki/Biligiriranga_Hills', k: 'wiki' },
-    { t: 'Jungle Lodges & Resorts (official)', u: 'https://www.junglelodges.com/', k: 'official' }
-  ]
+    { t: 'Biligiriranga Hills — Wikipedia', u: 'https://en.wikipedia.org/wiki/Biligiriranga_Hills', k: 'wiki', unverified: true },
+    { t: 'Jungle Lodges & Resorts (official)', u: 'https://www.junglelodges.com/', k: 'official' },
+    { t: 'BR Tiger Reserve and Wildlife Sanctuary — Karnataka Tourism', u: 'https://karnatakatourism.org/experiences/br-tiger-reserve-and-wildlife-sanctuary/', k: 'official' },
+    { t: 'How an indigenous tribe in K’taka’s tiger reserve won battle over forest rights — The News Minute', u: 'https://www.thenewsminute.com/karnataka/how-indigenous-tribe-k-taka-s-tiger-reserve-won-battle-over-forest-rights-89255', k: 'news' }
+  ],
+  confidence: 'medium', checked: '2026-12'
 }, {
   id: 'male-mahadeshwara-hills',
   title: 'Male Mahadeshwara Hills',
@@ -675,7 +715,7 @@ window.SITE.places.push({
   bestMonths: [10, 11, 12, 1, 2, 3],
   fees: 'Free; special darshan and parking small charges',
   permits: 'Inside a wildlife sanctuary — stay on the road and temple area; forest check-posts may restrict night travel.',
-  timings: 'Temple open roughly 4 am – 9:30 pm with breaks (check locally)',
+  timings: 'Temple open roughly 5 am – 9 or 9:30 pm, with abhisheka slots during the day (check locally)',
   howToReach: [
     'Drive via Kanakapura, Malavalli and Kollegal to Hanur, then the ghat road to MM Hills (about 210 km). A shorter but slower route goes via Kanakapura–Sathanur.',
     'KSRTC runs many buses to MM Hills from Bengaluru, Mysuru and Kollegal, especially at festival times.'
@@ -699,8 +739,10 @@ window.SITE.places.push({
   related: ['br-hills'],
   sources: [
     { t: 'Male Mahadeshwara Hills — Wikipedia', u: 'https://en.wikipedia.org/wiki/Male_Mahadeshwara_Hills', k: 'wiki' },
-    { t: 'Karnataka Tourism (official)', u: 'https://www.karnatakatourism.org/', k: 'official' }
-  ]
+    { t: 'Karnataka Tourism (official)', u: 'https://www.karnatakatourism.org/', k: 'official' },
+    { t: 'Male Mahadeshwara Hills (MM Hills) — Karnataka Tourism', u: 'https://karnatakatourism.org/en/destinations//male-mahadeshwara-hills-mm-hills', k: 'official' }
+  ],
+  checked: '2026-12'
 }, {
   id: 'bylakuppe-namdroling',
   title: 'Bylakuppe (Namdroling Golden Temple)',
@@ -712,8 +754,8 @@ window.SITE.places.push({
   difficulty: 'none',
   bestMonths: [10, 11, 12, 1, 2, 3],
   fees: 'Free',
-  permits: 'Indian visitors need no permit for a day visit. Foreign nationals need a Protected Area Permit to stay overnight in the Tibetan settlement.',
-  timings: 'Golden Temple roughly 7 am – 6 pm (prayer times vary)',
+  permits: 'No permit is needed for a day visit. Foreign nationals need a Protected Area Permit (PAP) to stay overnight in the Tibetan settlement.',
+  timings: 'Golden Temple roughly 9 am – 6 pm per Karnataka Tourism (some listings give longer hours; prayer times vary)',
   howToReach: [
     'Drive via the Mysuru Expressway to Mysuru, then the Hunsur–Kushalnagar road (SH 88) to Bylakuppe, about 6 km before Kushalnagar.',
     'KSRTC buses to Kushalnagar/Madikeri stop at Bylakuppe; autos run to the monastery.'
@@ -730,13 +772,15 @@ window.SITE.places.push({
   ],
   summary: 'One of the largest Tibetan refugee settlements in India, home to the Namdroling Monastery and its glittering Golden Temple.',
   body: [
-    'Tibetan refugees were given land at Bylakuppe in the early 1960s, and it grew into a cluster of settlements with monasteries, schools and farms. Namdroling Monastery, founded by Penor Rinpoche of the Nyingma school, is one of the largest teaching monasteries of Tibetan Buddhism in the world.',
-    'Its Golden Temple houses three gilded statues — Buddha Shakyamuni flanked by Padmasambhava and Amitayus — each roughly 18 m tall. Time your visit for the chanting in the afternoon, then eat thukpa or momos in the settlement. Kushalnagar, Nisargadhama and Dubare are close by.'
+    'Tibetan refugees were given land at Bylakuppe from the 1960s, and it grew into a cluster of settlements with monasteries, schools and farms. Namdroling Monastery, founded in 1963 by Penor Rinpoche of the Nyingma school’s Palyul lineage, is one of the largest teaching monasteries of Tibetan Buddhism in the world.',
+    'Its Golden Temple houses three gilded statues — Buddha Shakyamuni flanked by Padmasambhava and Amitayus — each several storeys tall. Time your visit for the chanting in the afternoon, then eat thukpa or momos in the settlement. Kushalnagar, Nisargadhama and Dubare are close by.'
   ],
   tags: ['monastery', 'tibetan', 'buddhism', 'culture'],
   related: ['nisargadhama', 'dubare-elephant-camp'],
   sources: [
     { t: 'Bylakuppe — Wikipedia', u: 'https://en.wikipedia.org/wiki/Bylakuppe', k: 'wiki' },
-    { t: 'Namdroling Monastery — Wikipedia', u: 'https://en.wikipedia.org/wiki/Namdroling_Monastery', k: 'wiki' }
-  ]
+    { t: 'Namdroling Monastery — Wikipedia', u: 'https://en.wikipedia.org/wiki/Namdroling_Monastery', k: 'wiki' },
+    { t: 'Golden Temple — Karnataka Tourism', u: 'https://www.karnatakatourism.org/tour-item/golden-temple/', k: 'official' }
+  ],
+  confidence: 'medium', checked: '2026-12'
 });

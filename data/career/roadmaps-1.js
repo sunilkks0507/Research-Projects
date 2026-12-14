@@ -3,10 +3,10 @@ window.SITE.roadmaps.push(
 {
   id: 'roadmap-backend-engineer',
   title: 'Backend engineer (Java/Spring or Go)',
-  role: 'Builds the APIs, services and databases behind apps — the most common entry role at Indian product companies and GCCs',
+  role: 'Builds the APIs, services and databases behind apps — the a very common entry role at Indian product companies and GCCs',
   summary: 'From one programming language and SQL to production-grade services: REST APIs, databases, caching, queues, testing, observability and enough system design to clear SDE-2 interviews.',
   stages: [
-    { t: 'Foundations: one language, done properly', d: 'Pick **Java** (most common in Indian enterprise, fintech and GCCs) or **Go** (popular at newer startups and infra teams). Go deep in one before touching the second.', items: [
+    { t: 'Foundations: one language, done properly', d: 'Pick **Java** (widely used in enterprise, fintech and GCCs) or **Go** (popular at newer startups and infra teams). Go deep in one before touching the second.', items: [
       { id: 'lang-basics', t: 'Core syntax, types, control flow, functions', d: 'Write small console programs until the syntax is boring.', r: [ { t: 'Learn Java — dev.java', u: 'https://dev.java/learn/', k: 'docs' }, { t: 'A Tour of Go', u: 'https://go.dev/tour/', k: 'docs' } ] },
       { id: 'oop-and-interfaces', t: 'Classes/structs, interfaces, composition', d: 'Java: classes, inheritance, interfaces, generics. Go: structs, methods, implicit interfaces.', r: [ { t: 'The Java Tutorials (Oracle)', u: 'https://docs.oracle.com/javase/tutorial/', k: 'docs' }, { t: 'Effective Go', u: 'https://go.dev/doc/effective_go', k: 'docs' } ] },
       { id: 'collections', t: 'Collections: lists, maps, sets and their costs', d: 'Know HashMap/ArrayList (Java) or slices/maps (Go) and their Big-O.', r: [ { t: 'Collections trail — The Java Tutorials', u: 'https://docs.oracle.com/javase/tutorial/collections/', k: 'docs' } ] },
@@ -53,10 +53,12 @@ window.SITE.roadmaps.push(
   tags: ['backend', 'java', 'go', 'spring'],
   related: ['sd-interview-framework', 'sd-caching', 'sd-message-queues', 'checklist-coding-round'],
   sources: [
-    { t: 'Learn Java — dev.java (Oracle)', u: 'https://dev.java/learn/', k: 'docs' },
+    { t: 'Learn Java — dev.java (Oracle)', u: 'https://dev.java/learn/', k: 'docs', unverified: true },
     { t: 'Go documentation', u: 'https://go.dev/doc/', k: 'docs' },
-    { t: 'Spring Boot project page', u: 'https://spring.io/projects/spring-boot', k: 'docs' }
-  ]
+    { t: 'Spring Boot project page', u: 'https://spring.io/projects/spring-boot', k: 'docs', unverified: true }
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 },
 {
   id: 'roadmap-frontend-engineer',
@@ -74,14 +76,14 @@ window.SITE.roadmaps.push(
     ] },
     { t: 'TypeScript and a framework', items: [
       { id: 'typescript', t: 'TypeScript: types, interfaces, generics, narrowing', r: [ { t: 'TypeScript Handbook', u: 'https://www.typescriptlang.org/docs/handbook/intro.html', k: 'docs' } ] },
-      { id: 'react', t: 'React: components, props, state, hooks, effects', d: 'React dominates Indian job listings; Angular is common in services firms and enterprises.', r: [ { t: 'Learn React — react.dev', u: 'https://react.dev/learn', k: 'docs' } ] },
+      { id: 'react', t: 'React: components, props, state, hooks, effects', d: 'React is among the most requested frameworks in job listings; Angular is also common in services firms and enterprises.', r: [ { t: 'Learn React — react.dev', u: 'https://react.dev/learn', k: 'docs' } ] },
       { id: 'state-data', t: 'State and server data: context, Redux Toolkit or TanStack Query', r: [ { t: 'Redux docs', u: 'https://redux.js.org/', k: 'docs' }, { t: 'TanStack Query', u: 'https://tanstack.com/query/latest', k: 'docs' } ] },
       { id: 'routing-forms', t: 'Routing, forms and validation', r: [ { t: 'Web forms — MDN', u: 'https://developer.mozilla.org/en-US/docs/Learn/Forms', k: 'docs' } ] },
-      { id: 'tooling', t: 'Build tooling: Vite, bundling, linting, formatting', r: [ { t: 'Vite guide', u: 'https://vitejs.dev/guide/', k: 'docs' } ] }
+      { id: 'tooling', t: 'Build tooling: Vite, bundling, linting, formatting', r: [ { t: 'Vite guide', u: 'https://vite.dev/guide/', k: 'docs' } ] }
     ] },
     { t: 'Quality: accessibility, performance, security', items: [
       { id: 'a11y', t: 'Accessibility: keyboard, screen readers, contrast, ARIA (sparingly)', r: [ { t: 'Accessibility — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/Accessibility', k: 'docs' }, { t: 'WCAG overview — W3C WAI', u: 'https://www.w3.org/WAI/standards-guidelines/wcag/', k: 'official' } ] },
-      { id: 'web-vitals', t: 'Performance: Core Web Vitals (LCP, INP, CLS), images, code splitting', d: 'Test on a mid-range Android phone over 4G — that is most Indian users.', r: [ { t: 'Web Vitals — web.dev', u: 'https://web.dev/articles/vitals', k: 'docs' }, { t: 'Lighthouse overview', u: 'https://developer.chrome.com/docs/lighthouse/overview', k: 'docs' } ] },
+      { id: 'web-vitals', t: 'Performance: Core Web Vitals (LCP, INP, CLS), images, code splitting', d: 'Test on a mid-range Android phone over 4G — that is typical of many Indian users.', r: [ { t: 'Web Vitals — web.dev', u: 'https://web.dev/articles/vitals', k: 'docs' }, { t: 'Lighthouse overview', u: 'https://developer.chrome.com/docs/lighthouse/overview', k: 'docs' } ] },
       { id: 'http-caching-cors', t: 'HTTP caching and CORS', r: [ { t: 'HTTP caching — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching', k: 'docs' }, { t: 'CORS — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/HTTP/CORS', k: 'docs' } ] },
       { id: 'fe-security', t: 'Frontend security: XSS, CSRF, Content Security Policy', r: [ { t: 'Web security — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/Security', k: 'docs' }, { t: 'Cross Site Scripting — OWASP', u: 'https://owasp.org/www-community/attacks/xss/', k: 'reference' } ] },
       { id: 'devtools', t: 'Debugging with browser DevTools', r: [ { t: 'Chrome DevTools', u: 'https://developer.chrome.com/docs/devtools', k: 'docs' } ] }
@@ -96,7 +98,7 @@ window.SITE.roadmaps.push(
       { id: 'ssr', t: 'Rendering strategies: CSR, SSR, SSG, streaming (Next.js)', r: [ { t: 'Next.js Learn', u: 'https://nextjs.org/learn', k: 'course' } ] },
       { id: 'pwa', t: 'Progressive Web Apps and offline support', r: [ { t: 'Progressive web apps — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/Progressive_web_apps', k: 'docs' } ] },
       { id: 'design-systems', t: 'Design systems and component libraries', d: 'Tokens, variants, documentation, versioning.', r: [ { t: 'Design system — Wikipedia', u: 'https://en.wikipedia.org/wiki/Design_system', k: 'wiki' } ] },
-      { id: 'fe-system-design', t: 'Frontend system design: news feed, autocomplete, infinite scroll, image carousel', d: 'Common in SDE-2 frontend loops at Indian product companies.', r: [ { t: 'Rendering on the Web — web.dev', u: 'https://web.dev/articles/rendering-on-the-web', k: 'docs' } ] },
+      { id: 'fe-system-design', t: 'Frontend system design: news feed, autocomplete, infinite scroll, image carousel', d: 'Often asked in senior frontend interview loops at product companies.', r: [ { t: 'Rendering on the Web — web.dev', u: 'https://web.dev/articles/rendering-on-the-web', k: 'docs' } ] },
       { id: 'portfolio', t: 'Portfolio: 2–3 polished, deployed, accessible projects with readable code', r: [ { t: 'GitHub Pages documentation', u: 'https://docs.github.com/en/pages', k: 'docs' } ] }
     ] }
   ],
@@ -104,9 +106,11 @@ window.SITE.roadmaps.push(
   related: ['sd-search-autocomplete', 'sd-cdn', 'checklist-coding-round'],
   sources: [
     { t: 'MDN Web Docs', u: 'https://developer.mozilla.org/en-US/', k: 'docs' },
-    { t: 'Learn — web.dev', u: 'https://web.dev/learn', k: 'course' },
-    { t: 'react.dev', u: 'https://react.dev/', k: 'docs' }
-  ]
+    { t: 'Learn — web.dev', u: 'https://web.dev/learn', k: 'course', unverified: true },
+    { t: 'react.dev', u: 'https://react.dev/', k: 'docs', unverified: true }
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 },
 {
   id: 'roadmap-full-stack',
@@ -153,7 +157,8 @@ window.SITE.roadmaps.push(
   sources: [
     { t: 'MDN Web Docs', u: 'https://developer.mozilla.org/en-US/', k: 'docs' },
     { t: 'Node.js — Learn', u: 'https://nodejs.org/en/learn', k: 'docs' }
-  ]
+  ],
+  checked: '2026-12'
 },
 {
   id: 'roadmap-data-engineer',
@@ -199,8 +204,9 @@ window.SITE.roadmaps.push(
   related: ['sd-message-queues', 'sd-sql-vs-nosql', 'sd-sharding'],
   sources: [
     { t: 'Apache Spark documentation', u: 'https://spark.apache.org/docs/latest/', k: 'docs' },
-    { t: 'Data engineering — Wikipedia', u: 'https://en.wikipedia.org/wiki/Data_engineering', k: 'wiki' }
-  ]
+    { t: 'Data engineering — Wikipedia', u: 'https://en.wikipedia.org/wiki/Data_engineering', k: 'wiki', unverified: true }
+  ],
+  checked: '2026-12'
 },
 {
   id: 'roadmap-ml-engineer',
@@ -249,8 +255,9 @@ window.SITE.roadmaps.push(
   sources: [
     { t: 'Google Machine Learning Crash Course', u: 'https://developers.google.com/machine-learning/crash-course', k: 'course' },
     { t: 'scikit-learn', u: 'https://scikit-learn.org/stable/', k: 'docs' },
-    { t: 'PyTorch', u: 'https://pytorch.org/', k: 'official' }
-  ]
+    { t: 'PyTorch', u: 'https://pytorch.org/', k: 'official', unverified: true }
+  ],
+  checked: '2026-12'
 },
 {
   id: 'roadmap-devops-sre',
@@ -298,13 +305,14 @@ window.SITE.roadmaps.push(
   sources: [
     { t: 'Google SRE books', u: 'https://sre.google/books/', k: 'book' },
     { t: 'Kubernetes documentation', u: 'https://kubernetes.io/docs/home/', k: 'docs' }
-  ]
+  ],
+  checked: '2026-12'
 },
 {
   id: 'roadmap-cloud-engineer',
   title: 'Cloud engineer (AWS / Azure / GCP)',
   role: 'Designs, builds and secures workloads on public cloud — networks, compute, storage, identity and cost',
-  summary: 'Learn one cloud deeply (AWS has the most Indian listings; Azure is strong in enterprises and GCCs), with networking, IAM, infrastructure as code, security and FinOps. Certifications help get shortlisted but projects get you hired.',
+  summary: 'Learn one cloud deeply (AWS is widely used; Azure is strong in enterprises and GCCs), with networking, IAM, infrastructure as code, security and FinOps. Certifications help get shortlisted but projects get you hired.',
   stages: [
     { t: 'Cloud fundamentals', items: [
       { id: 'cloud-concepts', t: 'IaaS/PaaS/SaaS, regions and availability zones, shared responsibility model', r: [ { t: 'What is cloud computing? — AWS', u: 'https://aws.amazon.com/what-is-cloud-computing/', k: 'official' } ] },
@@ -330,7 +338,7 @@ window.SITE.roadmaps.push(
       { id: 'ha-dr', t: 'High availability and disaster recovery: multi-AZ, backups, RPO/RTO', r: [ { t: 'Disaster recovery — Wikipedia', u: 'https://en.wikipedia.org/wiki/Disaster_recovery', k: 'wiki' } ] },
       { id: 'cloud-security', t: 'Security: encryption, key management, logging, guardrails', r: [ { t: 'AWS Well-Architected Framework', u: 'https://docs.aws.amazon.com/wellarchitected/latest/framework/welcome.html', k: 'docs' } ] },
       { id: 'finops', t: 'FinOps: tagging, rightsizing, reserved/savings plans, spot', r: [ { t: 'What is FinOps? — FinOps Foundation', u: 'https://www.finops.org/introduction/what-is-finops/', k: 'reference' } ] },
-      { id: 'india-regions', t: 'Data residency and Indian regions (Mumbai, Hyderabad, Pune, Delhi etc.) for regulated workloads', d: 'RBI rules require payment system data to be stored in India — check current guidance.', r: [ { t: 'Reserve Bank of India', u: 'https://www.rbi.org.in/', k: 'gov' } ] }
+      { id: 'india-regions', t: 'Data residency and Indian cloud regions (for example Mumbai and Hyderabad) for regulated workloads', d: 'RBI’s 2018 directive requires payment system data to be stored only in India (limited processing abroad is allowed) — check current guidance.', r: [ { t: 'Reserve Bank of India', u: 'https://www.rbi.org.in/', k: 'gov' } ] }
     ] },
     { t: 'Prove it', items: [
       { id: 'associate-cert', t: 'Associate-level certification (Solutions Architect / AZ-104 / ACE)', r: [ { t: 'Google Cloud certification', u: 'https://cloud.google.com/learn/certification', k: 'official' } ] },
@@ -342,15 +350,17 @@ window.SITE.roadmaps.push(
   tags: ['cloud', 'aws', 'azure', 'gcp', 'terraform'],
   related: ['roadmap-devops-sre', 'sd-scaling', 'sd-replication'],
   sources: [
-    { t: 'AWS Documentation', u: 'https://docs.aws.amazon.com/', k: 'docs' },
+    { t: 'AWS Documentation', u: 'https://docs.aws.amazon.com/', k: 'docs', unverified: true },
     { t: 'Microsoft Learn training', u: 'https://learn.microsoft.com/en-us/training/', k: 'course' },
-    { t: 'Google Cloud documentation', u: 'https://cloud.google.com/docs', k: 'docs' }
-  ]
+    { t: 'Google Cloud documentation', u: 'https://cloud.google.com/docs', k: 'docs', unverified: true }
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 },
 {
   id: 'roadmap-android-engineer',
   title: 'Mobile engineer (Android)',
-  role: 'Builds native Android apps — critical in India where most smartphone users are on Android',
+  role: 'Builds native Android apps — important in India, where Android has a very large share of smartphones',
   summary: 'Kotlin, Jetpack Compose, app architecture, networking and storage, testing and performance on low-end devices, then publishing on Google Play.',
   stages: [
     { t: 'Kotlin and the platform', items: [
@@ -393,7 +403,9 @@ window.SITE.roadmaps.push(
   sources: [
     { t: 'Android Developers', u: 'https://developer.android.com/', k: 'docs' },
     { t: 'Android Developers: courses', u: 'https://developer.android.com/courses', k: 'course' }
-  ]
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 },
 {
   id: 'roadmap-qa-sdet',
@@ -439,7 +451,8 @@ window.SITE.roadmaps.push(
   sources: [
     { t: 'Software testing — Wikipedia', u: 'https://en.wikipedia.org/wiki/Software_testing', k: 'wiki' },
     { t: 'Playwright documentation', u: 'https://playwright.dev/docs/intro', k: 'docs' }
-  ]
+  ],
+  checked: '2026-12'
 },
 {
   id: 'roadmap-engineering-manager',
@@ -447,7 +460,7 @@ window.SITE.roadmaps.push(
   role: 'Leads a team of engineers: people growth, delivery, hiring, process and technical direction',
   summary: 'The jump from senior engineer to manager is a change of job, not a promotion. This path covers the tech-lead bridge, people management, delivery, hiring and organisational skills.',
   stages: [
-    { t: 'Before the switch: tech lead', d: 'Most Indian companies expect 6–10+ years of experience and a tech-lead stint before an EM role.', items: [
+    { t: 'Before the switch: tech lead', d: 'Many Indian companies expect several years of experience and a tech-lead stint before an EM role; the exact bar varies by company.', items: [
       { id: 'decide', t: 'Decide honestly: manager track or senior/staff IC track?', d: 'Both can pay similarly at good companies. Managers trade coding time for people work.', r: [ { t: 'StaffEng', u: 'https://staffeng.com/', k: 'reference' } ] },
       { id: 'design-reviews', t: 'Lead design reviews and write decision records', r: [ { t: 'Architectural Decision Records', u: 'https://adr.github.io/', k: 'reference' } ] },
       { id: 'mentoring', t: 'Mentor 1–2 juniors with regular check-ins', r: [ { t: 'Mentorship — Wikipedia', u: 'https://en.wikipedia.org/wiki/Mentorship', k: 'wiki' } ] },
@@ -486,8 +499,10 @@ window.SITE.roadmaps.push(
   tags: ['management', 'leadership', 'em'],
   related: ['checklist-first-90-days', 'checklist-behavioural-star'],
   sources: [
-    { t: 'Engineering management — Wikipedia', u: 'https://en.wikipedia.org/wiki/Engineering_management', k: 'wiki' },
+    { t: 'Engineering management — Wikipedia', u: 'https://en.wikipedia.org/wiki/Engineering_management', k: 'wiki', unverified: true },
     { t: 'Google SRE books', u: 'https://sre.google/books/', k: 'book' }
-  ]
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 }
 );

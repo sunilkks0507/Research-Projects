@@ -183,10 +183,10 @@ window.SITE_STATS = {
  "career": {
   "entries": 275,
   "scored": 275,
-  "checked": 21,
-  "medium": 30,
-  "pending": 224,
-  "logs": 3,
+  "checked": 26,
+  "medium": 35,
+  "pending": 214,
+  "logs": 4,
   "byCollection": {
    "checklists": {
     "label": "Checklists",
@@ -215,9 +215,9 @@ window.SITE_STATS = {
    "roadmaps": {
     "label": "Roadmaps",
     "entries": 10,
-    "checked": 0,
-    "medium": 0,
-    "pending": 10,
+    "checked": 5,
+    "medium": 5,
+    "pending": 0,
     "scored": true
    },
    "sysdesign": {
@@ -229,6 +229,6 @@ window.SITE_STATS = {
     "scored": true
    }
   },
-  "pct": 18.5
+  "pct": 22.2
  }
 };

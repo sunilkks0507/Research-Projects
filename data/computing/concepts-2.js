@@ -2,6 +2,8 @@
 window.SITE.concepts.push(
 {
   id: 'osi-and-tcp-ip-layers',
+  confidence: 'medium',
+  checked: '2026-12',
   title: 'Network layers: the OSI and TCP/IP models',
   category: 'networking',
   summary: 'Networking is split into layers, each solving one problem and relying on the layer below — from signals on a wire, up through addressing and reliable delivery, to applications like the web.',
@@ -16,13 +18,15 @@ window.SITE.concepts.push(
   tags: ['networking', 'osi', 'beginner'],
   related: ['packets-and-packet-switching', 'ip-addresses-and-subnets', 'tcp-handshake-and-reliability', 'http-and-https'],
   sources: [
-    { t: 'OSI model — Wikipedia', u: 'https://en.wikipedia.org/wiki/OSI_model', k: 'wiki' },
-    { t: 'Internet protocol suite — Wikipedia', u: 'https://en.wikipedia.org/wiki/Internet_protocol_suite', k: 'wiki' },
-    { t: 'RFC 1122: Requirements for Internet Hosts — Communication Layers', u: 'https://www.rfc-editor.org/rfc/rfc1122', k: 'reference' }
+    { t: 'OSI model — Wikipedia', u: 'https://en.wikipedia.org/wiki/OSI_model', k: 'wiki', unverified: true },
+    { t: 'Internet protocol suite — Wikipedia', u: 'https://en.wikipedia.org/wiki/Internet_protocol_suite', k: 'wiki', unverified: true },
+    { t: 'RFC 1122: Requirements for Internet Hosts — Communication Layers', u: 'https://www.rfc-editor.org/rfc/rfc1122', k: 'reference', unverified: true }
   ]
 },
 {
   id: 'packets-and-packet-switching',
+  confidence: 'medium',
+  checked: '2026-12',
   title: 'Packets and packet switching',
   category: 'networking',
   summary: 'The internet chops data into small packets that travel independently, sharing links with everyone else’s packets, and are reassembled at the destination. This is packet switching — the core idea behind ARPANET and the internet.',
@@ -38,12 +42,14 @@ window.SITE.concepts.push(
   tags: ['networking', 'packets', 'history'],
   related: ['osi-and-tcp-ip-layers', 'routing-and-bgp', 'tcp-handshake-and-reliability', 'congestion-control'],
   sources: [
-    { t: 'Packet switching — Wikipedia', u: 'https://en.wikipedia.org/wiki/Packet_switching', k: 'wiki' },
-    { t: 'Network packet — Wikipedia', u: 'https://en.wikipedia.org/wiki/Network_packet', k: 'wiki' }
+    { t: 'Packet switching — Wikipedia', u: 'https://en.wikipedia.org/wiki/Packet_switching', k: 'wiki', unverified: true },
+    { t: 'Network packet — Wikipedia', u: 'https://en.wikipedia.org/wiki/Network_packet', k: 'wiki', unverified: true }
   ]
 },
 {
   id: 'ip-addresses-and-subnets',
+  confidence: 'medium',
+  checked: '2026-12',
   title: 'IP addresses, subnets and CIDR',
   category: 'networking',
   summary: 'Every device on an IP network needs an address. An IPv4 address is 32 bits written as four numbers; a subnet groups addresses that share a prefix, written in CIDR notation like 192.168.1.0/24.',
@@ -59,20 +65,21 @@ window.SITE.concepts.push(
   tags: ['networking', 'ip', 'subnetting'],
   related: ['bits-and-bytes', 'nat', 'ipv6', 'routing-and-bgp', 'osi-and-tcp-ip-layers'],
   sources: [
-    { t: 'IP address — Wikipedia', u: 'https://en.wikipedia.org/wiki/IP_address', k: 'wiki' },
-    { t: 'Classless Inter-Domain Routing — Wikipedia', u: 'https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing', k: 'wiki' },
-    { t: 'RFC 1918: Address Allocation for Private Internets', u: 'https://www.rfc-editor.org/rfc/rfc1918', k: 'reference' }
+    { t: 'IP address — Wikipedia', u: 'https://en.wikipedia.org/wiki/IP_address', k: 'wiki', unverified: true },
+    { t: 'Classless Inter-Domain Routing — Wikipedia', u: 'https://en.wikipedia.org/wiki/Classless_Inter-Domain_Routing', k: 'wiki', unverified: true },
+    { t: 'RFC 1918: Address Allocation for Private Internets', u: 'https://www.rfc-editor.org/rfc/rfc1918', k: 'reference', unverified: true }
   ]
 },
 {
   id: 'routing-and-bgp',
+  checked: '2026-12',
   title: 'Routing and BGP: how the internet finds paths',
   category: 'networking',
   summary: 'Routers forward each packet one hop closer to its destination using routing tables. Inside a network, protocols like OSPF compute shortest paths; between the tens of thousands of networks that make up the internet, BGP exchanges reachability and policy.',
   body: [
     'A long road trip is a series of local decisions: at each junction a signboard says which way to the next town. No single sign knows the whole route. Routers work the same way: each looks at a packet’s destination address and picks the **next hop** from its **routing table**, choosing the most specific matching prefix (**longest-prefix match**).',
     'Routing tables are filled in by **routing protocols**. Inside one organisation’s network, **interior** protocols such as **OSPF** or **IS-IS** let routers share the state of their links and each compute shortest paths (using algorithms like Dijkstra’s). When a link fails, they notice within seconds and recompute.',
-    'The internet is a network of networks — tens of thousands of **autonomous systems (AS)**, each an ISP, cloud provider, university or large company with its own AS number. They connect using the **Border Gateway Protocol (BGP)**, whose current version 4 dates from the mid-1990s. Each AS announces which IP prefixes it can reach, and neighbours pass these announcements along with the list of ASes the route passes through (the **AS path**).',
+    'The internet is a network of networks — tens of thousands of **autonomous systems (AS)**, each an ISP, cloud provider, university or large company with its own AS number. They connect using the **Border Gateway Protocol (BGP)**, whose current version 4 dates from the mid-1990s (RFC 4271, 2006, is the current specification). Each AS announces which IP prefixes it can reach, and neighbours pass these announcements along with the list of ASes the route passes through (the **AS path**).',
     'BGP is about **policy** more than shortest distance: networks prefer routes through customers (who pay them) over peers and providers, and connect at **internet exchange points (IXPs)** to swap traffic cheaply. BGP largely trusts what neighbours announce, so mistakes or attacks can **hijack** or **leak** routes, sending traffic the wrong way. Security add-ons like **RPKI** let networks cryptographically check who may announce a prefix.',
     'Why it matters: BGP is the glue of the global internet. Major outages have been caused by BGP errors — in October 2021, Facebook, Instagram and WhatsApp disappeared for several hours after a configuration change withdrew the routes to their own DNS servers. Understanding routing explains why some sites are slow from India (traffic detours abroad) and why IXPs and local caches matter.'
   ],
@@ -81,13 +88,15 @@ window.SITE.concepts.push(
   tags: ['networking', 'routing', 'bgp'],
   related: ['packets-and-packet-switching', 'ip-addresses-and-subnets', 'dns', 'ddos-attacks'],
   sources: [
-    { t: 'Border Gateway Protocol — Wikipedia', u: 'https://en.wikipedia.org/wiki/Border_Gateway_Protocol', k: 'wiki' },
+    { t: 'Border Gateway Protocol — Wikipedia', u: 'https://en.wikipedia.org/wiki/Border_Gateway_Protocol', k: 'wiki', unverified: true },
     { t: 'RFC 4271: A Border Gateway Protocol 4 (BGP-4)', u: 'https://www.rfc-editor.org/rfc/rfc4271', k: 'reference' },
-    { t: 'Routing — Wikipedia', u: 'https://en.wikipedia.org/wiki/Routing', k: 'wiki' }
+    { t: 'Routing — Wikipedia', u: 'https://en.wikipedia.org/wiki/Routing', k: 'wiki', unverified: true }
   ]
 },
 {
   id: 'dns',
+  confidence: 'medium',
+  checked: '2026-12',
   title: 'DNS: the internet’s phone book',
   category: 'networking',
   summary: 'The Domain Name System turns names people remember, like www.irctc.co.in, into IP addresses computers use. It is a worldwide, distributed, heavily cached database run by thousands of organisations.',
@@ -103,13 +112,14 @@ window.SITE.concepts.push(
   tags: ['networking', 'dns', 'beginner'],
   related: ['how-the-web-works', 'cdns', 'udp', 'email-smtp', 'routing-and-bgp'],
   sources: [
-    { t: 'Domain Name System — Wikipedia', u: 'https://en.wikipedia.org/wiki/Domain_Name_System', k: 'wiki' },
-    { t: 'RFC 1034: Domain Names — Concepts and Facilities', u: 'https://www.rfc-editor.org/rfc/rfc1034', k: 'reference' },
-    { t: 'Root Servers — IANA', u: 'https://www.iana.org/domains/root/servers', k: 'official' }
+    { t: 'Domain Name System — Wikipedia', u: 'https://en.wikipedia.org/wiki/Domain_Name_System', k: 'wiki', unverified: true },
+    { t: 'RFC 1034: Domain Names — Concepts and Facilities', u: 'https://www.rfc-editor.org/rfc/rfc1034', k: 'reference', unverified: true },
+    { t: 'Root Servers — IANA', u: 'https://www.iana.org/domains/root/servers', k: 'official', unverified: true }
   ]
 },
 {
   id: 'tcp-handshake-and-reliability',
+  checked: '2026-12',
   title: 'TCP: the handshake and reliable delivery',
   category: 'networking',
   summary: 'TCP turns the internet’s unreliable packet delivery into a reliable, ordered stream of bytes between two programs. It opens connections with a three-way handshake and uses sequence numbers, acknowledgements and retransmissions.',
@@ -125,12 +135,14 @@ window.SITE.concepts.push(
   tags: ['networking', 'tcp', 'transport'],
   related: ['udp', 'congestion-control', 'osi-and-tcp-ip-layers', 'tls', 'ports-and-sockets'],
   sources: [
-    { t: 'Transmission Control Protocol — Wikipedia', u: 'https://en.wikipedia.org/wiki/Transmission_Control_Protocol', k: 'wiki' },
+    { t: 'Transmission Control Protocol — Wikipedia', u: 'https://en.wikipedia.org/wiki/Transmission_Control_Protocol', k: 'wiki', unverified: true },
     { t: 'RFC 9293: Transmission Control Protocol (TCP)', u: 'https://www.rfc-editor.org/rfc/rfc9293', k: 'reference' }
   ]
 },
 {
   id: 'udp',
+  confidence: 'medium',
+  checked: '2026-12',
   title: 'UDP: fast, simple, no guarantees',
   category: 'networking',
   summary: 'UDP sends independent messages (datagrams) with no handshake, no acknowledgements and no ordering. It is used where speed matters more than perfection — voice, video, games, DNS — and as the base for QUIC.',
@@ -145,13 +157,15 @@ window.SITE.concepts.push(
   tags: ['networking', 'udp', 'transport'],
   related: ['tcp-handshake-and-reliability', 'dns', 'http-and-https', 'ddos-attacks'],
   sources: [
-    { t: 'User Datagram Protocol — Wikipedia', u: 'https://en.wikipedia.org/wiki/User_Datagram_Protocol', k: 'wiki' },
-    { t: 'RFC 768: User Datagram Protocol', u: 'https://www.rfc-editor.org/rfc/rfc768', k: 'reference' },
-    { t: 'RFC 9000: QUIC', u: 'https://www.rfc-editor.org/rfc/rfc9000', k: 'reference' }
+    { t: 'User Datagram Protocol — Wikipedia', u: 'https://en.wikipedia.org/wiki/User_Datagram_Protocol', k: 'wiki', unverified: true },
+    { t: 'RFC 768: User Datagram Protocol', u: 'https://www.rfc-editor.org/rfc/rfc768', k: 'reference', unverified: true },
+    { t: 'RFC 9000: QUIC', u: 'https://www.rfc-editor.org/rfc/rfc9000', k: 'reference', unverified: true }
   ]
 },
 {
   id: 'congestion-control',
+  confidence: 'medium',
+  checked: '2026-12',
   title: 'Congestion control: sharing the network fairly',
   category: 'networking',
   summary: 'If every sender blasted data as fast as possible, routers would overflow and the network would collapse. TCP congestion control makes each sender probe for spare capacity, then back off when it sees loss or delay.',
@@ -167,12 +181,14 @@ window.SITE.concepts.push(
   tags: ['networking', 'tcp', 'performance'],
   related: ['tcp-handshake-and-reliability', 'packets-and-packet-switching', 'latency-and-bandwidth', 'udp'],
   sources: [
-    { t: 'TCP congestion control — Wikipedia', u: 'https://en.wikipedia.org/wiki/TCP_congestion_control', k: 'wiki' },
-    { t: 'RFC 5681: TCP Congestion Control', u: 'https://www.rfc-editor.org/rfc/rfc5681', k: 'reference' }
+    { t: 'TCP congestion control — Wikipedia', u: 'https://en.wikipedia.org/wiki/TCP_congestion_control', k: 'wiki', unverified: true },
+    { t: 'RFC 5681: TCP Congestion Control', u: 'https://www.rfc-editor.org/rfc/rfc5681', k: 'reference', unverified: true }
   ]
 },
 {
   id: 'http-and-https',
+  confidence: 'medium',
+  checked: '2026-12',
   title: 'HTTP and HTTPS',
   category: 'web',
   summary: 'HTTP is the request–response language browsers and servers speak: the client asks for a resource with a method and headers, the server replies with a status code, headers and a body. HTTPS is the same thing inside an encrypted TLS connection.',
@@ -187,19 +203,20 @@ window.SITE.concepts.push(
   tags: ['web', 'http', 'beginner'],
   related: ['tls', 'how-the-web-works', 'apis-and-rest', 'tcp-handshake-and-reliability', 'cdns'],
   sources: [
-    { t: 'HTTP — MDN Web Docs', u: 'https://developer.mozilla.org/en-US/docs/Web/HTTP', k: 'docs' },
-    { t: 'HTTP — Wikipedia', u: 'https://en.wikipedia.org/wiki/HTTP', k: 'wiki' },
-    { t: 'RFC 9110: HTTP Semantics', u: 'https://www.rfc-editor.org/rfc/rfc9110', k: 'reference' }
+    { t: 'HTTP — MDN Web Docs', u: 'https://developer.mozilla.org/en-US/docs/Web/HTTP', k: 'docs', unverified: true },
+    { t: 'HTTP — Wikipedia', u: 'https://en.wikipedia.org/wiki/HTTP', k: 'wiki', unverified: true },
+    { t: 'RFC 9110: HTTP Semantics', u: 'https://www.rfc-editor.org/rfc/rfc9110', k: 'reference', unverified: true }
   ]
 },
 {
   id: 'tls',
+  checked: '2026-12',
   title: 'TLS: how HTTPS keeps connections private',
   category: 'security',
   summary: 'TLS (Transport Layer Security) wraps a connection in encryption and integrity checks and authenticates the server with a certificate. TLS 1.3 sets this up in a single round trip using key exchange plus digital signatures.',
   body: [
     'Two strangers want to whisper secrets across a crowded room where anyone may be listening, and one of them must also prove they are who they claim. **TLS** solves both problems: it lets a browser and a server agree on secret keys in public, check the server’s identity, then talk privately.',
-    'TLS grew out of Netscape’s **SSL** (mid-1990s); SSL and early TLS versions are now considered insecure, and the current version is **TLS 1.3** (RFC 8446, 2018). It sits between TCP (or QUIC) and the application, so the same protection is used for HTTPS, secure email, VPNs and APIs.',
+    'TLS grew out of Netscape’s **SSL** (mid-1990s); SSL and early TLS versions are now considered insecure, and the current version is **TLS 1.3** (RFC 8446, 2018; revised in July 2026 as RFC 9846, which keeps the same version number). It sits between TCP (or QUIC) and the application, so the same protection is used for HTTPS, secure email, VPNs and APIs.',
     'In the **TLS 1.3 handshake**, the client sends a **ClientHello** listing supported cipher suites and a **key share** for an (elliptic-curve) **Diffie–Hellman** exchange. The server replies with its own key share; now both can compute the same shared secret without it ever crossing the wire. The server then sends its **certificate** and a **signature** proving it holds the matching private key, plus a *Finished* message. The client checks the certificate chain up to a trusted **certificate authority** and that the name matches the site. All this takes one round trip; with resumption, repeat visits can even send data immediately (“0-RTT”).',
     'After the handshake, data is protected with fast **symmetric** encryption such as **AES-GCM** or **ChaCha20-Poly1305**, which also detects tampering. Because a fresh Diffie–Hellman key is made each time, TLS 1.3 provides **forward secrecy**: stealing the server’s long-term key later does not decrypt past recorded sessions.',
     'Why it matters: TLS is what the padlock in your browser means. It protects passwords, UPI and card details, and private messages from eavesdroppers on public Wi-Fi or compromised networks. It does *not* mean a site is trustworthy — phishing sites can have valid certificates too; it only means your connection reaches the named domain privately.'
@@ -209,12 +226,14 @@ window.SITE.concepts.push(
   tags: ['security', 'tls', 'https', 'encryption'],
   related: ['http-and-https', 'public-key-cryptography', 'digital-signatures-and-certificates', 'symmetric-encryption', 'encryption-at-rest-and-in-transit'],
   sources: [
-    { t: 'Transport Layer Security — Wikipedia', u: 'https://en.wikipedia.org/wiki/Transport_Layer_Security', k: 'wiki' },
+    { t: 'Transport Layer Security — Wikipedia', u: 'https://en.wikipedia.org/wiki/Transport_Layer_Security', k: 'wiki', unverified: true },
     { t: 'RFC 8446: The Transport Layer Security (TLS) Protocol Version 1.3', u: 'https://www.rfc-editor.org/rfc/rfc8446', k: 'reference' }
   ]
 },
 {
   id: 'how-the-web-works',
+  confidence: 'medium',
+  checked: '2026-12',
   title: 'What happens when you type a URL and press Enter',
   category: 'web',
   summary: 'Loading a web page chains together DNS, TCP or QUIC, TLS, HTTP, servers and databases, and finally the browser’s rendering engine — usually in well under a second.',
@@ -229,13 +248,15 @@ window.SITE.concepts.push(
   tags: ['web', 'browser', 'interview'],
   related: ['dns', 'tcp-handshake-and-reliability', 'tls', 'http-and-https', 'cdns', 'load-balancing'],
   sources: [
-    { t: 'World Wide Web — Wikipedia', u: 'https://en.wikipedia.org/wiki/World_Wide_Web', k: 'wiki' },
-    { t: 'Web browser — Wikipedia', u: 'https://en.wikipedia.org/wiki/Web_browser', k: 'wiki' },
-    { t: 'MDN Web Docs', u: 'https://developer.mozilla.org/en-US/', k: 'docs' }
+    { t: 'World Wide Web — Wikipedia', u: 'https://en.wikipedia.org/wiki/World_Wide_Web', k: 'wiki', unverified: true },
+    { t: 'Web browser — Wikipedia', u: 'https://en.wikipedia.org/wiki/Web_browser', k: 'wiki', unverified: true },
+    { t: 'MDN Web Docs', u: 'https://developer.mozilla.org/en-US/', k: 'docs', unverified: true }
   ]
 },
 {
   id: 'cdns',
+  confidence: 'medium',
+  checked: '2026-12',
   title: 'Content delivery networks (CDNs)',
   category: 'web',
   summary: 'A CDN keeps copies of a website’s content on servers spread around the world, so each user is served from somewhere nearby — faster pages, less load on the origin server and better protection from attacks.',
@@ -250,12 +271,14 @@ window.SITE.concepts.push(
   tags: ['web', 'performance', 'caching'],
   related: ['caching-and-lru', 'dns', 'http-and-https', 'ddos-attacks', 'latency-and-bandwidth'],
   sources: [
-    { t: 'Content delivery network — Wikipedia', u: 'https://en.wikipedia.org/wiki/Content_delivery_network', k: 'wiki' },
-    { t: 'HTTP caching — MDN Web Docs', u: 'https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching', k: 'docs' }
+    { t: 'Content delivery network — Wikipedia', u: 'https://en.wikipedia.org/wiki/Content_delivery_network', k: 'wiki', unverified: true },
+    { t: 'HTTP caching — MDN Web Docs', u: 'https://developer.mozilla.org/en-US/docs/Web/HTTP/Caching', k: 'docs', unverified: true }
   ]
 },
 {
   id: 'nat',
+  confidence: 'medium',
+  checked: '2026-12',
   title: 'NAT: many devices, one public address',
   category: 'networking',
   summary: 'Network Address Translation lets a whole home or office share a single public IPv4 address. The router rewrites addresses and ports on the way out and remembers the mapping to send replies back to the right device.',
@@ -270,12 +293,13 @@ window.SITE.concepts.push(
   tags: ['networking', 'ipv4', 'nat'],
   related: ['ip-addresses-and-subnets', 'ipv6', 'firewalls-and-zero-trust', 'ports-and-sockets'],
   sources: [
-    { t: 'Network address translation — Wikipedia', u: 'https://en.wikipedia.org/wiki/Network_address_translation', k: 'wiki' },
-    { t: 'RFC 3022: Traditional IP Network Address Translator', u: 'https://www.rfc-editor.org/rfc/rfc3022', k: 'reference' }
+    { t: 'Network address translation — Wikipedia', u: 'https://en.wikipedia.org/wiki/Network_address_translation', k: 'wiki', unverified: true },
+    { t: 'RFC 3022: Traditional IP Network Address Translator', u: 'https://www.rfc-editor.org/rfc/rfc3022', k: 'reference', unverified: true }
   ]
 },
 {
   id: 'wifi-and-mobile-networks',
+  checked: '2026-12',
   title: 'Wi-Fi and mobile networks (4G/5G) basics',
   category: 'networking',
   summary: 'Wi-Fi connects devices to a nearby router over short-range radio; mobile networks connect phones to cell towers run by operators. Both turn bits into radio waves and share limited airwaves among many users.',
@@ -291,18 +315,20 @@ window.SITE.concepts.push(
   related: ['osi-and-tcp-ip-layers', 'nat', 'latency-and-bandwidth'],
   sources: [
     { t: 'Wi-Fi — Wikipedia', u: 'https://en.wikipedia.org/wiki/Wi-Fi', k: 'wiki' },
-    { t: 'Cellular network — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cellular_network', k: 'wiki' },
-    { t: '5G — Wikipedia', u: 'https://en.wikipedia.org/wiki/5G', k: 'wiki' }
+    { t: 'Cellular network — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cellular_network', k: 'wiki', unverified: true },
+    { t: '5G — Wikipedia', u: 'https://en.wikipedia.org/wiki/5G', k: 'wiki', unverified: true }
   ]
 },
 {
   id: 'ipv6',
+  confidence: 'medium',
+  checked: '2026-12',
   title: 'IPv6: the internet’s bigger address space',
   category: 'networking',
   summary: 'IPv6 uses 128-bit addresses instead of IPv4’s 32 bits — enough for every device to have its own global address. It has been rolling out alongside IPv4 for years, and India is one of the leading countries in adoption.',
   body: [
     'If a city’s phone numbers had only 4 digits, it would run out once it grew past 10,000 phones, and people would start sharing numbers through switchboards. Moving to 10-digit numbers fixes the problem for good. **IPv6** is that upgrade for internet addresses.',
-    'IPv4’s 32 bits allow about 4.3 billion addresses; the regional registries ran out of fresh IPv4 blocks between 2011 and 2019. **IPv6**, standardised in the late 1990s (current spec RFC 8200), uses **128-bit** addresses — about 3.4 × 10³⁸, more than enough to give every device on Earth trillions of addresses. Addresses are written as eight groups of four hex digits, e.g. `2001:0db8:0000:0000:0000:ff00:0042:8329`, shortened by dropping leading zeros and replacing one run of zero groups with `::` → `2001:db8::ff00:42:8329`.',
+    'IPv4’s 32 bits allow about 4.3 billion addresses; the central IANA pool ran out in 2011 and four of the five regional registries (APNIC, RIPE NCC, LACNIC, ARIN) had exhausted their free pools by 2015, with AFRINIC close behind. **IPv6**, standardised in the late 1990s (current spec RFC 8200), uses **128-bit** addresses — about 3.4 × 10³⁸, more than enough to give every device on Earth trillions of addresses. Addresses are written as eight groups of four hex digits, e.g. `2001:0db8:0000:0000:0000:ff00:0042:8329`, shortened by dropping leading zeros and replacing one run of zero groups with `::` → `2001:db8::ff00:42:8329`.',
     'IPv6 also simplifies some things: a cleaner fixed-size header, no fragmentation by routers, and **SLAAC** (stateless address autoconfiguration) so devices can create their own addresses from the network prefix. A typical home gets a whole **/64** or larger block. `::1` is the IPv6 localhost.',
     'IPv6 is not directly compatible with IPv4, so the internet runs both side by side (**dual stack**), with translation (NAT64) where needed. Browsers try both and use whichever connects first (“Happy Eyeballs”). Adoption has been slow globally but is high in India, largely because large mobile networks such as Jio deployed IPv6 extensively; Google’s public statistics have shown a large share of Indian users reaching it over IPv6.',
     'Why it matters: IPv6 removes the need for NAT, simplifies peer-to-peer connections and the Internet of Things, and avoids the rising cost of scarce IPv4 addresses. Engineers need to remember it in firewalls, logs, allow-lists and code that assumes addresses look like `a.b.c.d`.'
@@ -312,13 +338,15 @@ window.SITE.concepts.push(
   tags: ['networking', 'ipv6'],
   related: ['ip-addresses-and-subnets', 'nat', 'bits-and-bytes'],
   sources: [
-    { t: 'IPv6 — Wikipedia', u: 'https://en.wikipedia.org/wiki/IPv6', k: 'wiki' },
-    { t: 'RFC 8200: Internet Protocol, Version 6 (IPv6) Specification', u: 'https://www.rfc-editor.org/rfc/rfc8200', k: 'reference' },
-    { t: 'IPv6 adoption statistics — Google', u: 'https://www.google.com/intl/en/ipv6/statistics.html', k: 'dataset' }
+    { t: 'IPv6 — Wikipedia', u: 'https://en.wikipedia.org/wiki/IPv6', k: 'wiki', unverified: true },
+    { t: 'RFC 8200: Internet Protocol, Version 6 (IPv6) Specification', u: 'https://www.rfc-editor.org/rfc/rfc8200', k: 'reference', unverified: true },
+    { t: 'IPv6 adoption statistics — Google', u: 'https://www.google.com/intl/en/ipv6/statistics.html', k: 'dataset', unverified: true }
   ]
 },
 {
   id: 'email-smtp',
+  confidence: 'medium',
+  checked: '2026-12',
   title: 'How email works: SMTP, IMAP and friends',
   category: 'networking',
   summary: 'Email is a relay system: your mail app hands a message to a server using SMTP, servers pass it along to the recipient’s domain (found via DNS MX records), and the recipient reads it with IMAP or a web app. SPF, DKIM and DMARC fight spoofing.',
@@ -333,13 +361,15 @@ window.SITE.concepts.push(
   tags: ['email', 'smtp', 'dns'],
   related: ['dns', 'phishing-and-social-engineering', 'digital-signatures-and-certificates', 'ports-and-sockets'],
   sources: [
-    { t: 'Simple Mail Transfer Protocol — Wikipedia', u: 'https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol', k: 'wiki' },
-    { t: 'RFC 5321: Simple Mail Transfer Protocol', u: 'https://www.rfc-editor.org/rfc/rfc5321', k: 'reference' },
-    { t: 'DMARC — Wikipedia', u: 'https://en.wikipedia.org/wiki/DMARC', k: 'wiki' }
+    { t: 'Simple Mail Transfer Protocol — Wikipedia', u: 'https://en.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol', k: 'wiki', unverified: true },
+    { t: 'RFC 5321: Simple Mail Transfer Protocol', u: 'https://www.rfc-editor.org/rfc/rfc5321', k: 'reference', unverified: true },
+    { t: 'DMARC — Wikipedia', u: 'https://en.wikipedia.org/wiki/DMARC', k: 'wiki', unverified: true }
   ]
 },
 {
   id: 'ports-and-sockets',
+  confidence: 'medium',
+  checked: '2026-12',
   title: 'Ports and sockets',
   category: 'networking',
   summary: 'An IP address gets data to the right machine; a port number gets it to the right program on that machine. A socket is the software endpoint a program uses to send and receive over the network.',
@@ -354,13 +384,15 @@ window.SITE.concepts.push(
   tags: ['networking', 'tcp', 'udp'],
   related: ['tcp-handshake-and-reliability', 'udp', 'nat', 'firewalls-and-zero-trust', 'system-calls'],
   sources: [
-    { t: 'Port (computer networking) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Port_(computer_networking)', k: 'wiki' },
-    { t: 'Network socket — Wikipedia', u: 'https://en.wikipedia.org/wiki/Network_socket', k: 'wiki' },
-    { t: 'Service Name and Transport Protocol Port Number Registry — IANA', u: 'https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml', k: 'reference' }
+    { t: 'Port (computer networking) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Port_(computer_networking)', k: 'wiki', unverified: true },
+    { t: 'Network socket — Wikipedia', u: 'https://en.wikipedia.org/wiki/Network_socket', k: 'wiki', unverified: true },
+    { t: 'Service Name and Transport Protocol Port Number Registry — IANA', u: 'https://www.iana.org/assignments/service-names-port-numbers/service-names-port-numbers.xhtml', k: 'reference', unverified: true }
   ]
 },
 {
   id: 'latency-and-bandwidth',
+  confidence: 'medium',
+  checked: '2026-12',
   title: 'Latency vs bandwidth',
   category: 'networking',
   summary: 'Bandwidth is how much data a link can carry per second; latency is how long one piece of data takes to get across. A fat pipe does not help if every request has to wait for a long round trip.',
@@ -376,12 +408,14 @@ window.SITE.concepts.push(
   tags: ['networking', 'performance'],
   related: ['congestion-control', 'cdns', 'tcp-handshake-and-reliability', 'wifi-and-mobile-networks'],
   sources: [
-    { t: 'Latency (engineering) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Latency_(engineering)', k: 'wiki' },
-    { t: 'Bandwidth-delay product — Wikipedia', u: 'https://en.wikipedia.org/wiki/Bandwidth-delay_product', k: 'wiki' }
+    { t: 'Latency (engineering) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Latency_(engineering)', k: 'wiki', unverified: true },
+    { t: 'Bandwidth-delay product — Wikipedia', u: 'https://en.wikipedia.org/wiki/Bandwidth-delay_product', k: 'wiki', unverified: true }
   ]
 },
 {
   id: 'load-balancing',
+  confidence: 'medium',
+  checked: '2026-12',
   title: 'Load balancing',
   category: 'distributed',
   summary: 'A load balancer sits in front of a group of servers and spreads incoming requests across them, skipping unhealthy ones. It lets a service grow by adding servers and survive when some fail.',
@@ -397,12 +431,14 @@ window.SITE.concepts.push(
   tags: ['scalability', 'system-design'],
   related: ['microservices', 'consistent-hashing', 'cdns', 'caching-and-lru', 'how-the-web-works'],
   sources: [
-    { t: 'Load balancing (computing) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Load_balancing_(computing)', k: 'wiki' },
-    { t: 'NGINX documentation: HTTP load balancing', u: 'https://docs.nginx.com/nginx/admin-guide/load-balancer/http-load-balancer/', k: 'docs' }
+    { t: 'Load balancing (computing) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Load_balancing_(computing)', k: 'wiki', unverified: true },
+    { t: 'NGINX documentation: HTTP load balancing', u: 'https://docs.nginx.com/nginx/admin-guide/load-balancer/http-load-balancer/', k: 'docs', unverified: true }
   ]
 },
 {
   id: 'message-queues',
+  confidence: 'medium',
+  checked: '2026-12',
   title: 'Message queues and event streams',
   category: 'distributed',
   summary: 'A message queue lets one part of a system drop off work for another to pick up later. It decouples services, absorbs traffic spikes and makes retries possible. Event streams like Kafka keep an ordered log that many consumers can read.',
@@ -417,8 +453,8 @@ window.SITE.concepts.push(
   tags: ['distributed', 'async', 'system-design'],
   related: ['microservices', 'serverless', 'sharding-and-replication'],
   sources: [
-    { t: 'Message queue — Wikipedia', u: 'https://en.wikipedia.org/wiki/Message_queue', k: 'wiki' },
-    { t: 'Apache Kafka documentation', u: 'https://kafka.apache.org/documentation/', k: 'docs' }
+    { t: 'Message queue — Wikipedia', u: 'https://en.wikipedia.org/wiki/Message_queue', k: 'wiki', unverified: true },
+    { t: 'Apache Kafka documentation', u: 'https://kafka.apache.org/documentation/', k: 'docs', unverified: true }
   ]
 }
 );

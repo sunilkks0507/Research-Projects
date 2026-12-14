@@ -2,6 +2,7 @@
 window.SITE.concepts.push(
 {
   id: 'bits-and-bytes',
+  confidence: 'medium', checked: '2026-12',
   title: 'Bits and bytes: how computers store everything as numbers',
   category: 'hardware',
   summary: 'A bit is a single 0 or 1; eight bits make a byte. Every photo, song, message and program is ultimately a long pattern of bits that software agrees how to interpret.',
@@ -19,12 +20,13 @@ window.SITE.concepts.push(
   tags: ['binary', 'encoding', 'beginner'],
   related: ['how-a-cpu-runs-code', 'ip-addresses-and-subnets'],
   sources: [
-    { t: 'Bit — Wikipedia', u: 'https://en.wikipedia.org/wiki/Bit', k: 'wiki' },
-    { t: 'Two’s complement — Wikipedia', u: 'https://en.wikipedia.org/wiki/Two%27s_complement', k: 'wiki' }
+    { t: 'Bit — Wikipedia', u: 'https://en.wikipedia.org/wiki/Bit', k: 'wiki', unverified: true },
+    { t: 'Two’s complement — Wikipedia', u: 'https://en.wikipedia.org/wiki/Two%27s_complement', k: 'wiki', unverified: true }
   ]
 },
 {
   id: 'how-a-cpu-runs-code',
+  confidence: 'medium', checked: '2026-12',
   title: 'How a CPU runs code: fetch, decode, execute',
   category: 'hardware',
   summary: 'A CPU repeatedly fetches the next instruction from memory, decodes what it means, executes it and moves on — billions of times a second. Everything a program does is built from these tiny steps.',
@@ -39,12 +41,13 @@ window.SITE.concepts.push(
   tags: ['cpu', 'architecture', 'beginner'],
   related: ['bits-and-bytes', 'memory-hierarchy-and-caching', 'compilers-and-interpreters', 'processes-and-threads'],
   sources: [
-    { t: 'Central processing unit — Wikipedia', u: 'https://en.wikipedia.org/wiki/Central_processing_unit', k: 'wiki' },
-    { t: 'Instruction cycle — Wikipedia', u: 'https://en.wikipedia.org/wiki/Instruction_cycle', k: 'wiki' }
+    { t: 'Central processing unit — Wikipedia', u: 'https://en.wikipedia.org/wiki/Central_processing_unit', k: 'wiki', unverified: true },
+    { t: 'Instruction cycle — Wikipedia', u: 'https://en.wikipedia.org/wiki/Instruction_cycle', k: 'wiki', unverified: true }
   ]
 },
 {
   id: 'memory-hierarchy-and-caching',
+  confidence: 'medium', checked: '2026-12',
   title: 'The memory hierarchy and CPU caches',
   category: 'hardware',
   summary: 'Computers use layers of storage — registers, caches, RAM, SSD/disk — from tiny-and-fast to huge-and-slow. Caches keep recently used data close to the CPU so it rarely has to wait.',
@@ -59,12 +62,13 @@ window.SITE.concepts.push(
   tags: ['cache', 'memory', 'performance'],
   related: ['how-a-cpu-runs-code', 'virtual-memory', 'caching-and-lru', 'cdns'],
   sources: [
-    { t: 'Memory hierarchy — Wikipedia', u: 'https://en.wikipedia.org/wiki/Memory_hierarchy', k: 'wiki' },
-    { t: 'CPU cache — Wikipedia', u: 'https://en.wikipedia.org/wiki/CPU_cache', k: 'wiki' }
+    { t: 'Memory hierarchy — Wikipedia', u: 'https://en.wikipedia.org/wiki/Memory_hierarchy', k: 'wiki', unverified: true },
+    { t: 'CPU cache — Wikipedia', u: 'https://en.wikipedia.org/wiki/CPU_cache', k: 'wiki', unverified: true }
   ]
 },
 {
   id: 'processes-and-threads',
+  confidence: 'medium', checked: '2026-12',
   title: 'Processes and threads',
   category: 'os',
   summary: 'A process is a running program with its own private memory; a thread is one line of execution inside a process. Processes isolate programs from each other, threads let one program do several things at once.',
@@ -79,13 +83,14 @@ window.SITE.concepts.push(
   tags: ['os', 'concurrency', 'beginner'],
   related: ['cpu-scheduling', 'virtual-memory', 'concurrency-and-locks', 'system-calls'],
   sources: [
-    { t: 'Process (computing) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Process_(computing)', k: 'wiki' },
-    { t: 'Thread (computing) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Thread_(computing)', k: 'wiki' },
+    { t: 'Process (computing) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Process_(computing)', k: 'wiki', unverified: true },
+    { t: 'Thread (computing) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Thread_(computing)', k: 'wiki', unverified: true },
     { t: 'Operating Systems: Three Easy Pieces (free book)', u: 'https://pages.cs.wisc.edu/~remzi/OSTEP/', k: 'book' }
   ]
 },
 {
   id: 'cpu-scheduling',
+  checked: '2026-12',
   title: 'CPU scheduling: who runs next?',
   category: 'os',
   summary: 'With far more runnable threads than CPU cores, the operating system’s scheduler decides which one runs, for how long, and on which core — trading off fairness, responsiveness and throughput.',
@@ -102,12 +107,13 @@ window.SITE.concepts.push(
   tags: ['os', 'scheduling', 'algorithms'],
   related: ['processes-and-threads', 'load-balancing', 'big-o-notation'],
   sources: [
-    { t: 'Scheduling (computing) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Scheduling_(computing)', k: 'wiki' },
+    { t: 'Scheduling (computing) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Scheduling_(computing)', k: 'wiki', unverified: true },
     { t: 'Operating Systems: Three Easy Pieces (free book)', u: 'https://pages.cs.wisc.edu/~remzi/OSTEP/', k: 'book' }
   ]
 },
 {
   id: 'virtual-memory',
+  confidence: 'medium', checked: '2026-12',
   title: 'Virtual memory and paging',
   category: 'os',
   summary: 'Every process sees its own private, tidy range of memory addresses; the OS and hardware quietly translate these virtual addresses to real RAM locations, page by page, and can spill rarely used pages to disk.',
@@ -122,12 +128,13 @@ window.SITE.concepts.push(
   tags: ['os', 'memory', 'paging'],
   related: ['memory-hierarchy-and-caching', 'processes-and-threads', 'virtualisation'],
   sources: [
-    { t: 'Virtual memory — Wikipedia', u: 'https://en.wikipedia.org/wiki/Virtual_memory', k: 'wiki' },
-    { t: 'Page table — Wikipedia', u: 'https://en.wikipedia.org/wiki/Page_table', k: 'wiki' }
+    { t: 'Virtual memory — Wikipedia', u: 'https://en.wikipedia.org/wiki/Virtual_memory', k: 'wiki', unverified: true },
+    { t: 'Page table — Wikipedia', u: 'https://en.wikipedia.org/wiki/Page_table', k: 'wiki', unverified: true }
   ]
 },
 {
   id: 'file-systems',
+  confidence: 'medium', checked: '2026-12',
   title: 'File systems: how files live on a disk',
   category: 'os',
   summary: 'A file system turns a disk’s raw numbered blocks into named files and folders, keeping track of which blocks belong to which file, who may access it and when it changed.',
@@ -142,12 +149,13 @@ window.SITE.concepts.push(
   tags: ['os', 'storage'],
   related: ['system-calls', 'transactions-and-acid', 'encryption-at-rest-and-in-transit'],
   sources: [
-    { t: 'File system — Wikipedia', u: 'https://en.wikipedia.org/wiki/File_system', k: 'wiki' },
-    { t: 'Inode — Wikipedia', u: 'https://en.wikipedia.org/wiki/Inode', k: 'wiki' }
+    { t: 'File system — Wikipedia', u: 'https://en.wikipedia.org/wiki/File_system', k: 'wiki', unverified: true },
+    { t: 'Inode — Wikipedia', u: 'https://en.wikipedia.org/wiki/Inode', k: 'wiki', unverified: true }
   ]
 },
 {
   id: 'system-calls',
+  confidence: 'medium', checked: '2026-12',
   title: 'System calls: how programs ask the OS for help',
   category: 'os',
   summary: 'Ordinary programs are not allowed to touch hardware directly. To open a file, send network data or start a process, they make a system call — a controlled request that switches the CPU into the operating system’s privileged mode.',
@@ -162,12 +170,13 @@ window.SITE.concepts.push(
   tags: ['os', 'kernel'],
   related: ['processes-and-threads', 'file-systems', 'containers-and-kubernetes'],
   sources: [
-    { t: 'System call — Wikipedia', u: 'https://en.wikipedia.org/wiki/System_call', k: 'wiki' },
-    { t: 'syscalls(2) — Linux manual page', u: 'https://man7.org/linux/man-pages/man2/syscalls.2.html', k: 'docs' }
+    { t: 'System call — Wikipedia', u: 'https://en.wikipedia.org/wiki/System_call', k: 'wiki', unverified: true },
+    { t: 'syscalls(2) — Linux manual page', u: 'https://man7.org/linux/man-pages/man2/syscalls.2.html', k: 'docs', unverified: true }
   ]
 },
 {
   id: 'concurrency-and-locks',
+  confidence: 'medium', checked: '2026-12',
   title: 'Concurrency, race conditions and locks',
   category: 'os',
   summary: 'When several threads share data, the order in which their steps interleave can change the result. Locks and other synchronisation tools make critical steps happen one at a time — at the risk of slowdowns and deadlocks.',
@@ -182,12 +191,13 @@ window.SITE.concepts.push(
   tags: ['concurrency', 'threads', 'deadlock'],
   related: ['processes-and-threads', 'transactions-and-acid', 'isolation-levels'],
   sources: [
-    { t: 'Race condition — Wikipedia', u: 'https://en.wikipedia.org/wiki/Race_condition', k: 'wiki' },
-    { t: 'Lock (computer science) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Lock_(computer_science)', k: 'wiki' }
+    { t: 'Race condition — Wikipedia', u: 'https://en.wikipedia.org/wiki/Race_condition', k: 'wiki', unverified: true },
+    { t: 'Lock (computer science) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Lock_(computer_science)', k: 'wiki', unverified: true }
   ]
 },
 {
   id: 'compilers-and-interpreters',
+  confidence: 'medium', checked: '2026-12',
   title: 'Compilers and interpreters',
   category: 'programming',
   summary: 'Humans write code in readable languages; CPUs only run machine instructions. A compiler translates the whole program ahead of time, an interpreter executes it step by step, and many modern languages mix the two.',
@@ -202,12 +212,13 @@ window.SITE.concepts.push(
   tags: ['programming', 'languages'],
   related: ['how-a-cpu-runs-code', 'big-o-notation', 'apis-and-rest'],
   sources: [
-    { t: 'Compiler — Wikipedia', u: 'https://en.wikipedia.org/wiki/Compiler', k: 'wiki' },
-    { t: 'Interpreter (computing) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Interpreter_(computing)', k: 'wiki' }
+    { t: 'Compiler — Wikipedia', u: 'https://en.wikipedia.org/wiki/Compiler', k: 'wiki', unverified: true },
+    { t: 'Interpreter (computing) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Interpreter_(computing)', k: 'wiki', unverified: true }
   ]
 },
 {
   id: 'version-control-git',
+  checked: '2026-12',
   title: 'Version control with Git',
   category: 'programming',
   summary: 'Version control records every change to a set of files so you can see history, undo mistakes and work in parallel. Git, created in 2005, is the dominant tool; each copy holds the full history.',
@@ -228,6 +239,7 @@ window.SITE.concepts.push(
 },
 {
   id: 'big-o-notation',
+  confidence: 'medium', checked: '2026-12',
   title: 'Big-O: how running time grows',
   category: 'programming',
   summary: 'Big-O notation describes how the work an algorithm does grows as its input grows — ignoring constant factors — so you can tell which approaches will still be fast at a million or a billion items.',
@@ -243,12 +255,13 @@ window.SITE.concepts.push(
   tags: ['algorithms', 'complexity', 'interview'],
   related: ['hashing-and-hash-tables', 'indexes-and-b-trees', 'cpu-scheduling'],
   sources: [
-    { t: 'Big O notation — Wikipedia', u: 'https://en.wikipedia.org/wiki/Big_O_notation', k: 'wiki' },
-    { t: 'Time complexity — Wikipedia', u: 'https://en.wikipedia.org/wiki/Time_complexity', k: 'wiki' }
+    { t: 'Big O notation — Wikipedia', u: 'https://en.wikipedia.org/wiki/Big_O_notation', k: 'wiki', unverified: true },
+    { t: 'Time complexity — Wikipedia', u: 'https://en.wikipedia.org/wiki/Time_complexity', k: 'wiki', unverified: true }
   ]
 },
 {
   id: 'hashing-and-hash-tables',
+  checked: '2026-12',
   title: 'Hashing and hash tables',
   category: 'programming',
   summary: 'A hash function turns a key (like a username) into a number; a hash table uses that number to jump straight to the right slot, giving near-instant lookups on average.',
@@ -266,11 +279,12 @@ window.SITE.concepts.push(
   related: ['big-o-notation', 'consistent-hashing', 'cryptographic-hashing-and-passwords', 'caching-and-lru'],
   sources: [
     { t: 'Hash table — Wikipedia', u: 'https://en.wikipedia.org/wiki/Hash_table', k: 'wiki' },
-    { t: 'Hash function — Wikipedia', u: 'https://en.wikipedia.org/wiki/Hash_function', k: 'wiki' }
+    { t: 'Hash function — Wikipedia', u: 'https://en.wikipedia.org/wiki/Hash_function', k: 'wiki', unverified: true }
   ]
 },
 {
   id: 'caching-and-lru',
+  confidence: 'medium', checked: '2026-12',
   title: 'Caching and LRU eviction',
   category: 'distributed',
   summary: 'A cache keeps copies of frequently used data somewhere faster and closer. Because caches are small, they need an eviction rule; Least Recently Used (LRU) throws out whatever has gone unused the longest.',
@@ -286,12 +300,13 @@ window.SITE.concepts.push(
   tags: ['cache', 'performance', 'system-design'],
   related: ['memory-hierarchy-and-caching', 'hashing-and-hash-tables', 'cdns', 'load-balancing'],
   sources: [
-    { t: 'Cache replacement policies — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cache_replacement_policies', k: 'wiki' },
-    { t: 'Cache (computing) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cache_(computing)', k: 'wiki' }
+    { t: 'Cache replacement policies — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cache_replacement_policies', k: 'wiki', unverified: true },
+    { t: 'Cache (computing) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cache_(computing)', k: 'wiki', unverified: true }
   ]
 },
 {
   id: 'apis-and-rest',
+  checked: '2026-12',
   title: 'APIs and REST',
   category: 'web',
   summary: 'An API is a contract that lets one piece of software ask another for data or actions. REST is a popular style for web APIs that uses URLs for things and HTTP methods like GET and POST for actions.',
@@ -306,13 +321,15 @@ window.SITE.concepts.push(
   tags: ['api', 'rest', 'http'],
   related: ['http-and-https', 'microservices', 'authentication-vs-authorisation', 'how-the-web-works'],
   sources: [
-    { t: 'API — Wikipedia', u: 'https://en.wikipedia.org/wiki/API', k: 'wiki' },
-    { t: 'REST — Wikipedia', u: 'https://en.wikipedia.org/wiki/REST', k: 'wiki' },
-    { t: 'HTTP — MDN Web Docs', u: 'https://developer.mozilla.org/en-US/docs/Web/HTTP', k: 'docs' }
+    { t: 'API — Wikipedia', u: 'https://en.wikipedia.org/wiki/API', k: 'wiki', unverified: true },
+    { t: 'REST — Wikipedia', u: 'https://en.wikipedia.org/wiki/REST', k: 'wiki', unverified: true },
+    { t: 'HTTP — MDN Web Docs', u: 'https://developer.mozilla.org/en-US/docs/Web/HTTP', k: 'docs', unverified: true },
+    { t: 'Architectural Styles and the Design of Network-based Software Architectures — Fielding (2000)', u: 'https://www.ics.uci.edu/~fielding/pubs/dissertation/top.htm', k: 'book' }
   ]
 },
 {
   id: 'virtualisation',
+  confidence: 'medium', checked: '2026-12',
   title: 'Virtualisation and virtual machines',
   category: 'cloud',
   summary: 'Virtualisation lets one physical computer pretend to be many separate computers. A hypervisor carves up CPU, memory and disk into virtual machines, each running its own operating system.',
@@ -327,12 +344,13 @@ window.SITE.concepts.push(
   tags: ['cloud', 'vm', 'hypervisor'],
   related: ['containers-and-kubernetes', 'cloud-service-models', 'virtual-memory'],
   sources: [
-    { t: 'Virtualization — Wikipedia', u: 'https://en.wikipedia.org/wiki/Virtualization', k: 'wiki' },
-    { t: 'Hypervisor — Wikipedia', u: 'https://en.wikipedia.org/wiki/Hypervisor', k: 'wiki' }
+    { t: 'Virtualization — Wikipedia', u: 'https://en.wikipedia.org/wiki/Virtualization', k: 'wiki', unverified: true },
+    { t: 'Hypervisor — Wikipedia', u: 'https://en.wikipedia.org/wiki/Hypervisor', k: 'wiki', unverified: true }
   ]
 },
 {
   id: 'containers-and-kubernetes',
+  checked: '2026-12',
   title: 'Containers and Kubernetes',
   category: 'cloud',
   summary: 'A container packages an app with everything it needs and runs it isolated on a shared operating system kernel. Kubernetes is the widely used system for running and healing many containers across many machines.',
@@ -347,13 +365,15 @@ window.SITE.concepts.push(
   tags: ['docker', 'kubernetes', 'devops'],
   related: ['virtualisation', 'microservices', 'cloud-service-models', 'serverless', 'system-calls'],
   sources: [
-    { t: 'Kubernetes documentation — Overview', u: 'https://kubernetes.io/docs/concepts/overview/', k: 'docs' },
-    { t: 'Docker documentation', u: 'https://docs.docker.com/', k: 'docs' },
-    { t: 'Kubernetes — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kubernetes', k: 'wiki' }
+    { t: 'Kubernetes documentation — Overview', u: 'https://kubernetes.io/docs/concepts/overview/', k: 'docs', unverified: true },
+    { t: 'Docker documentation', u: 'https://docs.docker.com/', k: 'docs', unverified: true },
+    { t: 'Kubernetes — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kubernetes', k: 'wiki', unverified: true },
+    { t: '10 Years of Kubernetes — Kubernetes blog', u: 'https://kubernetes.io/blog/2024/06/06/10-Years-of-Kubernetes/', k: 'blog' }
   ]
 },
 {
   id: 'cloud-service-models',
+  checked: '2026-12',
   title: 'Cloud computing: IaaS, PaaS and SaaS',
   category: 'cloud',
   summary: 'Cloud computing means renting computing power, storage and software over the internet, paying for what you use. The service models — IaaS, PaaS and SaaS — differ in how much the provider manages for you.',
@@ -369,11 +389,12 @@ window.SITE.concepts.push(
   related: ['virtualisation', 'serverless', 'containers-and-kubernetes', 'encryption-at-rest-and-in-transit'],
   sources: [
     { t: 'NIST SP 800-145: The NIST Definition of Cloud Computing', u: 'https://csrc.nist.gov/pubs/sp/800/145/final', k: 'gov' },
-    { t: 'Cloud computing — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cloud_computing', k: 'wiki' }
+    { t: 'Cloud computing — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cloud_computing', k: 'wiki', unverified: true }
   ]
 },
 {
   id: 'serverless',
+  checked: '2026-12',
   title: 'Serverless computing',
   category: 'cloud',
   summary: 'In serverless computing you upload small functions and the provider runs them only when triggered, scaling automatically and billing per call — the servers still exist, you just never manage them.',
@@ -388,12 +409,14 @@ window.SITE.concepts.push(
   tags: ['cloud', 'faas', 'event-driven'],
   related: ['cloud-service-models', 'containers-and-kubernetes', 'message-queues', 'microservices'],
   sources: [
-    { t: 'Serverless computing — Wikipedia', u: 'https://en.wikipedia.org/wiki/Serverless_computing', k: 'wiki' },
-    { t: 'AWS Lambda (official page)', u: 'https://aws.amazon.com/lambda/', k: 'official' }
+    { t: 'Serverless computing — Wikipedia', u: 'https://en.wikipedia.org/wiki/Serverless_computing', k: 'wiki', unverified: true },
+    { t: 'AWS Lambda (official page)', u: 'https://aws.amazon.com/lambda/', k: 'official', unverified: true },
+    { t: 'AWS Lambda turns ten — AWS News Blog', u: 'https://aws.amazon.com/blogs/aws/aws-lambda-turns-ten-the-first-decade-of-serverless-innovation', k: 'official' }
   ]
 },
 {
   id: 'microservices',
+  checked: '2026-12',
   title: 'Microservices vs the monolith',
   category: 'distributed',
   summary: 'A monolith is one big application deployed as a unit; microservices split the system into small services that each own one job and talk over the network. The split buys independence at the price of distributed-system complexity.',
@@ -408,7 +431,7 @@ window.SITE.concepts.push(
   tags: ['architecture', 'system-design'],
   related: ['apis-and-rest', 'message-queues', 'containers-and-kubernetes', 'load-balancing', 'serverless'],
   sources: [
-    { t: 'Microservices — Wikipedia', u: 'https://en.wikipedia.org/wiki/Microservices', k: 'wiki' },
+    { t: 'Microservices — Wikipedia', u: 'https://en.wikipedia.org/wiki/Microservices', k: 'wiki', unverified: true },
     { t: 'Microservices — Martin Fowler and James Lewis', u: 'https://martinfowler.com/articles/microservices.html', k: 'blog' }
   ]
 }

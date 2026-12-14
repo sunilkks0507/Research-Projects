@@ -22,9 +22,10 @@ window.SITE.checklists.push(
   ],
   tags: ['resume', 'ats'],
   related: ['checklist-resume-bullets', 'checklist-linkedin-profile'],
+  checked: '2026-12',
   sources: [
     { t: 'Applicant tracking system — Wikipedia', u: 'https://en.wikipedia.org/wiki/Applicant_tracking_system', k: 'wiki' },
-    { t: 'Résumé — Wikipedia', u: 'https://en.wikipedia.org/wiki/R%C3%A9sum%C3%A9', k: 'wiki' }
+    { t: 'Résumé — Wikipedia', u: 'https://en.wikipedia.org/wiki/R%C3%A9sum%C3%A9', k: 'wiki', unverified: true }
   ]
 },
 {
@@ -47,9 +48,11 @@ window.SITE.checklists.push(
   ],
   tags: ['resume', 'writing'],
   related: ['checklist-resume-ats', 'checklist-behavioural-star'],
+  checked: '2026-12',
   sources: [
-    { t: 'Résumé — Wikipedia', u: 'https://en.wikipedia.org/wiki/R%C3%A9sum%C3%A9', k: 'wiki' },
-    { t: 'Laszlo Bock — Wikipedia', u: 'https://en.wikipedia.org/wiki/Laszlo_Bock', k: 'wiki' }
+    { t: 'Résumé — Wikipedia', u: 'https://en.wikipedia.org/wiki/R%C3%A9sum%C3%A9', k: 'wiki', unverified: true },
+    { t: 'Laszlo Bock — Wikipedia', u: 'https://en.wikipedia.org/wiki/Laszlo_Bock', k: 'wiki', unverified: true },
+    { t: 'My Personal Formula for a Winning Resume (Laszlo Bock)', u: 'https://www.calstatela.edu/sites/default/files/formula_for_a_winning_resume.docx', k: 'reference' }
   ]
 },
 {
@@ -72,9 +75,12 @@ window.SITE.checklists.push(
   ],
   tags: ['linkedin', 'personal-brand'],
   related: ['checklist-linkedin-job-search', 'checklist-resume-ats'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'LinkedIn Help', u: 'https://www.linkedin.com/help/linkedin', k: 'official' },
-    { t: 'LinkedIn — Wikipedia', u: 'https://en.wikipedia.org/wiki/LinkedIn', k: 'wiki' }
+    { t: 'LinkedIn Help', u: 'https://www.linkedin.com/help/linkedin', k: 'official', unverified: true },
+    { t: 'LinkedIn — Wikipedia', u: 'https://en.wikipedia.org/wiki/LinkedIn', k: 'wiki', unverified: true },
+    { t: 'LinkedIn Help: Open to Work visibility', u: 'https://www.linkedin.com/help/linkedin/answer/67405', k: 'official' }
   ]
 },
 {
@@ -97,9 +103,11 @@ window.SITE.checklists.push(
   ],
   tags: ['job-search', 'linkedin', 'referrals'],
   related: ['guide-getting-referrals', 'checklist-linkedin-profile', 'checklist-before-interview'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'LinkedIn Help', u: 'https://www.linkedin.com/help/linkedin', k: 'official' },
-    { t: 'Employment scams — Wikipedia', u: 'https://en.wikipedia.org/wiki/Employment_scams', k: 'wiki' }
+    { t: 'LinkedIn Help', u: 'https://www.linkedin.com/help/linkedin', k: 'official', unverified: true },
+    { t: 'Employment scams — Wikipedia', u: 'https://en.wikipedia.org/wiki/Employment_scams', k: 'wiki', unverified: true }
   ]
 },
 {
@@ -122,8 +130,10 @@ window.SITE.checklists.push(
   ],
   tags: ['interview', 'preparation'],
   related: ['checklist-coding-round', 'checklist-system-design-round', 'checklist-behavioural-star', 'checklist-hr-round'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Job interview — Wikipedia', u: 'https://en.wikipedia.org/wiki/Job_interview', k: 'wiki' }
+    { t: 'Job interview — Wikipedia', u: 'https://en.wikipedia.org/wiki/Job_interview', k: 'wiki', unverified: true }
   ]
 },
 {
@@ -147,9 +157,11 @@ window.SITE.checklists.push(
   ],
   tags: ['interview', 'dsa', 'coding'],
   related: ['sd-big-o-at-scale', 'checklist-before-interview'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Big O notation — Wikipedia', u: 'https://en.wikipedia.org/wiki/Big_O_notation', k: 'wiki' },
-    { t: 'LeetCode', u: 'https://leetcode.com/', k: 'reference' }
+    { t: 'Big O notation — Wikipedia', u: 'https://en.wikipedia.org/wiki/Big_O_notation', k: 'wiki', unverified: true },
+    { t: 'LeetCode', u: 'https://leetcode.com/', k: 'reference', unverified: true }
   ]
 },
 {
@@ -172,8 +184,10 @@ window.SITE.checklists.push(
   ],
   tags: ['interview', 'system-design', 'hld'],
   related: ['sd-interview-framework', 'sd-estimation', 'checklist-before-interview'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'The System Design Primer (GitHub)', u: 'https://github.com/donnemartin/system-design-primer', k: 'reference' }
+    { t: 'The System Design Primer (GitHub)', u: 'https://github.com/donnemartin/system-design-primer', k: 'reference', unverified: true }
   ]
 },
 {
@@ -195,9 +209,11 @@ window.SITE.checklists.push(
   ],
   tags: ['interview', 'behavioural', 'star'],
   related: ['checklist-before-interview', 'checklist-hr-round', 'checklist-resume-bullets'],
+  checked: '2026-12',
   sources: [
     { t: 'Situation, task, action, result — Wikipedia', u: 'https://en.wikipedia.org/wiki/Situation,_task,_action,_result', k: 'wiki' },
-    { t: 'Amazon Leadership Principles', u: 'https://www.amazon.jobs/content/en/our-workplace/leadership-principles', k: 'official' }
+    { t: 'Amazon Leadership Principles', u: 'https://www.amazon.jobs/content/en/our-workplace/leadership-principles', k: 'official', unverified: true },
+    { t: 'Amazon: Leadership Principles interview', u: 'https://www.aboutamazon.com/news/workplace/amazon-leadership-principles-interview', k: 'official' }
   ]
 },
 {
@@ -219,8 +235,10 @@ window.SITE.checklists.push(
   ],
   tags: ['interview', 'hr'],
   related: ['guide-negotiating-offer', 'guide-notice-period', 'checklist-offer-evaluation'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Job interview — Wikipedia', u: 'https://en.wikipedia.org/wiki/Job_interview', k: 'wiki' }
+    { t: 'Job interview — Wikipedia', u: 'https://en.wikipedia.org/wiki/Job_interview', k: 'wiki', unverified: true }
   ]
 },
 {
@@ -244,10 +262,12 @@ window.SITE.checklists.push(
   ],
   tags: ['offer', 'ctc', 'esop'],
   related: ['guide-ctc-in-hand', 'guide-negotiating-offer', 'guide-notice-period'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Income Tax Department e-filing portal', u: 'https://www.incometax.gov.in/', k: 'gov' },
-    { t: 'Employee stock option — Wikipedia', u: 'https://en.wikipedia.org/wiki/Employee_stock_option', k: 'wiki' },
-    { t: 'Background check — Wikipedia', u: 'https://en.wikipedia.org/wiki/Background_check', k: 'wiki' }
+    { t: 'Income Tax Department e-filing portal', u: 'https://www.incometax.gov.in/', k: 'gov', unverified: true },
+    { t: 'Employee stock option — Wikipedia', u: 'https://en.wikipedia.org/wiki/Employee_stock_option', k: 'wiki', unverified: true },
+    { t: 'Background check — Wikipedia', u: 'https://en.wikipedia.org/wiki/Background_check', k: 'wiki', unverified: true }
   ]
 },
 {
@@ -270,9 +290,11 @@ window.SITE.checklists.push(
   ],
   tags: ['onboarding', 'career-growth'],
   related: ['checklist-job-switch-logistics', 'roadmap-engineering-manager'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Onboarding — Wikipedia', u: 'https://en.wikipedia.org/wiki/Onboarding', k: 'wiki' },
-    { t: 'EPFO — Employees’ Provident Fund Organisation', u: 'https://www.epfindia.gov.in/', k: 'gov' }
+    { t: 'Onboarding — Wikipedia', u: 'https://en.wikipedia.org/wiki/Onboarding', k: 'wiki', unverified: true },
+    { t: 'EPFO — Employees’ Provident Fund Organisation', u: 'https://www.epfindia.gov.in/', k: 'gov', unverified: true }
   ]
 },
 {
@@ -297,10 +319,12 @@ window.SITE.checklists.push(
   ],
   tags: ['job-switch', 'pf', 'uan', 'tax'],
   related: ['guide-notice-period', 'guide-ctc-in-hand', 'checklist-first-90-days'],
+  checked: '2026-12',
   sources: [
-    { t: 'EPFO — Employees’ Provident Fund Organisation', u: 'https://www.epfindia.gov.in/', k: 'gov' },
-    { t: 'EPFO Unified Member Portal', u: 'https://unifiedportal-mem.epfindia.gov.in/', k: 'gov' },
-    { t: 'Income Tax Department e-filing portal', u: 'https://www.incometax.gov.in/', k: 'gov' }
+    { t: 'EPFO — Employees’ Provident Fund Organisation', u: 'https://www.epfindia.gov.in/', k: 'gov', unverified: true },
+    { t: 'EPFO Unified Member Portal', u: 'https://unifiedportal-mem.epfindia.gov.in/', k: 'gov', unverified: true },
+    { t: 'Income Tax Department e-filing portal', u: 'https://www.incometax.gov.in/', k: 'gov', unverified: true },
+    { t: 'EPFO UAN member FAQ', u: 'https://www.epfindia.gov.in/site_docs/PDFs/UAN_PDFs/UAN_ForMembers/FAQ-Member-Ver1.1.pdf', k: 'gov' }
   ]
 }
 );

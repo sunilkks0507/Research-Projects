@@ -73,7 +73,7 @@ window.SITE_STATS = {
   "checked": 35,
   "medium": 68,
   "pending": 8,
-  "logs": 5,
+  "logs": 6,
   "byCollection": {
    "guides": {
     "label": "Guides",

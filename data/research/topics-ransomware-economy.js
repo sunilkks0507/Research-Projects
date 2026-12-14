@@ -7,12 +7,12 @@ window.SITE.topics.push({
   keyFacts: [
     'The first known ransomware, the **AIDS Trojan** of 1989, was spread on floppy disks and demanded US$189 sent by post to Panama.',
     'The **WannaCry** attack of May 2017 infected over 200,000 computers in about 150 countries within days, disrupting the UK’s National Health Service among many others.',
-    'Blockchain analysis firm **Chainalysis** estimated ransomware payments at about US$1.1 billion in 2023, a record, falling to roughly US$810 million in 2024 as more victims refused to pay.',
-    'In May 2021 **Colonial Pipeline**, which carries about 45% of the fuel used on the US East Coast, paid about US$4.4 million in bitcoin; US authorities later recovered roughly half of it.',
+    'Blockchain analysis firm **Chainalysis** estimated ransomware payments at about US$1.25 billion in 2023, a record, falling by about 35% to roughly US$814 million in 2024 as law-enforcement action grew and more victims refused to pay.',
+    'In May 2021 **Colonial Pipeline**, which carries about 45% of the fuel used on the US East Coast, paid about US$4.4 million in bitcoin; US authorities later seized most of the bitcoin (63.7 of 75 BTC), by then worth about US$2.3 million.',
     'In November 2022 a ransomware attack crippled servers at **AIIMS New Delhi**, forcing staff to manual registration for around two weeks.',
-    'Since April 2022, Indian organisations must report specified cyber incidents, including ransomware, to **CERT-In** within **six hours** of noticing them.',
+    'Under directions issued on 28 April 2022 (in force from 27 June 2022), Indian organisations must report specified cyber incidents, including ransomware, to **CERT-In** within **six hours** of noticing them.',
     'In **ransomware-as-a-service (RaaS)**, developers rent out their malware to “affiliates” who carry out attacks, with affiliates commonly keeping around 70–80% of each ransom.',
-    'In February 2024 an international police operation led by the UK’s National Crime Agency, **Operation Cronos**, seized infrastructure of LockBit, then the most prolific ransomware group.'
+    'In February 2024 an international police operation led by the UK’s National Crime Agency with the FBI, **Operation Cronos**, seized infrastructure of LockBit, then the most prolific ransomware group, and obtained more than 1,000 decryption keys.'
   ],
   sections: [
     {
@@ -51,8 +51,8 @@ window.SITE.topics.push({
     {
       h: 'India angle: hospitals, banks and CERT-In',
       p: [
-        'India is among the most frequently targeted countries, reflecting its rapid digitisation and many organisations with limited security budgets. The **AIIMS New Delhi** attack in November 2022 encrypted servers holding patient data and forced India’s premier hospital back to paper for about two weeks, prompting reviews of government hospital IT security. Other reported incidents have involved companies such as Oil India and SpiceJet (both 2022), and in July 2024 an attack on **C-Edge Technologies**, a technology provider to many cooperative and regional rural banks, temporarily disrupted payment services at around 300 small banks.',
-        'The **Indian Computer Emergency Response Team (CERT-In)**, set up in 2004 under the Ministry of Electronics and IT and given statutory powers under Section 70B of the Information Technology Act, 2000, is the national agency for incident response. Its directions of April 2022 require service providers, intermediaries, data centres and government bodies to report specified cyber incidents within six hours and to keep system logs for 180 days. Critical sectors such as power, banking and telecom are also overseen by the **National Critical Information Infrastructure Protection Centre (NCIIPC)**.',
+        'India is among the most frequently targeted countries, reflecting its rapid digitisation and many organisations with limited security budgets. The **AIIMS New Delhi** attack, which took its eHospital servers down from 23 November 2022, forced India’s premier hospital back to manual working; the government told Parliament that most e-hospital functions were restored after about two weeks, prompting reviews of government hospital IT security. Other reported incidents have involved companies such as Oil India and SpiceJet (both 2022), and in July 2024 an attack on **C-Edge Technologies**, a technology provider to many cooperative and regional rural banks, temporarily disrupted payment services at around 300 small banks.',
+        'The **Indian Computer Emergency Response Team (CERT-In)**, set up in 2004 under the Ministry of Electronics and IT and given statutory powers under Section 70B of the Information Technology Act, 2000, is the national agency for incident response. Its directions of 28 April 2022 require service providers, intermediaries, data centres and government bodies to report specified cyber incidents within six hours and to keep system logs for 180 days. Critical sectors such as power, banking and telecom are also overseen by the **National Critical Information Infrastructure Protection Centre (NCIIPC)**.',
         'The **Reserve Bank of India** and **SEBI** have issued cyber-security frameworks for banks and market intermediaries, and the **Digital Personal Data Protection Act, 2023** adds obligations to protect personal data and notify breaches once its rules take full effect. Individuals and small businesses can report cybercrime on the national portal cybercrime.gov.in or the helpline 1930.'
       ]
     },
@@ -93,15 +93,21 @@ window.SITE.topics.push({
     { t: 'National Cyber Crime Reporting Portal', u: 'https://cybercrime.gov.in/', k: 'gov' }
   ],
   sources: [
-    { t: 'Ransomware — Wikipedia', u: 'https://en.wikipedia.org/wiki/Ransomware', k: 'wiki' },
-    { t: 'WannaCry ransomware attack — Wikipedia', u: 'https://en.wikipedia.org/wiki/WannaCry_ransomware_attack', k: 'wiki' },
-    { t: 'Colonial Pipeline ransomware attack — Wikipedia', u: 'https://en.wikipedia.org/wiki/Colonial_Pipeline_ransomware_attack', k: 'wiki' },
-    { t: '2017 Ukraine ransomware attacks (NotPetya) — Wikipedia', u: 'https://en.wikipedia.org/wiki/2017_Ukraine_ransomware_attacks', k: 'wiki' },
-    { t: 'CERT-In — Indian Computer Emergency Response Team', u: 'https://www.cert-in.org.in/', k: 'gov' },
-    { t: 'StopRansomware — US CISA', u: 'https://www.cisa.gov/stopransomware', k: 'gov' },
-    { t: 'No More Ransom', u: 'https://www.nomoreransom.org/', k: 'official' }
+    { t: 'Ransomware — Wikipedia', u: 'https://en.wikipedia.org/wiki/Ransomware', k: 'wiki', unverified: true },
+    { t: 'WannaCry ransomware attack — Wikipedia', u: 'https://en.wikipedia.org/wiki/WannaCry_ransomware_attack', k: 'wiki', unverified: true },
+    { t: 'Colonial Pipeline ransomware attack — Wikipedia', u: 'https://en.wikipedia.org/wiki/Colonial_Pipeline_ransomware_attack', k: 'wiki', unverified: true },
+    { t: '2017 Ukraine ransomware attacks (NotPetya) — Wikipedia', u: 'https://en.wikipedia.org/wiki/2017_Ukraine_ransomware_attacks', k: 'wiki', unverified: true },
+    { t: 'CERT-In — Indian Computer Emergency Response Team', u: 'https://www.cert-in.org.in/', k: 'gov', unverified: true },
+    { t: 'StopRansomware — US CISA', u: 'https://www.cisa.gov/stopransomware', k: 'gov', unverified: true },
+    { t: 'No More Ransom', u: 'https://www.nomoreransom.org/', k: 'official', unverified: true },
+    { t: 'NCA leads international investigation targeting world’s most harmful ransomware group — National Crime Agency', u: 'https://nationalcrimeagency.gov.uk/news/nca-leads-international-investigation-targeting-worlds-most-harmful-ransomware-group', k: 'gov' },
+    { t: 'DOJ has reclaimed some of the ransom paid in Colonial Pipeline hack — NPR', u: 'https://www.npr.org/2021/06/07/1004075986/doj-has-reclaimed-some-of-the-ransom-paid-in-colonial-pipeline-hack', k: 'news' },
+    { t: 'Ransomware payments drop 35% in 2024 — CyberScoop', u: 'https://cyberscoop.com/ransomware-payments-drop-35-percent-2024-chainalysis/', k: 'news' },
+    { t: 'Over 300 Indian banks suffer payment disruption from ransomware attack — CSO Online', u: 'https://www.csoonline.com/article/3480250/over-300-indian-banks-suffer-payment-disruption-from-ransomware-attack.html', k: 'news' }
   ],
   tags: ['cybersecurity', 'ransomware', 'cybercrime', 'cryptocurrency', 'cert-in'],
   related: ['quantum-computing', 'undersea-cables'],
-  updated: '2026-12'
+  updated: '2026-12',
+  confidence: 'medium',
+  checked: '2026-12'
 });

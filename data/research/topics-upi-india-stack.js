@@ -6,12 +6,12 @@ window.SITE.topics.push({
   summary: 'The Unified Payments Interface (UPI) lets anyone send money instantly from one bank account to another using just a phone and an ID like name@bank, and it has become the world’s largest real-time payment system by number of transactions. It sits on top of “India Stack” — a set of public digital building blocks for identity, payments and data sharing — and this explainer covers how UPI works, how it grew, who profits, and the debates about concentration, fraud and exporting the model.',
   keyFacts: [
     'UPI was built and is run by the National Payments Corporation of India (NPCI), a not-for-profit company set up in 2008 by banks under the guidance of the RBI and the Indian Banks’ Association.',
-    'UPI was formally launched by RBI Governor Raghuram Rajan in April 2016 and went live for the public in August 2016 with 21 member banks.',
+    'UPI was launched as a pilot with 21 member banks by RBI Governor Raghuram Rajan on 11 April 2016, and banks’ UPI apps reached the public from late August 2016.',
     'The government’s BHIM app launched on 30 December 2016, weeks after the November 2016 demonetisation.',
-    'Since 1 January 2020, banks and payment apps may not charge a merchant discount rate (MDR) on UPI payments, by law.',
-    'UPI crossed 1 billion transactions in a month in October 2019 and 10 billion in a month in August 2023; by 2025 it was handling around 20 billion transactions a month.',
-    'Two apps, PhonePe and Google Pay, together handle well over 80% of UPI transactions; NPCI has proposed a 30% market-share cap per app but repeatedly postponed the deadline.',
-    'UPI was linked with Singapore’s PayNow in February 2023, the first fast-payment linkage of its kind for India; UPI-based payments are also accepted in countries including the UAE, Nepal, Bhutan, Sri Lanka, Mauritius and France.',
+    'From 1 January 2020 the law barred any merchant discount rate (MDR) on UPI payments; a 2026 amendment narrowed the guaranteed fee-free zone to UPI payments of up to ₹2,000 (and RuPay debit cards), a change that has been challenged in the Supreme Court.',
+    'UPI crossed 1 billion transactions in a month in late 2019 and 10 billion in a month in August 2023; it first topped 20 billion in August 2025 and reached a record of about 24.5 billion in August 2026.',
+    'Two apps, PhonePe and Google Pay, together handle roughly 80% of UPI transactions (nearly 85% at the end of 2024, reported below 78% by late 2026); NPCI has proposed a 30% market-share cap per app but repeatedly postponed the deadline, currently 31 December 2026.',
+    'UPI was linked with Singapore’s PayNow on 21 February 2023, India’s first cross-border real-time payment linkage; UPI-based payments are also accepted at merchants in a growing list of countries (NPCI International publishes the current list).',
     'India Stack’s layers include Aadhaar identity and e-KYC, UPI payments, DigiLocker documents, e-Sign, and the Account Aggregator data-sharing framework.'
   ],
   sections: [
@@ -35,9 +35,9 @@ window.SITE.topics.push({
     {
       h: 'From launch to the world’s largest real-time payment system',
       p: [
-        'UPI was launched in April 2016 and opened to the public in August 2016, but growth was slow until **demonetisation** on 8 November 2016 suddenly withdrew about 86% of cash by value. The government launched the **BHIM** app in December 2016 and promoted digital payments heavily. In September 2017 Google launched **Tez** (renamed Google Pay in 2018), and Walmart-owned **PhonePe**, Paytm and later WhatsApp Pay (approved in 2020) turned UPI into a mass-market consumer product.',
+        'UPI was launched as a pilot in April 2016 and opened to the public in August 2016, but growth was slow until **demonetisation** on 8 November 2016 suddenly withdrew about 86% of cash by value. The government launched the **BHIM** app in December 2016 and promoted digital payments heavily. In September 2017 Google launched **Tez** (renamed Google Pay in 2018), and Walmart-owned **PhonePe**, Paytm and later WhatsApp Pay (approved in 2020) turned UPI into a mass-market consumer product.',
         'Two further shifts powered UPI’s explosion. Cheap smartphones and the price war in mobile data after Reliance Jio’s launch in 2016 put internet-connected phones in hundreds of millions of hands. And the **static QR code** — a printed sticker that any small shop can display for free — let even street vendors accept digital payments without card machines. COVID-19 then made contactless payments a habit.',
-        'The numbers tell the story: about 1 billion transactions a month in October 2019, 10 billion a month by August 2023, and around 20 billion a month by 2025, worth over ₹20 lakh crore monthly. Industry studies estimated that India accounted for nearly half of all real-time payment transactions worldwide by the early 2020s. Most UPI payments are small — a few hundred rupees — showing that UPI has displaced cash for daily purchases, not just replaced bank transfers.'
+        'The numbers tell the story: about 1 billion transactions a month in late 2019, 10 billion a month by August 2023, and more than 20 billion a month from August 2025 (worth about ₹25 lakh crore that month), rising to about 24.5 billion in August 2026. Industry studies estimated that India accounted for nearly half of all real-time payment transactions worldwide by the early 2020s. Most UPI payments are small — a few hundred rupees — showing that UPI has displaced cash for daily purchases, not just replaced bank transfers.'
       ]
     },
     {
@@ -51,14 +51,14 @@ window.SITE.topics.push({
     {
       h: 'Who pays for UPI? The business-model debate',
       p: [
-        'From **1 January 2020**, the government barred any **merchant discount rate (MDR)** — the fee merchants usually pay on card payments — on UPI and RuPay debit card transactions. That made UPI free for both customers and merchants, a key reason for its spread. But banks, NPCI and apps still bear costs for running systems, handling fraud and complaints. The government has partly compensated through an **incentive scheme** for small-value person-to-merchant UPI payments, budgeted at a few thousand crore rupees a year at its peak, then reduced.',
-        'Payment apps say zero MDR makes UPI unprofitable on its own; they earn instead from adjacent businesses like lending, insurance and advertising, and from the small interchange fee NPCI allowed in 2023 on merchant payments made through prepaid wallets (not from bank accounts). Large merchants could arguably afford a small fee, and the industry periodically lobbies for MDR on larger merchants. The government has so far maintained that UPI should remain free for users.'
+        'From **1 January 2020**, using amendments made in 2019 to Section 10A of the Payment and Settlement Systems Act and Section 269SU of the Income-tax Act, the government barred any **merchant discount rate (MDR)** — the fee merchants usually pay on card payments — on UPI and RuPay debit card transactions. That made UPI free for both customers and merchants, a key reason for its spread. But banks, NPCI and apps still bear costs for running systems, handling fraud and complaints. The government has partly compensated through an **incentive scheme** for small-value person-to-merchant UPI payments, budgeted at a few thousand crore rupees a year at its peak, then reduced.',
+        'Payment apps say zero MDR makes UPI unprofitable on its own; they earn instead from adjacent businesses like lending, insurance and advertising, and from the small interchange fee NPCI allowed in 2023 on merchant payments made through prepaid wallets (not from bank accounts). Large merchants could arguably afford a small fee, and the industry long lobbied for MDR on larger payments. In 2026 Parliament amended Section 10A so that the government can notify which payments stay charge-free; the resulting notification guarantees zero fees only for UPI payments of up to ₹2,000 and RuPay debit cards, opening the door to fees on larger merchant payments. The change has been challenged in the Supreme Court, and details may still shift — check NPCI and RBI for the current position.'
       ]
     },
     {
       h: 'Concerns, debates and comparisons',
       p: [
-        '**Concentration.** PhonePe and Google Pay together process well over 80% of UPI volume — both foreign-owned. A system failure at one of them could disrupt a large share of payments. NPCI proposed in 2020 to cap any app at 30% of transactions, but has repeatedly extended the deadline (most recently to the end of 2026) because enforcing it could disrupt users. Paytm’s share fell sharply after the RBI acted against **Paytm Payments Bank** in early 2024.',
+        '**Concentration.** PhonePe and Google Pay together process roughly 80% of UPI volume — both foreign-owned. A system failure at one of them could disrupt a large share of payments. NPCI proposed in 2020 to cap any app at 30% of transactions, but has repeatedly extended the deadline (most recently, in December 2024, to 31 December 2026) because enforcing it could disrupt users; reports in December 2026 suggested a further extension was likely. Paytm’s share fell sharply after the RBI acted against **Paytm Payments Bank** in early 2024.',
         '**Fraud and outages.** Fast, irreversible payments are attractive to fraudsters, who trick users into approving pull requests or sharing PINs, or impersonate officials. Reported digital-payment frauds have risen with volumes, though the fraud rate per transaction is low. NPCI and banks have added features like device binding, transaction limits and alerts. Occasional outages, such as several in 2025, show how much the economy now depends on a single system.',
         '**Exporting the model.** UPI has been linked to Singapore’s **PayNow** (2023) and is accepted in a growing list of countries. NPCI International works with central banks to build UPI-like systems abroad. Other countries have built similar systems: **Brazil’s Pix**, launched by its central bank in November 2020, spread even faster in its early years; the UK has had Faster Payments since 2008; the US Federal Reserve launched **FedNow** in July 2023. India’s distinctive feature is the combination of public rails, private apps, zero fees and a layered stack of identity and data infrastructure.'
       ]
@@ -70,13 +70,15 @@ window.SITE.topics.push({
     { d: '2012', e: 'RuPay, India’s domestic card network, is launched by NPCI.' },
     { d: '2014-08', e: 'Pradhan Mantri Jan Dhan Yojana starts opening bank accounts for the unbanked.' },
     { d: '2015-07', e: 'Digital India programme and DigiLocker are launched.' },
-    { d: '2016-04', e: 'UPI is formally launched by RBI Governor Raghuram Rajan.' },
-    { d: '2016-08', e: 'UPI goes live for customers with 21 banks.' },
+    { d: '2016-04', e: 'UPI pilot is launched with 21 member banks by RBI Governor Raghuram Rajan (11 April).' },
+    { d: '2016-08', e: 'Banks’ UPI apps become available to customers from 25 August.' },
     { d: '2016-11', e: 'Demonetisation of ₹500 and ₹1,000 notes accelerates digital payments.' },
     { d: '2016-12', e: 'The government launches the BHIM UPI app.' },
     { d: '2020-01', e: 'Zero merchant discount rate on UPI and RuPay debit card payments takes effect.' },
     { d: '2023-02', e: 'UPI is linked with Singapore’s PayNow for cross-border transfers.' },
-    { d: '2023-08', e: 'UPI crosses 10 billion transactions in a single month.' }
+    { d: '2023-08', e: 'UPI crosses 10 billion transactions in a single month.' },
+    { d: '2025-08', e: 'UPI tops 20 billion transactions in a month for the first time.' },
+    { d: '2026-08', e: 'Amended law limits the guaranteed zero-MDR rule to UPI payments of up to ₹2,000 and RuPay debit cards.' }
   ],
   openQuestions: [
     'Can UPI stay free for users and merchants in the long run, and who should pay for its infrastructure?',
@@ -94,12 +96,18 @@ window.SITE.topics.push({
   sources: [
     { t: 'National Payments Corporation of India', u: 'https://www.npci.org.in/', k: 'official' },
     { t: 'Unified Payments Interface — Wikipedia', u: 'https://en.wikipedia.org/wiki/Unified_Payments_Interface', k: 'wiki' },
-    { t: 'India Stack — Wikipedia', u: 'https://en.wikipedia.org/wiki/India_Stack', k: 'wiki' },
-    { t: 'National Payments Corporation of India — Wikipedia', u: 'https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India', k: 'wiki' },
+    { t: 'India Stack — Wikipedia', u: 'https://en.wikipedia.org/wiki/India_Stack', k: 'wiki', unverified: true },
+    { t: 'National Payments Corporation of India — Wikipedia', u: 'https://en.wikipedia.org/wiki/National_Payments_Corporation_of_India', k: 'wiki', unverified: true },
     { t: 'Reserve Bank of India', u: 'https://www.rbi.org.in/', k: 'official' },
-    { t: 'Press Information Bureau, Government of India', u: 'https://pib.gov.in/', k: 'gov' }
+    { t: 'Press Information Bureau, Government of India', u: 'https://pib.gov.in/', k: 'gov' },
+    { t: 'UPI launch press release, 11 April 2016 — NPCI', u: 'https://www.npci.org.in/PDF/npci/press-releases/2016/UPI_Launch_Press_Release_April_11_2016.pdf', k: 'official' },
+    { t: 'Launch of real-time payments between Singapore and India — MAS', u: 'https://www.mas.gov.sg/news/media-releases/2023/launch-of-real-time-payments-between-singapore-and-india', k: 'gov' },
+    { t: 'NPCI extends 30% UPI market share cap deadline to December 2026 — Business Today', u: 'https://www.businesstoday.in/amp/tech-today/news/story/npci-extends-30-upi-market-share-cap-deadline-on-3rd-party-apps-to-december-2026-459171-2024-12-31', k: 'news' },
+    { t: 'BHIM — Wikipedia', u: 'https://en.wikipedia.org/wiki/BHIM', k: 'wiki' }
   ],
   tags: ['UPI', 'NPCI', 'payments', 'digital public infrastructure', 'India Stack', 'fintech'],
   related: ['aadhaar-dbt', 'cbdc-e-rupee', 'dpdp-act-2023'],
-  updated: '2026-12'
+  updated: '2026-12',
+  confidence: 'medium',
+  checked: '2026-12'
 });

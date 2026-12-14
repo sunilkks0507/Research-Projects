@@ -5,13 +5,13 @@ window.SITE.topics.push({
   area: 'tech',
   summary: 'Almost all data that crosses oceans — video calls, UPI-linked cloud services, stock trades, emails — travels not via satellites but through a few hundred fibre-optic cables lying on the seabed. This explainer covers how these cables work, who builds and owns them, why they break, and why India is racing to add more of them.',
   keyFacts: [
-    'Submarine cables carry the vast majority — commonly estimated at **over 95%** — of intercontinental internet and data traffic.',
-    'Research firm TeleGeography counts **more than 500** active and planned submarine cable systems, totalling well over a million kilometres.',
+    'Submarine cables carry the **vast majority** of intercontinental internet and data traffic; satellites carry only a small share.',
+    'Research firm TeleGeography counted about **570 submarine cable systems in service** and around 80 more planned in early 2025.',
     'A deep-sea cable is roughly the **width of a garden hose** — about 2 cm — while cables near shore are thicker and armoured with steel wire.',
-    'Globally there are around **150–200 cable faults a year**, most caused accidentally by fishing gear and ship anchors rather than sabotage, according to the International Cable Protection Committee.',
+    'Globally there are around **150–200 cable faults a year**; roughly 70–80% are caused accidentally by fishing gear and ship anchors rather than sabotage, according to the International Cable Protection Committee.',
     'The first transatlantic telegraph cable worked for only about three weeks in **1858**; a lasting link was laid in **1866** by the steamship *Great Eastern*.',
     'The first transatlantic **fibre-optic** cable, TAT-8, entered service in **1988**.',
-    'Modern cables carry hundreds of terabits per second; Microsoft and Meta’s MAREA cable (2017) between the US and Spain was designed for about 160 Tbps.',
+    'Modern cables carry hundreds of terabits per second; Microsoft and Meta’s MAREA cable (2017) between the US and Spain was among the highest-capacity cables of its time.',
     'India’s international cable landings are concentrated in **Mumbai and Chennai**, with smaller numbers at Kochi, Thoothukudi and a few other sites.'
   ],
   sections: [
@@ -28,7 +28,7 @@ window.SITE.topics.push({
       p: [
         'The first undersea telegraph cable crossed the English Channel in 1850–51. In 1858 a transatlantic cable carried a message from Queen Victoria to US President Buchanan, but it failed within weeks, partly because operators applied too high a voltage. In 1866 the giant steamship *Great Eastern* laid a durable cable, and soon a web of British-dominated telegraph cables linked the empire — including India, connected to Britain by cable in 1870. Control of cables became a strategic asset: in the First World War Britain cut Germany’s cables within hours.',
         'Telephone cables followed in 1956 with TAT-1 across the Atlantic. The big leap came with **fibre optics**: TAT-8, which entered service in 1988, carried light instead of electrical signals. Through the 1990s and 2000s, consortia of telecom companies laid fibre around the world, including the SEA-ME-WE (South-East Asia–Middle East–Western Europe) series that connects India.',
-        'Since the mid-2010s, the biggest investors have been technology giants. Google, Meta, Microsoft and Amazon now own or part-own a large and growing share of new capacity, building cables to link their own data centres. Meta’s **2Africa**, one of the longest cable systems ever planned at about 45,000 km, circles Africa and connects to Europe, the Middle East and India.'
+        'Since the mid-2010s, the biggest investors have been technology giants. Google, Meta, Microsoft and Amazon now own or part-own a large and growing share of new capacity, building cables to link their own data centres. Meta’s **2Africa**, one of the longest cable systems ever planned at about 45,000 km, circles Africa and connects to Europe, the Middle East and India; its 2Africa Pearls branch was landed in Mumbai by Bharti Airtel in 2025.'
       ]
     },
     {
@@ -43,7 +43,7 @@ window.SITE.topics.push({
       h: 'Why cables break — and the sabotage question',
       p: [
         'Most faults are accidents: trawlers dragging nets and ships dropping or dragging anchors cause the majority, according to the International Cable Protection Committee. Natural hazards also play a role. An earthquake off Taiwan in December 2006 triggered undersea landslides that cut multiple cables and slowed internet access across East Asia. In January 2022 the Hunga Tonga volcanic eruption severed Tonga’s only international cable, cutting the country off for weeks.',
-        'In early 2024 three cables in the **Red Sea** were damaged, apparently by the dragging anchor of the cargo ship *Rubymar*, which had been struck by a Houthi missile and later sank. Because the Red Sea is a key corridor between Asia and Europe, traffic had to be rerouted. In the Baltic Sea, a series of cable and pipeline breaks in 2023–2025 involving ships dragging anchors led European governments to suspect deliberate sabotage and step up naval patrols.',
+        'In February 2024 three cables in the **Red Sea** (AAE-1, Seacom and EIG) were cut, apparently by the dragging anchor of the cargo ship *Rubymar*, which had been struck by a Houthi missile and later sank. Because the Red Sea is a key corridor between Asia and Europe, traffic had to be rerouted. In the Baltic Sea, a series of cable and pipeline breaks in 2023–2025 involving ships dragging anchors led European governments to suspect deliberate sabotage and step up naval patrols.',
         'Under international law — the 1884 Convention for the Protection of Submarine Telegraph Cables and the 1982 **UN Convention on the Law of the Sea (UNCLOS)** — damaging cables is prohibited, but enforcement in international waters is weak and proving intent is hard. Cables are increasingly seen as critical infrastructure to be protected like power grids, and also as possible targets for espionage, since whoever controls landing stations can potentially access traffic.'
       ]
     },
@@ -52,7 +52,7 @@ window.SITE.topics.push({
       p: [
         'India is connected to the world by a growing number of submarine cables, but they land at only a handful of places. **Mumbai** (around Versova and nearby sites) and **Chennai** host most of the landing stations, with others at Kochi, Thoothukudi and a few more locations. This concentration is a vulnerability: a natural disaster or attack at one hub could hit a large share of international capacity. Industry groups and the government have discussed incentives for new landing sites on the east and west coasts.',
         'Important systems include the SEA-ME-WE series, Bharti Airtel’s and Tata Communications’ investments in global consortia, Reliance Jio’s **India–Asia–Xpress (IAX)** and **India–Europe–Xpress (IEX)** cables, and Meta’s 2Africa Pearls extension. Tata Communications, through its 2002–2005 acquisitions of the former VSNL and Tyco Global Network, became one of the world’s largest owners of submarine cable capacity.',
-        'Cables also connect India’s islands. The **Chennai–Andaman & Nicobar Islands** cable, about 2,300 km long, was inaugurated in August 2020, bringing high-speed internet to Port Blair and other islands for the first time. The **Kochi–Lakshadweep Islands** cable followed, inaugurated in January 2024. Both were funded through the government’s Universal Service Obligation Fund (now Digital Bharat Nidhi) and built with BSNL.',
+        'Cables also connect India’s islands. The **Chennai–Andaman & Nicobar Islands** cable, about 2,300 km long, was inaugurated on 10 August 2020, bringing high-speed internet to Port Blair and other islands for the first time. The **Kochi–Lakshadweep Islands** cable followed, inaugurated in January 2024. Both were funded through the government’s Universal Service Obligation Fund (now Digital Bharat Nidhi) and built with BSNL.',
         'Operators have long complained that repairs in Indian waters can be slowed by permission requirements for foreign-flagged repair ships, and India has no domestic cable-repair ship. Proposals to build Indian repair capacity and to streamline approvals are part of the debate on making India a regional data hub as data centres multiply in Mumbai, Chennai and Hyderabad.'
       ]
     },
@@ -77,7 +77,7 @@ window.SITE.topics.push({
     { d: '2017', e: 'MAREA, built by Microsoft, Meta (then Facebook) and Telxius, links Virginia and Bilbao.' },
     { d: '2020-08', e: 'Chennai–Andaman & Nicobar Islands submarine cable inaugurated.' },
     { d: '2022-01', e: 'Hunga Tonga eruption severs Tonga’s only international cable.' },
-    { d: '2024', e: 'Kochi–Lakshadweep cable inaugurated (January); three Red Sea cables damaged (February–March).' }
+    { d: '2024', e: 'Kochi–Lakshadweep cable inaugurated (January); three Red Sea cables cut (February).' }
   ],
   openQuestions: [
     'How can countries protect cables in international waters from sabotage when attribution is so difficult?',
@@ -93,14 +93,20 @@ window.SITE.topics.push({
     { t: 'Transatlantic telegraph cable — Wikipedia', u: 'https://en.wikipedia.org/wiki/Transatlantic_telegraph_cable', k: 'wiki' }
   ],
   sources: [
-    { t: 'Submarine communications cable — Wikipedia', u: 'https://en.wikipedia.org/wiki/Submarine_communications_cable', k: 'wiki' },
-    { t: 'Transatlantic telegraph cable — Wikipedia', u: 'https://en.wikipedia.org/wiki/Transatlantic_telegraph_cable', k: 'wiki' },
+    { t: 'Submarine communications cable — Wikipedia', u: 'https://en.wikipedia.org/wiki/Submarine_communications_cable', k: 'wiki', unverified: true },
+    { t: 'Transatlantic telegraph cable — Wikipedia', u: 'https://en.wikipedia.org/wiki/Transatlantic_telegraph_cable', k: 'wiki', unverified: true },
     { t: 'TAT-8 — Wikipedia', u: 'https://en.wikipedia.org/wiki/TAT-8', k: 'wiki' },
-    { t: 'Submarine Cable Map — TeleGeography', u: 'https://www.submarinecablemap.com/', k: 'dataset' },
+    { t: 'Submarine Cable Map — TeleGeography', u: 'https://www.submarinecablemap.com/', k: 'dataset', unverified: true },
     { t: 'International Cable Protection Committee', u: 'https://www.iscpc.org/', k: 'official' },
-    { t: 'Department of Telecommunications, Government of India', u: 'https://dot.gov.in/', k: 'gov' }
+    { t: 'Department of Telecommunications, Government of India', u: 'https://dot.gov.in/', k: 'gov', unverified: true },
+    { t: 'How many submarine cables are there, anyway? — TeleGeography', u: 'https://blog.telegeography.com/how-many-submarine-cables-are-there-anyway', k: 'blog' },
+    { t: 'Damage to submarine cables from dragged anchors — ICPC', u: 'https://iscpc.org/publications/icpc-viewpoints/damage-to-submarine-cables-from-dragged-anchors/', k: 'official' },
+    { t: 'Submarine OFC connectivity to Andaman and Nicobar Islands — USOF', u: 'https://usof.gov.in/en/submarine-ofc-connectivity-to-andaman-and-nicobar-islands', k: 'gov' },
+    { t: 'Transatlantic communications cable — Wikipedia', u: 'https://en.wikipedia.org/wiki/Transatlantic_communications_cable', k: 'wiki' }
   ],
   tags: ['internet', 'infrastructure', 'telecom', 'geopolitics', 'fibre optics'],
   related: ['semiconductor-supply-chain', 'ransomware-economy'],
-  updated: '2026-12'
+  updated: '2026-12',
+  confidence: 'medium',
+  checked: '2026-12'
 });

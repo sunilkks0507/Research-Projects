@@ -5,14 +5,14 @@ window.SITE.topics.push({
   area: 'tech',
   summary: 'Computer chips are made through one of the most complex and geographically concentrated supply chains on Earth, with key steps controlled by a handful of companies in Taiwan, the Netherlands, the US, South Korea and Japan. This explainer walks through how a chip is made, why that concentration worries governments, and what India’s semiconductor mission is trying to build.',
   keyFacts: [
-    'Global semiconductor sales were roughly **US$630 billion in 2024**, according to the Semiconductor Industry Association, after about US$527 billion in 2023.',
+    'Global semiconductor sales were roughly **US$630 billion in 2024** (US$627.6 billion, up 19.1%), according to the Semiconductor Industry Association, after about US$527 billion in 2023.',
     'Taiwan’s **TSMC**, founded in 1987 by Morris Chang, manufactures the large majority — commonly estimated at around 90% — of the world’s most advanced logic chips.',
-    'The Dutch company **ASML** is the only maker of extreme-ultraviolet (EUV) lithography machines, each costing well over US$150 million; without them the most advanced chips cannot be made.',
-    'A modern leading-edge fab (factory) costs **US$20 billion or more** and takes several years to build.',
-    'The US **CHIPS and Science Act** (August 2022) set aside about US$52.7 billion for domestic chip manufacturing, research and workforce programmes.',
-    'The **India Semiconductor Mission** was launched in December 2021 with an outlay of ₹76,000 crore, offering fiscal support of up to about half of eligible project costs.',
-    'India’s first approved commercial fab is a **Tata Electronics–PSMC** project in Dholera, Gujarat, with a stated investment of about ₹91,000 crore (approved February 2024).',
-    'India is often estimated to host about a **fifth of the world’s chip-design engineers**, through design centres of global firms in Bengaluru, Hyderabad, Noida and elsewhere.'
+    'The Dutch company **ASML** is the only maker of extreme-ultraviolet (EUV) lithography machines, each costing well over US$100 million; without them the most advanced chips cannot be made.',
+    'A modern leading-edge fab (factory) costs **many billions of dollars — up to US$20 billion or more** — and takes several years to build.',
+    'The US **CHIPS and Science Act** (signed 9 August 2022) set aside about US$52.7 billion for domestic chip manufacturing, research and workforce programmes.',
+    'The **India Semiconductor Mission** was launched in December 2021 (programme notified on 21 December) with an outlay of ₹76,000 crore, offering fiscal support of up to about half of eligible project costs.',
+    'India’s first approved commercial fab is a **Tata Electronics–PSMC** project in Dholera, Gujarat, with a stated investment of about ₹91,000 crore (approved February 2024; foundation stone March 2024).',
+    'India hosts a large share of the world’s **chip-design engineers** — industry estimates often put it at around a fifth — through design centres of global firms in Bengaluru, Hyderabad, Noida and elsewhere.'
   ],
   sections: [
     {
@@ -51,9 +51,9 @@ window.SITE.topics.push({
     {
       h: 'India angle: the India Semiconductor Mission',
       p: [
-        'India’s earlier attempts had a painful history. The state-run Semiconductor Complex Limited in Mohali, set up in the early 1980s, was badly damaged by a fire in 1989 just as it was catching up with global technology, and several later plans for private fabs in the 2000s and 2010s stalled. The facility continues today as the Semi-Conductor Laboratory (SCL) under the Department of Space, mainly making chips for strategic uses.',
+        'India’s earlier attempts had a painful history. The state-run Semiconductor Complex Limited in Mohali, set up in 1976 and producing chips from 1984, was badly damaged by a fire on the night of 7 February 1989 just as it was catching up with global technology, and several later plans for private fabs in the 2000s and 2010s stalled. The facility continues today as the Semi-Conductor Laboratory (SCL), now under the Ministry of Electronics and IT, mainly making chips for strategic uses.',
         'In December 2021 the government announced a ₹76,000 crore programme and set up the **India Semiconductor Mission (ISM)** under the Ministry of Electronics and IT (MeitY). It offers fiscal support of roughly 50% of project cost from the Centre for fabs, display fabs and packaging units, with states such as Gujarat and Assam adding their own incentives, plus a **Design Linked Incentive (DLI)** scheme for chip-design startups.',
-        'Key approved projects include: a **Micron** memory assembly-and-test plant in Sanand, Gujarat (approved June 2023, total investment about US$2.75 billion); the **Tata Electronics–PSMC** fab in Dholera, Gujarat (about ₹91,000 crore, planned to make mature-node chips such as 28 nm and above); a **Tata** assembly-and-test unit in Jagiroad, Assam; and packaging units by **CG Power with Renesas** and by **Kaynes** in Sanand. Further approvals followed in 2025, including an HCL–Foxconn unit in Uttar Pradesh and projects in Odisha and Punjab, taking the total to around ten approved projects.',
+        'Key approved projects include: a **Micron** memory assembly-and-test plant in Sanand, Gujarat (approved June 2023, total investment about US$2.75 billion or ₹22,516 crore; inaugurated in February 2026); the **Tata Electronics–PSMC** fab in Dholera, Gujarat (about ₹91,000 crore, planned to make mature-node chips in the 28–110 nm range; 2026 reports said it may start at 90 nm, with commercial production pushed to around mid-2028); a **Tata** assembly-and-test unit in Jagiroad, Assam; and packaging units by **CG Power with Renesas** and by **Kaynes** in Sanand. Further approvals followed in 2025, including an HCL–Foxconn unit in Uttar Pradesh and projects in Odisha, Punjab and Andhra Pradesh, taking the total to ten approved projects (about ₹1.6 lakh crore across six states) by August 2025 and twelve by mid-2026.',
         'Early chips from pilot lines and packaging units were showcased at the Semicon India 2025 event in New Delhi, and the government has discussed a second phase of the mission. Realistically, India’s first fabs target **mature nodes** used in cars, power electronics, appliances and telecom — a large, steady market — rather than the cutting-edge chips made by TSMC.'
       ]
     },
@@ -95,15 +95,20 @@ window.SITE.topics.push({
     { t: 'Extreme ultraviolet lithography — Wikipedia', u: 'https://en.wikipedia.org/wiki/Extreme_ultraviolet_lithography', k: 'wiki' }
   ],
   sources: [
-    { t: 'Semiconductor industry — Wikipedia', u: 'https://en.wikipedia.org/wiki/Semiconductor_industry', k: 'wiki' },
-    { t: 'TSMC — Wikipedia', u: 'https://en.wikipedia.org/wiki/TSMC', k: 'wiki' },
-    { t: 'ASML Holding — Wikipedia', u: 'https://en.wikipedia.org/wiki/ASML_Holding', k: 'wiki' },
+    { t: 'Semiconductor industry — Wikipedia', u: 'https://en.wikipedia.org/wiki/Semiconductor_industry', k: 'wiki', unverified: true },
+    { t: 'TSMC — Wikipedia', u: 'https://en.wikipedia.org/wiki/TSMC', k: 'wiki', unverified: true },
+    { t: 'ASML Holding — Wikipedia', u: 'https://en.wikipedia.org/wiki/ASML_Holding', k: 'wiki', unverified: true },
     { t: 'CHIPS and Science Act — Wikipedia', u: 'https://en.wikipedia.org/wiki/CHIPS_and_Science_Act', k: 'wiki' },
-    { t: 'India Semiconductor Mission — official site', u: 'https://ism.gov.in/', k: 'gov' },
-    { t: 'Ministry of Electronics and Information Technology', u: 'https://www.meity.gov.in/', k: 'gov' },
-    { t: 'Semiconductor Industry Association', u: 'https://www.semiconductors.org/', k: 'official' }
+    { t: 'India Semiconductor Mission — official site', u: 'https://ism.gov.in/', k: 'gov', unverified: true },
+    { t: 'Ministry of Electronics and Information Technology', u: 'https://www.meity.gov.in/', k: 'gov', unverified: true },
+    { t: 'Semiconductor Industry Association', u: 'https://www.semiconductors.org/', k: 'official' },
+    { t: 'Global Semiconductor Sales Increase 19.1% in 2024 — SIA', u: 'https://www.semiconductors.org/global-semiconductor-sales-increase-19-1-in-2024/', k: 'official' },
+    { t: 'PM inaugurates Micron Technology’s semiconductor ATMP facility in Sanand — PMO', u: 'https://www.pmindia.gov.in/en/news_updates/pm-inaugurates-micron-technologys-semiconductor-assembly-test-and-packaging-atmp-facility-in-sanandgujarat/', k: 'gov' },
+    { t: 'Fact sheet: CHIPS and Science Act — The White House (2022)', u: 'https://www.whitehouse.gov/briefing-room/statements-releases/2022/08/09/fact-sheet-chips-and-science-act-will-lower-costs-create-jobs-strengthen-supply-chains-and-counter-china/', k: 'gov' }
   ],
   tags: ['semiconductors', 'chips', 'manufacturing', 'geopolitics', 'make in india'],
   related: ['large-language-models', 'undersea-cables'],
-  updated: '2026-12'
+  updated: '2026-12',
+  confidence: 'medium',
+  checked: '2026-12'
 });

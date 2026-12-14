@@ -3,9 +3,9 @@ window.SITE_STATS = {
  "markets": {
   "entries": 403,
   "scored": 255,
-  "checked": 67,
-  "medium": 79,
-  "pending": 109,
+  "checked": 73,
+  "medium": 87,
+  "pending": 95,
   "logs": 7,
   "byCollection": {
    "cases": {
@@ -35,9 +35,9 @@ window.SITE_STATS = {
    "institutions": {
     "label": "Institutions",
     "entries": 30,
-    "checked": 6,
-    "medium": 10,
-    "pending": 14,
+    "checked": 12,
+    "medium": 18,
+    "pending": 0,
     "scored": true
    },
    "learnmore": {
@@ -65,7 +65,7 @@ window.SITE_STATS = {
     "scored": true
    }
   },
-  "pct": 57.3
+  "pct": 62.7
  },
  "explore": {
   "entries": 111,
@@ -98,8 +98,8 @@ window.SITE_STATS = {
   "entries": 160,
   "scored": 20,
   "checked": 0,
-  "medium": 5,
-  "pending": 15,
+  "medium": 8,
+  "pending": 12,
   "logs": 1,
   "byCollection": {
    "glossary": {
@@ -114,20 +114,20 @@ window.SITE_STATS = {
     "label": "Topics",
     "entries": 20,
     "checked": 0,
-    "medium": 5,
-    "pending": 15,
+    "medium": 8,
+    "pending": 12,
     "scored": true
    }
   },
-  "pct": 25
+  "pct": 40
  },
  "computing": {
   "entries": 403,
   "scored": 253,
-  "checked": 64,
-  "medium": 32,
-  "pending": 157,
-  "logs": 4,
+  "checked": 99,
+  "medium": 38,
+  "pending": 116,
+  "logs": 6,
   "byCollection": {
    "concepts": {
     "label": "Concepts",
@@ -156,9 +156,9 @@ window.SITE_STATS = {
    "orgs": {
     "label": "Organisations",
     "entries": 33,
-    "checked": 0,
+    "checked": 17,
     "medium": 0,
-    "pending": 33,
+    "pending": 16,
     "scored": true
    },
    "people": {
@@ -172,13 +172,13 @@ window.SITE_STATS = {
    "timeline": {
     "label": "Timeline",
     "entries": 70,
-    "checked": 38,
-    "medium": 8,
-    "pending": 24,
+    "checked": 56,
+    "medium": 14,
+    "pending": 0,
     "scored": true
    }
   },
-  "pct": 37.9
+  "pct": 54.2
  },
  "career": {
   "entries": 275,

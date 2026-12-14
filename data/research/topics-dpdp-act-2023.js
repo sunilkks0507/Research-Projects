@@ -3,17 +3,19 @@ window.SITE.topics.push({
   id: 'dpdp-act-2023',
   title: 'The Digital Personal Data Protection Act, 2023',
   area: 'policy',
+  confidence: 'medium',
+  checked: '2026-12',
   summary: 'The Digital Personal Data Protection (DPDP) Act, 2023 is India’s first comprehensive law on how organisations may collect and use people’s personal data, built on consent, a set of “legitimate uses”, user rights and penalties of up to ₹250 crore. This explainer traces the six-year journey from the Supreme Court’s 2017 privacy judgment to the Act and its 2025 Rules, explains the key concepts in plain language, and compares the law with Europe’s GDPR.',
   keyFacts: [
     'A nine-judge bench of the Supreme Court held in August 2017 (Justice K.S. Puttaswamy v. Union of India) that privacy is a fundamental right under the Constitution.',
-    'An expert committee chaired by retired Justice B.N. Srikrishna, set up in 2017, submitted a draft data protection bill in July 2018.',
-    'The Personal Data Protection Bill, 2019 went to a Joint Parliamentary Committee and was withdrawn in August 2022 after the committee proposed many changes.',
+    'An expert committee chaired by retired Justice B.N. Srikrishna, set up on 31 July 2017, submitted its report and a draft data protection bill on 27 July 2018.',
+    'The Personal Data Protection Bill, 2019 went to a Joint Parliamentary Committee and was withdrawn in August 2022 after the committee proposed 81 amendments.',
     'The DPDP Bill, 2023 was introduced in the Lok Sabha on 3 August 2023, passed by both Houses within about a week, and received presidential assent on 11 August 2023.',
     'The Act covers only digital personal data (or data digitised later), including processing outside India if it involves offering goods or services to people in India.',
     'Penalties are set by a Data Protection Board of India and can reach ₹250 crore for a failure to take reasonable security safeguards to prevent a data breach.',
     'Processing children’s data (under 18) requires verifiable parental consent, and tracking, behavioural monitoring and targeted advertising directed at children are barred, subject to exemptions.',
-    'The Act amended the Right to Information Act to broaden the exemption for personal information, and repealed section 43A of the IT Act, 2000.',
-    'Draft DPDP Rules were published for consultation in January 2025; the final Rules were notified in November 2025 with most obligations phased in over about 18 months.'
+    'Through section 44(3), the Act amended section 8(1)(j) of the Right to Information Act to exempt all personal information, removing the earlier public-interest qualification; it is also meant to replace the IT Act’s section 43A data-security regime.',
+    'Draft DPDP Rules were published for consultation on 3 January 2025; the final Rules were notified on 13–14 November 2025, with the Data Protection Board set up at once and most obligations phased in over 12–18 months.'
   ],
   sections: [
     {
@@ -27,9 +29,9 @@ window.SITE.topics.push({
     {
       h: 'A long road: 2017 to 2023',
       p: [
-        'In July 2017 the government set up a committee under retired Supreme Court judge **B.N. Srikrishna**. Its July 2018 report and draft bill proposed a GDPR-like regime with a strong Data Protection Authority, categories of “sensitive” data, and a requirement that a copy of personal data be stored in India (**data localisation**).',
-        'The government’s **Personal Data Protection Bill, 2019** kept much of this but added broad exemptions for government agencies, which Justice Srikrishna himself criticised as risking an “Orwellian state”. The bill went to a **Joint Parliamentary Committee**, which reported in December 2021 with a renamed *Data Protection Bill, 2021*, extending it to non-personal data and making many other changes. Faced with more than 80 amendments, the government **withdrew the bill in August 2022** and promised a simpler, “comprehensive legal framework”.',
-        'A much shorter draft, the **Digital Personal Data Protection Bill, 2022**, was published for public comment in November 2022. A revised version was introduced in the **Lok Sabha on 3 August 2023**, passed there on 7 August and in the Rajya Sabha on 9 August, and received presidential assent on **11 August 2023**. Large parts of the Act, however, could only operate after the government framed **Rules**. Draft Rules appeared in January 2025, and the final **DPDP Rules, 2025** were notified in November 2025, with the Data Protection Board provisions taking effect at once and most duties of companies phased in over the following 12–18 months.'
+        'On 31 July 2017 the government set up a committee under retired Supreme Court judge **B.N. Srikrishna**. Its July 2018 report and draft bill proposed a GDPR-like regime with a strong Data Protection Authority, categories of “sensitive” data, and a requirement that a copy of personal data be stored in India (**data localisation**).',
+        'The government’s **Personal Data Protection Bill, 2019** kept much of this but added broad exemptions for government agencies, which Justice Srikrishna himself criticised as risking an “Orwellian state”. The bill went to a **Joint Parliamentary Committee**, which reported on 16 December 2021 with a renamed *Data Protection Bill, 2021*, extending it to non-personal data and making many other changes. Faced with 81 proposed amendments, the government **withdrew the bill in August 2022** and promised a simpler, “comprehensive legal framework”.',
+        'A much shorter draft, the **Digital Personal Data Protection Bill, 2022**, was published for public comment in November 2022. A revised version was introduced in the **Lok Sabha on 3 August 2023**, passed there on 7 August and in the Rajya Sabha on 9 August, and received presidential assent on **11 August 2023**. Large parts of the Act, however, could only operate after the government framed **Rules**. Draft Rules appeared on 3 January 2025, and the final **DPDP Rules, 2025** were notified on 13–14 November 2025, with the Data Protection Board provisions taking effect at once and most duties of companies phased in over the following 12–18 months (to about May 2027).'
       ]
     },
     {
@@ -53,7 +55,7 @@ window.SITE.topics.push({
       h: 'Enforcement: the Data Protection Board',
       p: [
         'The Act sets up a **Data Protection Board of India** to inquire into breaches and impose penalties. The Board is a digital-first body: complaints, hearings and orders are meant to be handled online. Appeals go to the **Telecom Disputes Settlement and Appellate Tribunal (TDSAT)**, and then to the Supreme Court. The Board can also direct mediation and accept **voluntary undertakings** from companies.',
-        'Penalties are listed in a schedule: up to **₹250 crore** for failing to take reasonable security safeguards to prevent a breach; up to **₹200 crore** for failing to notify a breach or for breaching the obligations on children’s data; up to **₹150 crore** for breaching the additional duties of Significant Data Fiduciaries; and up to ₹50 crore for other breaches. In deciding amounts, the Board must consider factors such as the nature, gravity and duration of the breach and the steps taken to mitigate it. Penalties go to the government; the Act does **not** provide a route for individuals to claim compensation for harm, a key difference from the repealed section 43A.',
+        'Penalties are listed in a schedule: up to **₹250 crore** for failing to take reasonable security safeguards to prevent a breach; somewhat lower but still very large caps for failing to notify a breach, for breaching the obligations on children’s data and for breaching the additional duties of Significant Data Fiduciaries; and up to ₹50 crore for any other breach. In deciding amounts, the Board must consider factors such as the nature, gravity and duration of the breach and the steps taken to mitigate it. Penalties go to the government; the Act does **not** provide a route for individuals to claim compensation for harm, a key difference from the old section 43A regime it replaces.',
         'Critics note that the Board’s members are appointed by the central government on terms set by the government, unlike the independent supervisory authorities of the EU, which raises questions when the government itself is a large processor of data. The government has argued that a lean, digital Board will resolve complaints faster than a large regulator.'
       ]
     },
@@ -61,14 +63,14 @@ window.SITE.topics.push({
       h: 'How it compares with the GDPR, and the main debates',
       p: [
         'The EU’s **General Data Protection Regulation (GDPR)**, applicable since May 2018, is the global reference point. Both laws rest on consent and purpose limitation, give individuals rights, require breach notification and allow large fines. But the DPDP Act is much shorter and simpler. It does not create special categories of **sensitive data** (such as health, religion or sexual orientation) with higher protection; it has no general **“legitimate interests”** ground for companies, but a narrower list of legitimate uses; it does not give a right to **data portability** or a right to object to automated decision-making; and its fines are capped amounts in rupees rather than a percentage of global turnover (GDPR allows up to 4% of worldwide annual turnover or €20 million).',
-        'Debates continue on several fronts. **Government exemptions** under section 17 could, critics argue, allow surveillance without the safeguards the *Puttaswamy* judgment demanded, such as proportionality. Journalists and transparency activists object to the amendment of the **RTI Act**, which now exempts all personal information from disclosure, removing the earlier public-interest override. Businesses worry about compliance costs, verifiable parental consent and the short timelines for breach reporting. Supporters reply that the Act finally gives Indians enforceable data rights, is simple enough for small businesses to understand, and can be strengthened through Rules and amendments as experience grows.'
+        'Debates continue on several fronts. **Government exemptions** under section 17 could, critics argue, allow surveillance without the safeguards the *Puttaswamy* judgment demanded, such as proportionality. Journalists and transparency activists object to the amendment of the **RTI Act** by section 44(3), which now exempts all personal information from disclosure, removing the earlier public-interest override; opposition parties have demanded its repeal and the provision has been challenged in the Supreme Court. Businesses worry about compliance costs, verifiable parental consent and the short timelines for breach reporting. Supporters reply that the Act finally gives Indians enforceable data rights, is simple enough for small businesses to understand, and can be strengthened through Rules and amendments as experience grows.'
       ]
     }
   ],
   timeline: [
     { d: '2000', e: 'The Information Technology Act is passed; section 43A (added in 2008) later provides limited data-security duties.' },
     { d: '2011', e: 'The SPDI Rules set basic security requirements for “sensitive personal data”.' },
-    { d: '2017-07', e: 'The Justice B.N. Srikrishna committee on data protection is constituted.' },
+    { d: '2017-07', e: 'The Justice B.N. Srikrishna committee on data protection is constituted (31 July).' },
     { d: '2017-08', e: 'The Supreme Court’s nine-judge bench declares privacy a fundamental right in the Puttaswamy case.' },
     { d: '2018-05', e: 'The EU’s GDPR becomes applicable.' },
     { d: '2018-07', e: 'The Srikrishna committee submits its report and draft Personal Data Protection Bill.' },
@@ -77,6 +79,7 @@ window.SITE.topics.push({
     { d: '2022-08', e: 'The government withdraws the 2019 bill.' },
     { d: '2022-11', e: 'A draft Digital Personal Data Protection Bill, 2022 is released for public consultation.' },
     { d: '2023-08', e: 'Parliament passes the DPDP Bill; it receives presidential assent on 11 August 2023.' },
+    { d: '2025-01', e: 'Draft DPDP Rules are published for public consultation (3 January).' },
     { d: '2025-11', e: 'The DPDP Rules, 2025 are notified, beginning a phased implementation of the Act.' }
   ],
   openQuestions: [
@@ -93,12 +96,14 @@ window.SITE.topics.push({
     { t: 'India Code — official repository of central Acts', u: 'https://www.indiacode.nic.in/', k: 'gov' }
   ],
   sources: [
-    { t: 'Ministry of Electronics and Information Technology (MeitY)', u: 'https://www.meity.gov.in/', k: 'gov' },
+    { t: 'Ministry of Electronics and Information Technology (MeitY)', u: 'https://www.meity.gov.in/', k: 'gov', unverified: true },
     { t: 'Digital Personal Data Protection Act, 2023 — Wikipedia', u: 'https://en.wikipedia.org/wiki/Digital_Personal_Data_Protection_Act,_2023', k: 'wiki' },
-    { t: 'General Data Protection Regulation — Wikipedia', u: 'https://en.wikipedia.org/wiki/General_Data_Protection_Regulation', k: 'wiki' },
-    { t: 'PRS Legislative Research', u: 'https://prsindia.org/', k: 'reference' },
+    { t: 'General Data Protection Regulation — Wikipedia', u: 'https://en.wikipedia.org/wiki/General_Data_Protection_Regulation', k: 'wiki', unverified: true },
+    { t: 'PRS Legislative Research', u: 'https://prsindia.org/', k: 'reference', unverified: true },
     { t: 'India Code', u: 'https://www.indiacode.nic.in/', k: 'gov' },
-    { t: 'Press Information Bureau, Government of India', u: 'https://pib.gov.in/', k: 'gov' }
+    { t: 'Press Information Bureau, Government of India', u: 'https://pib.gov.in/', k: 'gov' },
+    { t: 'The Digital Personal Data Protection Act, 2023 (text) — India Code', u: 'https://www.indiacode.nic.in/bitstream/123456789/22037/2/a2023-22.pdf', k: 'gov' },
+    { t: 'DPDP Rules, 2025 — PIB Backgrounder', u: 'https://pib.gov.in/PressReleasePage.aspx?PRID=2190655', k: 'gov' }
   ],
   tags: ['privacy', 'data protection', 'DPDP', 'MeitY', 'GDPR', 'law'],
   related: ['aadhaar-dbt', 'upi-india-stack'],

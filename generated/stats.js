@@ -3,9 +3,9 @@ window.SITE_STATS = {
  "markets": {
   "entries": 403,
   "scored": 255,
-  "checked": 99,
-  "medium": 118,
-  "pending": 38,
+  "checked": 108,
+  "medium": 124,
+  "pending": 23,
   "logs": 11,
   "byCollection": {
    "cases": {
@@ -19,9 +19,9 @@ window.SITE_STATS = {
    "concepts": {
     "label": "Concepts",
     "entries": 52,
-    "checked": 17,
-    "medium": 20,
-    "pending": 15,
+    "checked": 26,
+    "medium": 26,
+    "pending": 0,
     "scored": true
    },
    "glossary": {
@@ -65,7 +65,7 @@ window.SITE_STATS = {
     "scored": true
    }
   },
-  "pct": 85.1
+  "pct": 91
  },
  "explore": {
   "entries": 111,

@@ -20,7 +20,8 @@ window.SITE.concepts.push(
   sources: [
     { t: 'Candlestick chart — Wikipedia', u: 'https://en.wikipedia.org/wiki/Candlestick_chart', k: 'wiki' },
     { t: 'Candlestick — Investopedia', u: 'https://www.investopedia.com/terms/c/candlestick.asp', k: 'reference' }
-  ]
+  ],
+  checked: '2026-12'
 },
 {
   id: 'candlestick-patterns',
@@ -41,7 +42,8 @@ window.SITE.concepts.push(
   sources: [
     { t: 'Candlestick pattern — Wikipedia', u: 'https://en.wikipedia.org/wiki/Candlestick_pattern', k: 'wiki' },
     { t: 'Zerodha Varsity — Technical Analysis', u: 'https://zerodha.com/varsity/module/technical-analysis/', k: 'course' }
-  ]
+  ],
+  checked: '2026-12'
 },
 {
   id: 'support-and-resistance',
@@ -60,7 +62,8 @@ window.SITE.concepts.push(
   related: ['trends-and-moving-averages', 'candlestick-patterns', 'volume-analysis', 'using-stop-losses'],
   sources: [
     { t: 'Support and resistance — Wikipedia', u: 'https://en.wikipedia.org/wiki/Support_and_resistance', k: 'wiki' }
-  ]
+  ],
+  checked: '2026-12'
 },
 {
   id: 'trends-and-moving-averages',
@@ -81,7 +84,8 @@ window.SITE.concepts.push(
   sources: [
     { t: 'Moving average — Wikipedia', u: 'https://en.wikipedia.org/wiki/Moving_average', k: 'wiki' },
     { t: 'Dow theory — Wikipedia', u: 'https://en.wikipedia.org/wiki/Dow_theory', k: 'wiki' }
-  ]
+  ],
+  checked: '2026-12'
 },
 {
   id: 'volume-analysis',
@@ -102,7 +106,8 @@ window.SITE.concepts.push(
   sources: [
     { t: 'Volume (finance) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Volume_(finance)', k: 'wiki' },
     { t: 'Volume-weighted average price — Wikipedia', u: 'https://en.wikipedia.org/wiki/Volume-weighted_average_price', k: 'wiki' }
-  ]
+  ],
+  checked: '2026-12'
 },
 {
   id: 'wyckoff-method',
@@ -122,7 +127,8 @@ window.SITE.concepts.push(
   related: ['volume-analysis', 'support-and-resistance', 'trends-and-moving-averages'],
   sources: [
     { t: 'Richard Wyckoff — Wikipedia', u: 'https://en.wikipedia.org/wiki/Richard_Wyckoff', k: 'wiki' }
-  ]
+  ],
+  checked: '2026-12'
 },
 {
   id: 'position-sizing',
@@ -142,9 +148,11 @@ window.SITE.concepts.push(
   tags: ['risk-management', 'position-sizing'],
   related: ['risk-per-trade-and-r-multiples', 'using-stop-losses', 'risk-of-ruin-and-expectancy', 'margin-and-leverage'],
   sources: [
-    { t: 'Kelly criterion — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kelly_criterion', k: 'wiki' },
-    { t: 'Position Sizing — Investopedia', u: 'https://www.investopedia.com/terms/p/positionsizing.asp', k: 'reference' }
-  ]
+    { t: 'Kelly criterion — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kelly_criterion', unverified: true, k: 'wiki' },
+    { t: 'Position Sizing — Investopedia', u: 'https://www.investopedia.com/terms/p/positionsizing.asp', unverified: true, k: 'reference' }
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 },
 {
   id: 'risk-per-trade-and-r-multiples',
@@ -164,9 +172,11 @@ window.SITE.concepts.push(
   tags: ['risk-management', 'journal'],
   related: ['position-sizing', 'risk-of-ruin-and-expectancy', 'using-stop-losses'],
   sources: [
-    { t: 'Expected value — Wikipedia', u: 'https://en.wikipedia.org/wiki/Expected_value', k: 'wiki' },
-    { t: 'Risk/Reward Ratio — Investopedia', u: 'https://www.investopedia.com/terms/r/riskrewardratio.asp', k: 'reference' }
-  ]
+    { t: 'Expected value — Wikipedia', u: 'https://en.wikipedia.org/wiki/Expected_value', unverified: true, k: 'wiki' },
+    { t: 'Risk/Reward Ratio — Investopedia', u: 'https://www.investopedia.com/terms/r/riskrewardratio.asp', unverified: true, k: 'reference' }
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 },
 {
   id: 'using-stop-losses',
@@ -185,9 +195,11 @@ window.SITE.concepts.push(
   tags: ['risk-management', 'stop-loss'],
   related: ['order-types', 'position-sizing', 'risk-per-trade-and-r-multiples', 'support-and-resistance'],
   sources: [
-    { t: 'Order (exchange) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Order_(exchange)', k: 'wiki' },
-    { t: 'Average true range — Wikipedia', u: 'https://en.wikipedia.org/wiki/Average_true_range', k: 'wiki' }
-  ]
+    { t: 'Order (exchange) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Order_(exchange)', unverified: true, k: 'wiki' },
+    { t: 'Average true range — Wikipedia', u: 'https://en.wikipedia.org/wiki/Average_true_range', unverified: true, k: 'wiki' }
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 },
 {
   id: 'drawdown-and-recovery',
@@ -197,7 +209,7 @@ window.SITE.concepts.push(
   body: [
     '**Drawdown** measures pain: how far your account (or a fund, or an index) has fallen from its highest value. **Maximum drawdown** is the worst such fall over a period.',
     'Recovery is harder than the loss because the gain is earned on a smaller base. Lose 10% and you need 11.1% to recover; 20% needs 25%; 30% needs 42.9%; 50% needs 100%; 75% needs 300%; 90% needs 900%.',
-    'Indian indices have seen deep drawdowns: the Sensex fell by more than half during the 2008 global financial crisis, and the NIFTY fell close to 40% within weeks in March 2020. Mid- and small-cap indices have often fallen much more. Individual stocks can lose 80–100%.',
+    'Indian indices have seen deep drawdowns: the Sensex fell by more than half (over 60% from its January 2008 peak) during the 2008 global financial crisis, and the NIFTY fell about 38% from its February 2020 high within weeks to 23 March 2020. Mid- and small-cap indices have often fallen much more. Individual stocks can lose 80–100%.',
     'Drawdowns also test behaviour. Many investors abandon good strategies at the bottom of a drawdown, locking in losses. Knowing a strategy’s historical maximum drawdown — and whether you could sit through it — matters as much as its average return.',
     'Controls: position sizing, diversification, stop-losses, and reducing size during losing streaks. The goal is to keep drawdowns shallow enough to recover from, both financially and emotionally.'
   ],
@@ -208,8 +220,9 @@ window.SITE.concepts.push(
   related: ['risk-of-ruin-and-expectancy', 'position-sizing', 'diversification', 'compounding'],
   sources: [
     { t: 'Drawdown (economics) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Drawdown_(economics)', k: 'wiki' },
-    { t: 'Drawdown — Investopedia', u: 'https://www.investopedia.com/terms/d/drawdown.asp', k: 'reference' }
-  ]
+    { t: 'Drawdown — Investopedia', u: 'https://www.investopedia.com/terms/d/drawdown.asp', unverified: true, k: 'reference' }
+  ],
+  checked: '2026-12'
 },
 {
   id: 'risk-of-ruin-and-expectancy',
@@ -228,9 +241,11 @@ window.SITE.concepts.push(
   tags: ['risk-management', 'probability'],
   related: ['risk-per-trade-and-r-multiples', 'position-sizing', 'drawdown-and-recovery', 'margin-and-leverage'],
   sources: [
-    { t: 'Risk of ruin — Wikipedia', u: 'https://en.wikipedia.org/wiki/Risk_of_ruin', k: 'wiki' },
-    { t: 'Expected value — Wikipedia', u: 'https://en.wikipedia.org/wiki/Expected_value', k: 'wiki' }
-  ]
+    { t: 'Risk of ruin — Wikipedia', u: 'https://en.wikipedia.org/wiki/Risk_of_ruin', unverified: true, k: 'wiki' },
+    { t: 'Expected value — Wikipedia', u: 'https://en.wikipedia.org/wiki/Expected_value', unverified: true, k: 'wiki' }
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 },
 {
   id: 'diversification',
@@ -250,7 +265,8 @@ window.SITE.concepts.push(
   sources: [
     { t: 'Diversification (finance) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Diversification_(finance)', k: 'wiki' },
     { t: 'Modern portfolio theory — Wikipedia', u: 'https://en.wikipedia.org/wiki/Modern_portfolio_theory', k: 'wiki' }
-  ]
+  ],
+  checked: '2026-12'
 },
 {
   id: 'insider-trading-and-pit-rules',
@@ -261,16 +277,18 @@ window.SITE.concepts.push(
     '**Unpublished price-sensitive information (UPSI)** is information about a company that is not public and would likely affect its share price if known — quarterly results before release, dividends, mergers, fund-raising, major contracts, changes in key management.',
     'Under the **SEBI (Prohibition of Insider Trading) Regulations, 2015**, an **insider** — a connected person such as a director, employee, auditor or adviser, or anyone who has UPSI — must not trade while holding it, and must not pass it on (“tip”) except for legitimate purposes. The rules apply to relatives and friends who receive the information too.',
     'Companies must close the **trading window** for designated persons, typically from the end of a quarter until 48 hours after results are published; keep a **structured digital database** of who received UPSI; and require pre-clearance and disclosures of trades by insiders. Designated persons may not do a **contra trade** (opposite trade) within six months. Insiders who need to trade regularly can use pre-disclosed **trading plans**.',
-    'Penalties can be severe: under the SEBI Act, monetary penalties of up to ₹25 crore or three times the profit made, whichever is higher, plus disgorgement, market bans and criminal prosecution.',
+    'Penalties can be severe: under the SEBI Act, monetary penalties for insider trading can run to ₹25 crore or three times the profit made, whichever is higher (check Section 15G for the exact range), plus disgorgement, market bans and criminal prosecution.',
     'For ordinary investors: trading on a “tip” from someone inside a company, or on information circulating in private chat groups before an announcement, can expose you to SEBI action. Front-running (trading ahead of a client’s or fund’s large order) is a related, separately prohibited fraud.'
   ],
   example: 'A company’s finance manager learns on 5 April that quarterly profit has collapsed; results will be announced on 25 April. Her brother sells his shares at ₹900 on 10 April. After the announcement the stock falls to ₹700. SEBI’s surveillance spots the well-timed trade, links the brother to the employee through call records, and can order disgorgement of the ₹200 per share loss avoided, plus penalties.',
   tags: ['regulation', 'sebi', 'insider-trading'],
   related: ['kyc-basics', 'trading-costs-and-taxes', 'short-selling-and-slb'],
   sources: [
-    { t: 'Insider trading — Wikipedia', u: 'https://en.wikipedia.org/wiki/Insider_trading', k: 'wiki' },
+    { t: 'Insider trading — Wikipedia', u: 'https://en.wikipedia.org/wiki/Insider_trading', unverified: true, k: 'wiki' },
     { t: 'SEBI — official website', u: 'https://www.sebi.gov.in/', k: 'official' }
-  ]
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 },
 {
   id: 'short-selling-and-slb',
@@ -288,9 +306,10 @@ window.SITE.concepts.push(
   tags: ['short-selling', 'slb', 'market-structure'],
   related: ['settlement-cycle-explained', 'futures-contracts', 'options-basics', 'margin-and-leverage'],
   sources: [
-    { t: 'Short (finance) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Short_(finance)', k: 'wiki' },
+    { t: 'Short (finance) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Short_(finance)', unverified: true, k: 'wiki' },
     { t: 'NSE — official website', u: 'https://www.nseindia.com/', k: 'official' }
-  ]
+  ],
+  checked: '2026-12'
 },
 {
   id: 'trading-costs-and-taxes',
@@ -298,9 +317,9 @@ window.SITE.concepts.push(
   category: 'regulation',
   summary: 'Every trade carries costs — brokerage, Securities Transaction Tax (STT), exchange charges, SEBI fees, stamp duty and GST — and profits are taxed as capital gains or business income. Rates change often, so always check the latest budget.',
   body: [
-    'Costs per trade in India include: **brokerage** (flat or percentage, set by your broker); **Securities Transaction Tax (STT)**, introduced in 2004 and charged on exchange trades; **exchange transaction charges**; a small **SEBI turnover fee**; **stamp duty** on the buy side (uniform across states since 2020); and **18% GST** on brokerage and exchange charges. For frequent traders these add up and can turn a small gross profit into a net loss.',
-    'STT rates differ by segment. As revised from October 2024, STT was 0.1% on both buy and sell for equity delivery, 0.025% on the sell side for intraday equity, 0.02% on the sell side of futures, and 0.1% of the premium on the sell side of options — with a higher rate if an in-the-money option is exercised. Treat these as illustrative and check current rates.',
-    '**Capital gains on listed shares and equity funds** (after the July 2024 budget changes): **short-term** (held 12 months or less) taxed at 20%; **long-term** (held over 12 months) taxed at 12.5% on gains above ₹1.25 lakh a year. Cess is added on top. Earlier rates (15% and 10% above ₹1 lakh) applied before 23 July 2024.',
+    'Costs per trade in India include: **brokerage** (flat or percentage, set by your broker); **Securities Transaction Tax (STT)**, introduced in 2004 and charged on exchange trades; **exchange transaction charges**; a small **SEBI turnover fee** (₹10 per crore); **stamp duty** on the buy side (uniform across states since 2020); and **18% GST** on brokerage and exchange charges. For frequent traders these add up and can turn a small gross profit into a net loss.',
+    'STT rates differ by segment. Equity delivery is 0.1% on both buy and sell, and intraday equity 0.025% on the sell side. Derivative STT was raised in the Union Budget 2026–27, effective 1 April 2026: futures went from 0.02% to 0.05% on the sell side, and options from 0.1% to 0.15% of the premium on the sell side (and 0.15% on the settlement value when an in-the-money option is exercised). Treat these as illustrative and check current rates.',
+    '**Capital gains on listed shares and equity funds** (rates from the July 2024 budget, effective 23 July 2024): **short-term** (held 12 months or less) taxed at 20%; **long-term** (held over 12 months) taxed at 12.5% on gains above ₹1.25 lakh a year. Cess is added on top. Earlier rates (15% and 10% above ₹1 lakh) applied before 23 July 2024.',
     '**Intraday equity** profits are treated as *speculative business income*, and **F&O** profits as *non-speculative business income*, taxed at your slab rate; F&O traders may need to maintain books and get a tax audit above certain thresholds. Losses can be set off and carried forward under specific rules.',
     'This is a simplified overview, not tax advice. Rules change in almost every Union Budget; consult the Income Tax Department’s guidance or a chartered accountant.'
   ],
@@ -309,7 +328,9 @@ window.SITE.concepts.push(
   related: ['derivatives-and-f-and-o', 'risk-of-ruin-and-expectancy', 'insider-trading-and-pit-rules'],
   sources: [
     { t: 'Securities Transaction Tax — Wikipedia', u: 'https://en.wikipedia.org/wiki/Securities_Transaction_Tax', k: 'wiki' },
-    { t: 'Income Tax Department — official website', u: 'https://www.incometax.gov.in/', k: 'gov' }
-  ]
+    { t: 'Income Tax Department — official website', u: 'https://www.incometax.gov.in/', unverified: true, k: 'gov' }
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 }
 );

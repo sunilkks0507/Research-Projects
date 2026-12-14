@@ -19,7 +19,7 @@ window.SITE.concepts.push(
   related: ['candlestick-patterns', 'support-and-resistance', 'volume-analysis'],
   sources: [
     { t: 'Candlestick chart — Wikipedia', u: 'https://en.wikipedia.org/wiki/Candlestick_chart', k: 'wiki' },
-    { t: 'Candlestick — Investopedia', u: 'https://www.investopedia.com/terms/c/candlestick.asp', k: 'reference' }
+    { t: 'Candlestick — Investopedia', u: 'https://www.investopedia.com/terms/c/candlestick.asp', unverified: true, k: 'reference' }
   ],
   checked: '2026-12'
 },
@@ -41,7 +41,7 @@ window.SITE.concepts.push(
   related: ['candlestick-charts', 'support-and-resistance', 'using-stop-losses'],
   sources: [
     { t: 'Candlestick pattern — Wikipedia', u: 'https://en.wikipedia.org/wiki/Candlestick_pattern', k: 'wiki' },
-    { t: 'Zerodha Varsity — Technical Analysis', u: 'https://zerodha.com/varsity/module/technical-analysis/', k: 'course' }
+    { t: 'Zerodha Varsity — Technical Analysis', u: 'https://zerodha.com/varsity/module/technical-analysis/', unverified: true, k: 'course' }
   ],
   checked: '2026-12'
 },
@@ -307,7 +307,8 @@ window.SITE.concepts.push(
   related: ['settlement-cycle-explained', 'futures-contracts', 'options-basics', 'margin-and-leverage'],
   sources: [
     { t: 'Short (finance) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Short_(finance)', unverified: true, k: 'wiki' },
-    { t: 'NSE — official website', u: 'https://www.nseindia.com/', k: 'official' }
+    { t: 'NSE — official website', u: 'https://www.nseindia.com/', unverified: true, k: 'official' },
+    { t: 'NSE — Securities Lending and Borrowing features', u: 'https://www.nseindia.com/static/products-services/slbs-features', k: 'official' }
   ],
   checked: '2026-12'
 },
@@ -328,7 +329,8 @@ window.SITE.concepts.push(
   related: ['derivatives-and-f-and-o', 'risk-of-ruin-and-expectancy', 'insider-trading-and-pit-rules'],
   sources: [
     { t: 'Securities Transaction Tax — Wikipedia', u: 'https://en.wikipedia.org/wiki/Securities_Transaction_Tax', k: 'wiki' },
-    { t: 'Income Tax Department — official website', u: 'https://www.incometax.gov.in/', unverified: true, k: 'gov' }
+    { t: 'Income Tax Department — official website', u: 'https://www.incometax.gov.in/', unverified: true, k: 'gov' },
+    { t: 'NSE — SEBI turnover fees, STT and other levies', u: 'https://www.nseindia.com/static/invest/first-time-investor-sebi-turnover-fees-stt-other-levies', k: 'official' }
   ],
   confidence: 'medium',
   checked: '2026-12'

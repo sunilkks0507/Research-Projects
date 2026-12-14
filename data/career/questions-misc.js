@@ -11,9 +11,10 @@ window.SITE.questions.push({
   followups: ['Abstraction vs encapsulation — what is the difference?', 'Is method overloading true polymorphism?', 'Why does Java not support multiple inheritance of classes?'],
   tags: ['oop'],
   related: ['q-oop-solid', 'q-oop-composition-over-inheritance', 'q-oop-overloading-overriding'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Object-oriented programming — Wikipedia', u: 'https://en.wikipedia.org/wiki/Object-oriented_programming', k: 'wiki' },
-    { t: 'Lesson: Object-Oriented Programming Concepts — The Java Tutorials', u: 'https://docs.oracle.com/javase/tutorial/java/concepts/index.html', k: 'docs' }
+    { t: 'Object-oriented programming — Wikipedia', u: 'https://en.wikipedia.org/wiki/Object-oriented_programming', k: 'wiki', unverified: true },
+    { t: 'Lesson: Object-Oriented Programming Concepts — The Java Tutorials', u: 'https://docs.oracle.com/javase/tutorial/java/concepts/index.html', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-oop-solid',
@@ -27,8 +28,9 @@ window.SITE.questions.push({
   followups: ['Give a real example where you applied the Open/Closed principle.', 'Why does Square extending Rectangle violate LSP?', 'How does dependency injection relate to DIP?'],
   tags: ['oop', 'design-principles'],
   related: ['q-oop-four-pillars', 'q-oop-design-patterns', 'q-spring-dependency-injection'],
+  checked: '2026-12',
   sources: [
-    { t: 'SOLID — Wikipedia', u: 'https://en.wikipedia.org/wiki/SOLID', k: 'wiki' },
+    { t: 'SOLID — Wikipedia', u: 'https://en.wikipedia.org/wiki/SOLID', k: 'wiki', unverified: true },
     { t: 'Liskov substitution principle — Wikipedia', u: 'https://en.wikipedia.org/wiki/Liskov_substitution_principle', k: 'wiki' }
   ]
 }, {
@@ -45,8 +47,9 @@ window.SITE.questions.push({
   followups: ['What is the fragile base class problem?', 'How does the Strategy pattern use composition?'],
   tags: ['oop', 'design'],
   related: ['q-oop-four-pillars', 'q-oop-design-patterns'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Composition over inheritance — Wikipedia', u: 'https://en.wikipedia.org/wiki/Composition_over_inheritance', k: 'wiki' }
+    { t: 'Composition over inheritance — Wikipedia', u: 'https://en.wikipedia.org/wiki/Composition_over_inheritance', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-oop-overloading-overriding',
@@ -61,9 +64,10 @@ window.SITE.questions.push({
   followups: ['Can you override a static or private method?', 'What is covariant return type?', 'Can main() be overloaded?'],
   tags: ['oop', 'java'],
   related: ['q-oop-four-pillars', 'q-java-interface-vs-abstract'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Method overriding — Wikipedia', u: 'https://en.wikipedia.org/wiki/Method_overriding', k: 'wiki' },
-    { t: 'Overriding and Hiding Methods — The Java Tutorials', u: 'https://docs.oracle.com/javase/tutorial/java/IandI/override.html', k: 'docs' }
+    { t: 'Method overriding — Wikipedia', u: 'https://en.wikipedia.org/wiki/Method_overriding', k: 'wiki', unverified: true },
+    { t: 'Overriding and Hiding Methods — The Java Tutorials', u: 'https://docs.oracle.com/javase/tutorial/java/IandI/override.html', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-oop-singleton',
@@ -79,8 +83,9 @@ window.SITE.questions.push({
   followups: ['Why does double-checked locking need volatile?', 'How can reflection break a singleton?', 'How is a Spring singleton bean different from the GoF Singleton?'],
   tags: ['oop', 'design-patterns', 'concurrency'],
   related: ['q-java-synchronized-volatile', 'q-spring-bean-scopes', 'q-oop-design-patterns'],
+  checked: '2026-12',
   sources: [
-    { t: 'Singleton pattern — Wikipedia', u: 'https://en.wikipedia.org/wiki/Singleton_pattern', k: 'wiki' },
+    { t: 'Singleton pattern — Wikipedia', u: 'https://en.wikipedia.org/wiki/Singleton_pattern', k: 'wiki', unverified: true },
     { t: 'Double-checked locking — Wikipedia', u: 'https://en.wikipedia.org/wiki/Double-checked_locking', k: 'wiki' }
   ]
 }, {
@@ -89,16 +94,17 @@ window.SITE.questions.push({
   topic: 'oop',
   level: 'medium',
   answer: [
-    'Patterns from the “Gang of Four” book (1994) are grouped as creational, structural and behavioural. Answer with patterns you have actually used, plus where they appear in common frameworks.',
+    'Patterns from the “Gang of Four” book (published 1994–95) are grouped as creational, structural and behavioural. Answer with patterns you have actually used, plus where they appear in common frameworks.',
     '- **Factory (creational):** creates objects without exposing the concrete class. `PaymentProcessorFactory.get("UPI")` returns a `UpiProcessor`. Seen in `Calendar.getInstance()` and Spring `@Bean` methods.\n- **Builder (creational):** builds complex objects step by step, avoiding long constructors with many optional parameters: `HttpRequest.newBuilder().uri(u).timeout(d).build()`; Lombok’s `@Builder`.\n- **Strategy (behavioural):** a family of interchangeable algorithms behind one interface, chosen at runtime — discount strategies, sorting with a `Comparator`, choosing a shipping-cost calculator.\n- **Observer (behavioural):** subscribers are notified when a subject changes — event listeners, Spring application events, pub/sub, RxJS.\n- Others worth knowing: **Adapter** (wrap a third-party SDK behind your interface), **Decorator** (Java I/O streams, adding logging or caching around a service), **Proxy** (Spring AOP and `@Transactional`), **Template Method** (Spring’s `JdbcTemplate` style).',
     'Use a pattern to solve a concrete problem, not to show off — over-engineering is a red flag in LLD rounds.'
   ],
   followups: ['Factory vs Abstract Factory?', 'How does Spring use the Proxy pattern?', 'Decorator vs inheritance?'],
   tags: ['oop', 'design-patterns', 'lld'],
   related: ['q-oop-solid', 'q-oop-singleton', 'q-lld-parking-lot'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Design Patterns (book) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Design_Patterns', k: 'wiki' },
-    { t: 'Strategy pattern — Wikipedia', u: 'https://en.wikipedia.org/wiki/Strategy_pattern', k: 'wiki' }
+    { t: 'Design Patterns (book) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Design_Patterns', k: 'wiki', unverified: true },
+    { t: 'Strategy pattern — Wikipedia', u: 'https://en.wikipedia.org/wiki/Strategy_pattern', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-lld-parking-lot',
@@ -115,9 +121,10 @@ window.SITE.questions.push({
   followups: ['How do you prevent two gates assigning the same spot?', 'How would you add monthly passes?', 'Which design patterns did you use and why?'],
   tags: ['lld', 'oop', 'design'],
   related: ['q-oop-design-patterns', 'q-oop-solid'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Class diagram — Wikipedia', u: 'https://en.wikipedia.org/wiki/Class_diagram', k: 'wiki' },
-    { t: 'Strategy pattern — Wikipedia', u: 'https://en.wikipedia.org/wiki/Strategy_pattern', k: 'wiki' }
+    { t: 'Class diagram — Wikipedia', u: 'https://en.wikipedia.org/wiki/Class_diagram', k: 'wiki', unverified: true },
+    { t: 'Strategy pattern — Wikipedia', u: 'https://en.wikipedia.org/wiki/Strategy_pattern', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-sec-owasp-top10',
@@ -125,16 +132,18 @@ window.SITE.questions.push({
   topic: 'security',
   level: 'medium',
   answer: [
-    'The **OWASP Top 10** is a widely used awareness list of the most critical web application security risks, published by the Open Worldwide Application Security Project and updated every few years. The 2021 edition, which most interviewers refer to, lists:',
-    '- **A01 Broken Access Control** — users reaching data or actions they should not (changing `/orders/123` to `/orders/124` and seeing someone else’s order — an IDOR).\n- **A02 Cryptographic Failures** — sensitive data unencrypted, weak algorithms.\n- **A03 Injection** — SQL, NoSQL, OS command injection; XSS is included here in 2021.\n- **A04 Insecure Design.**\n- **A05 Security Misconfiguration** — default passwords, verbose errors, open cloud buckets.\n- **A06 Vulnerable and Outdated Components** — e.g. the Log4Shell vulnerability in Log4j (2021).\n- **A07 Identification and Authentication Failures** — weak passwords, no rate limiting, broken sessions.\n- **A08 Software and Data Integrity Failures** — unsigned updates, insecure CI/CD, unsafe deserialisation.\n- **A09 Security Logging and Monitoring Failures.**\n- **A10 Server-Side Request Forgery (SSRF).**',
-    'Mention defences in one line each: authorisation checks on every request (server-side), parameterised queries, output encoding, dependency scanning, secure defaults, MFA and rate limiting, centralised logging and alerting. OWASP has been preparing a newer edition, so check the official page for the latest list.'
+    'The **OWASP Top 10** is a widely used awareness list of the most critical web application security risks, published by the Open Worldwide Application Security Project and updated every few years. The 2021 edition is the one most interview material still refers to, so know it first:',
+    '- **A01 Broken Access Control** — users reaching data or actions they should not (changing `/orders/123` to `/orders/124` and seeing someone else’s order — an IDOR).\n- **A02 Cryptographic Failures** — sensitive data unencrypted, weak algorithms.\n- **A03 Injection** — SQL, NoSQL, OS command injection; XSS is included here in 2021.\n- **A04 Insecure Design.**\n- **A05 Security Misconfiguration** — default passwords, verbose errors, open cloud buckets.\n- **A06 Vulnerable and Outdated Components** — e.g. the Log4Shell vulnerability in Log4j (2021).\n- **A07 Identification and Authentication Failures** — weak passwords, no rate limiting, broken sessions.\n- **A08 Software and Data Integrity Failures** — unsigned updates, insecure CI/CD, unsafe deserialisation.\n- **A09 Security Logging and Monitoring Failures.**\n- **A10 Server-Side Request Forgery (SSRF)** (folded into Broken Access Control in 2025).',
+    'Mention defences in one line each: authorisation checks on every request (server-side), parameterised queries, output encoding, dependency scanning, secure defaults, MFA and rate limiting, centralised logging and alerting. A newer **2025 edition** has been published: Broken Access Control stays at #1 and now absorbs SSRF, Security Misconfiguration moves to #2, “Vulnerable and Outdated Components” becomes **A03 Software Supply Chain Failures**, and **A10 Mishandling of Exceptional Conditions** is new. Check the official OWASP page for the current list.'
   ],
   followups: ['What is an IDOR and how do you prevent it?', 'What is SSRF?', 'How do you keep third-party dependencies secure?'],
   tags: ['security', 'owasp', 'web'],
   related: ['q-sec-sql-injection', 'q-sec-xss-csrf', 'q-sec-password-hashing'],
+  checked: '2026-12',
   sources: [
-    { t: 'OWASP Top Ten project', u: 'https://owasp.org/www-project-top-ten/', k: 'official' },
-    { t: 'OWASP — Wikipedia', u: 'https://en.wikipedia.org/wiki/OWASP', k: 'wiki' }
+    { t: 'OWASP Top Ten project', u: 'https://owasp.org/www-project-top-ten/', k: 'official', unverified: true },
+    { t: 'OWASP — Wikipedia', u: 'https://en.wikipedia.org/wiki/OWASP', k: 'wiki', unverified: true },
+    { t: 'OWASP Top 10:2025 — Introduction', u: 'https://owasp.org/Top10/2025/0x00_2025-Introduction/', k: 'official' }
   ]
 }, {
   id: 'q-sec-sql-injection',
@@ -149,8 +158,9 @@ window.SITE.questions.push({
   followups: ['Why do prepared statements prevent injection?', 'How can ORDER BY be injected and how do you prevent it?', 'What is blind SQL injection?'],
   tags: ['security', 'sql', 'injection'],
   related: ['q-sec-owasp-top10', 'q-sec-xss-csrf'],
+  checked: '2026-12',
   sources: [
-    { t: 'SQL injection — Wikipedia', u: 'https://en.wikipedia.org/wiki/SQL_injection', k: 'wiki' },
+    { t: 'SQL injection — Wikipedia', u: 'https://en.wikipedia.org/wiki/SQL_injection', k: 'wiki', unverified: true },
     { t: 'OWASP Cheat Sheet Series', u: 'https://cheatsheetseries.owasp.org/', k: 'reference' }
   ]
 }, {
@@ -160,15 +170,16 @@ window.SITE.questions.push({
   level: 'medium',
   answer: [
     '**XSS (Cross-Site Scripting):** an attacker gets their JavaScript to run in other users’ browsers on your site — e.g. a product review containing `<script>` that steals session data. Types: **stored** (saved in DB), **reflected** (in a URL parameter) and **DOM-based** (client code writes untrusted data into the page).\n- Prevention: **context-aware output encoding** (frameworks such as React escape by default — avoid `dangerouslySetInnerHTML` / `innerHTML` with untrusted data), sanitise HTML you must allow (e.g. DOMPurify), a **Content Security Policy** header, and `HttpOnly` cookies so scripts cannot read session tokens.',
-    '**CSRF (Cross-Site Request Forgery):** a malicious site makes the victim’s browser send a request to your site, and the browser automatically attaches the victim’s cookies — e.g. a hidden form that submits “transfer money”.\n- Prevention: **SameSite** cookie attribute (`Lax` or `Strict`), **anti-CSRF tokens** in forms (Spring Security enables CSRF protection by default for browser sessions), checking `Origin`/`Referer` headers, and never changing state with GET requests.',
+    '**CSRF (Cross-Site Request Forgery):** a malicious site makes the victim’s browser send a request to your site, and the browser automatically attaches the victim’s cookies — e.g. a hidden form that submits “transfer money”.\n- Prevention: **anti-CSRF tokens** in forms (the main defence; frameworks such as Spring Security provide them), the **SameSite** cookie attribute (`Lax` or `Strict`) as defence in depth, checking `Origin`/`Referer` headers, and never changing state with GET requests.',
     'Difference in one line: XSS abuses the user’s trust in a site (malicious script runs *inside* your site); CSRF abuses the site’s trust in the user’s browser (requests *from* another site carry the user’s credentials). APIs that use bearer tokens in headers, not cookies, are not exposed to classic CSRF.'
   ],
   followups: ['How does SameSite=Lax protect against CSRF?', 'What is a Content Security Policy?', 'Does React fully prevent XSS?'],
   tags: ['security', 'web', 'xss', 'csrf'],
   related: ['q-sec-owasp-top10', 'q-net-cookies-sessions-jwt', 'q-net-cors'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Cross-site scripting — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cross-site_scripting', k: 'wiki' },
-    { t: 'Cross-site request forgery — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cross-site_request_forgery', k: 'wiki' }
+    { t: 'Cross-site scripting — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cross-site_scripting', k: 'wiki', unverified: true },
+    { t: 'Cross-site request forgery — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cross-site_request_forgery', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-sec-password-hashing',
@@ -177,15 +188,16 @@ window.SITE.questions.push({
   level: 'medium',
   answer: [
     'Never store passwords in plain text or with reversible encryption. Store a **one-way hash** produced by a **slow, salted password-hashing function**.',
-    '- **Why not MD5/SHA-1/SHA-256 alone:** they are designed to be *fast*. GPUs can compute billions of such hashes per second, so leaked hashes of common passwords are cracked quickly. MD5 and SHA-1 also have known collision weaknesses.\n- **Salt:** a unique random value per user, stored next to the hash and mixed in before hashing. Identical passwords then produce different hashes, and precomputed **rainbow tables** become useless.\n- **Work factor:** password-hashing algorithms are deliberately slow and tunable, so each guess costs the attacker real time. Recommended: **Argon2id** (winner of the Password Hashing Competition), **bcrypt**, **scrypt**, or PBKDF2 with a high iteration count where compliance requires it. Libraries handle salting for you (e.g. Spring Security’s `BCryptPasswordEncoder`).\n- Optional **pepper:** a secret key kept outside the database (e.g. in a secrets manager or HSM).',
+    '- **Why not MD5/SHA-1/SHA-256 alone:** they are designed to be *fast*. GPUs can compute billions of such hashes per second, so leaked hashes of common passwords are cracked quickly. MD5 and SHA-1 also have known collision weaknesses.\n- **Salt:** a unique random value per user, stored next to the hash and mixed in before hashing. Identical passwords then produce different hashes, and precomputed **rainbow tables** become useless.\n- **Work factor:** password-hashing algorithms are deliberately slow and tunable, so each guess costs the attacker real time. OWASP prefers **Argon2id** (winner of the Password Hashing Competition) for new systems, with **scrypt** as an alternative, **bcrypt** mainly for legacy systems (work factor at least 10), and PBKDF2 with a high iteration count where FIPS compliance requires it. Libraries handle salting for you (e.g. Spring Security’s `BCryptPasswordEncoder`).\n- Optional **pepper:** a secret key kept outside the database (e.g. in a secrets manager or HSM).',
     'Also: compare hashes in constant time, rate-limit login attempts, support MFA, check new passwords against known-breached lists, and increase the work factor over time (rehash on the next login).'
   ],
   followups: ['What is the difference between a salt and a pepper?', 'Why is bcrypt slow on purpose?', 'How do you migrate users from MD5 hashes to bcrypt?'],
   tags: ['security', 'authentication', 'hashing'],
   related: ['q-sec-encryption-hashing-encoding', 'q-sec-owasp-top10'],
+  checked: '2026-12',
   sources: [
     { t: 'Password Storage Cheat Sheet — OWASP', u: 'https://cheatsheetseries.owasp.org/cheatsheets/Password_Storage_Cheat_Sheet.html', k: 'reference' },
-    { t: 'bcrypt — Wikipedia', u: 'https://en.wikipedia.org/wiki/Bcrypt', k: 'wiki' }
+    { t: 'bcrypt — Wikipedia', u: 'https://en.wikipedia.org/wiki/Bcrypt', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-sec-encryption-hashing-encoding',
@@ -200,9 +212,10 @@ window.SITE.questions.push({
   followups: ['How does a digital signature work?', 'How would you verify a webhook from a payment gateway?', 'Symmetric vs asymmetric encryption — when to use each?'],
   tags: ['security', 'cryptography'],
   related: ['q-sec-password-hashing', 'q-net-https-tls'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Cryptographic hash function — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cryptographic_hash_function', k: 'wiki' },
-    { t: 'HMAC — Wikipedia', u: 'https://en.wikipedia.org/wiki/HMAC', k: 'wiki' }
+    { t: 'Cryptographic hash function — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cryptographic_hash_function', k: 'wiki', unverified: true },
+    { t: 'HMAC — Wikipedia', u: 'https://en.wikipedia.org/wiki/HMAC', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-sec-oauth-oidc',
@@ -217,9 +230,11 @@ window.SITE.questions.push({
   followups: ['What problem does PKCE solve?', 'Access token vs ID token vs refresh token?', 'Authentication vs authorisation?'],
   tags: ['security', 'authentication', 'oauth'],
   related: ['q-net-cookies-sessions-jwt', 'q-sec-owasp-top10'],
+  checked: '2026-12',
   sources: [
     { t: 'RFC 6749: The OAuth 2.0 Authorization Framework', u: 'https://www.rfc-editor.org/rfc/rfc6749', k: 'reference' },
-    { t: 'RFC 7636: Proof Key for Code Exchange (PKCE)', u: 'https://www.rfc-editor.org/rfc/rfc7636', k: 'reference' }
+    { t: 'RFC 7636: Proof Key for Code Exchange (PKCE)', u: 'https://www.rfc-editor.org/rfc/rfc7636', k: 'reference' },
+    { t: 'RFC 9700: Best Current Practice for OAuth 2.0 Security', u: 'https://www.rfc-editor.org/rfc/rfc9700', k: 'reference' }
   ]
 }, {
   id: 'q-test-pyramid',
@@ -235,9 +250,10 @@ window.SITE.questions.push({
   followups: ['How do you test code that calls an external payment API?', 'What is Testcontainers?', 'What is a good code-coverage target?'],
   tags: ['testing', 'quality'],
   related: ['q-test-mocks-stubs', 'q-test-tdd', 'q-cicd-pipeline'],
+  checked: '2026-12',
   sources: [
     { t: 'The Practical Test Pyramid — martinfowler.com', u: 'https://martinfowler.com/articles/practical-test-pyramid.html', k: 'blog' },
-    { t: 'Software testing — Wikipedia', u: 'https://en.wikipedia.org/wiki/Software_testing', k: 'wiki' }
+    { t: 'Software testing — Wikipedia', u: 'https://en.wikipedia.org/wiki/Software_testing', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-test-mocks-stubs',
@@ -252,6 +268,7 @@ window.SITE.questions.push({
   followups: ['How do you mock a static method or the current time?', 'What does @MockBean do in Spring Boot tests?', 'State vs behaviour verification?'],
   tags: ['testing', 'mocking'],
   related: ['q-test-pyramid', 'q-test-tdd'],
+  checked: '2026-12',
   sources: [
     { t: 'Mocks Aren’t Stubs — martinfowler.com', u: 'https://martinfowler.com/articles/mocksArentStubs.html', k: 'blog' },
     { t: 'Test double — Wikipedia', u: 'https://en.wikipedia.org/wiki/Test_double', k: 'wiki' }
@@ -271,9 +288,10 @@ window.SITE.questions.push({
   followups: ['Write the first three tests for a function that validates Indian PAN numbers.', 'TDD vs BDD?'],
   tags: ['testing', 'tdd'],
   related: ['q-test-pyramid', 'q-test-mocks-stubs'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Test-driven development — Wikipedia', u: 'https://en.wikipedia.org/wiki/Test-driven_development', k: 'wiki' },
-    { t: 'TestDrivenDevelopment — martinfowler.com', u: 'https://martinfowler.com/bliki/TestDrivenDevelopment.html', k: 'blog' }
+    { t: 'Test-driven development — Wikipedia', u: 'https://en.wikipedia.org/wiki/Test-driven_development', k: 'wiki', unverified: true },
+    { t: 'TestDrivenDevelopment — martinfowler.com', u: 'https://martinfowler.com/bliki/TestDrivenDevelopment.html', k: 'blog', unverified: true }
   ]
 }, {
   id: 'q-test-flaky',
@@ -288,6 +306,7 @@ window.SITE.questions.push({
   followups: ['How would you test code that depends on the current time?', 'Is retrying failed tests automatically a good idea?'],
   tags: ['testing', 'ci'],
   related: ['q-test-pyramid', 'q-cicd-pipeline'],
+  checked: '2026-12',
   sources: [
     { t: 'Eradicating Non-Determinism in Tests — martinfowler.com', u: 'https://martinfowler.com/articles/nonDeterminism.html', k: 'blog' }
   ]
@@ -305,9 +324,10 @@ window.SITE.questions.push({
   followups: ['Why is using the array index as key a problem?', 'When does a child re-render if its props did not change?', 'What does React.memo do?'],
   tags: ['frontend', 'react'],
   related: ['q-fe-react-hooks', 'q-fe-core-web-vitals'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Render and Commit — React documentation', u: 'https://react.dev/learn/render-and-commit', k: 'docs' },
-    { t: 'Rendering Lists (keys) — React documentation', u: 'https://react.dev/learn/rendering-lists', k: 'docs' }
+    { t: 'Render and Commit — React documentation', u: 'https://react.dev/learn/render-and-commit', k: 'docs', unverified: true },
+    { t: 'Rendering Lists (keys) — React documentation', u: 'https://react.dev/learn/rendering-lists', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-fe-react-hooks',
@@ -323,9 +343,10 @@ window.SITE.questions.push({
   followups: ['Why does my effect run twice in development?', 'Build a custom useDebounce hook.', 'useMemo vs useCallback?'],
   tags: ['frontend', 'react', 'hooks'],
   related: ['q-fe-react-rendering', 'q-js-closures', 'q-js-debounce-throttle'],
+  checked: '2026-12',
   sources: [
     { t: 'useEffect — React documentation', u: 'https://react.dev/reference/react/useEffect', k: 'docs' },
-    { t: 'You Might Not Need an Effect — React documentation', u: 'https://react.dev/learn/you-might-not-need-an-effect', k: 'docs' }
+    { t: 'You Might Not Need an Effect — React documentation', u: 'https://react.dev/learn/you-might-not-need-an-effect', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-fe-core-web-vitals',
@@ -334,16 +355,18 @@ window.SITE.questions.push({
   level: 'medium',
   answer: [
     '**Core Web Vitals** are Google’s user-centred metrics for loading, responsiveness and visual stability, measured at the 75th percentile of real page loads:',
-    '- **LCP (Largest Contentful Paint)** — when the main content (hero image or headline) appears. Good: ≤ 2.5 s. Improve with a fast server response and CDN, preloading the hero image, modern formats (WebP/AVIF) with proper sizes, not lazy-loading the LCP image, and removing render-blocking CSS/JS.\n- **INP (Interaction to Next Paint)** — how quickly the page visually responds to clicks, taps and key presses; it replaced FID in March 2024. Good: ≤ 200 ms. Improve by breaking up long JavaScript tasks, shipping less JS (code splitting), deferring third-party scripts, and avoiding heavy work in event handlers.\n- **CLS (Cumulative Layout Shift)** — unexpected movement of content. Good: ≤ 0.1. Improve by setting width/height or `aspect-ratio` on images, videos and ads, reserving space for banners, and using `font-display` carefully.',
+    '- **LCP (Largest Contentful Paint)** — when the main content (hero image or headline) appears. Good: ≤ 2.5 s. Improve with a fast server response and CDN, preloading the hero image, modern formats (WebP/AVIF) with proper sizes, not lazy-loading the LCP image, and removing render-blocking CSS/JS.\n- **INP (Interaction to Next Paint)** — how quickly the page visually responds to clicks, taps and key presses; it replaced FID as a Core Web Vital. Good: ≤ 200 ms. Improve by breaking up long JavaScript tasks, shipping less JS (code splitting), deferring third-party scripts, and avoiding heavy work in event handlers.\n- **CLS (Cumulative Layout Shift)** — unexpected movement of content. Good: ≤ 0.1. Improve by setting width/height or `aspect-ratio` on images, videos and ads, reserving space for banners, and using `font-display` carefully.',
     '**Measuring:** field data from real users (Chrome UX Report, PageSpeed Insights, the `web-vitals` JS library) and lab data (Lighthouse, Chrome DevTools Performance panel). Lab tools cannot measure INP directly; Total Blocking Time is the usual lab proxy.',
     'Indian context: test on mid-range Android phones and throttled 4G — that is what many users have, and it exposes JavaScript cost quickly.'
   ],
   followups: ['Why did INP replace FID?', 'How do you find what is causing layout shifts?', 'How would you make an image-heavy product listing page load faster?'],
   tags: ['frontend', 'performance', 'web-vitals'],
   related: ['q-fe-critical-rendering-path', 'q-fe-react-rendering'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Web Vitals — web.dev', u: 'https://web.dev/articles/vitals', k: 'docs' },
-    { t: 'Interaction to Next Paint (INP) — web.dev', u: 'https://web.dev/articles/inp', k: 'docs' }
+    { t: 'Web Vitals — web.dev', u: 'https://web.dev/articles/vitals', k: 'docs', unverified: true },
+    { t: 'Interaction to Next Paint (INP) — web.dev', u: 'https://web.dev/articles/inp', k: 'docs', unverified: true },
+    { t: 'How the Core Web Vitals metrics thresholds were defined — web.dev', u: 'https://web.dev/articles/defining-core-web-vitals-thresholds', k: 'docs' }
   ]
 }, {
   id: 'q-fe-critical-rendering-path',
@@ -360,6 +383,7 @@ window.SITE.questions.push({
   followups: ['async vs defer — which for a third-party chat widget?', 'What is layout thrashing?', 'Why animate transform instead of top/left?'],
   tags: ['frontend', 'performance', 'browser'],
   related: ['q-fe-core-web-vitals', 'q-net-type-url'],
+  checked: '2026-12',
   sources: [
     { t: 'Critical rendering path — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/Performance/Critical_rendering_path', k: 'docs' },
     { t: 'The script element — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/HTML/Element/script', k: 'docs' }
@@ -378,9 +402,10 @@ window.SITE.questions.push({
   followups: ['L1 vs L2 regularisation?', 'How does a random forest reduce variance?', 'Why do we need a separate validation set besides the test set?'],
   tags: ['ml', 'fundamentals'],
   related: ['q-ml-precision-recall', 'q-ml-data-leakage'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Bias–variance tradeoff — Wikipedia', u: 'https://en.wikipedia.org/wiki/Bias%E2%80%93variance_tradeoff', k: 'wiki' },
-    { t: 'Cross-validation — scikit-learn documentation', u: 'https://scikit-learn.org/stable/modules/cross_validation.html', k: 'docs' }
+    { t: 'Bias–variance tradeoff — Wikipedia', u: 'https://en.wikipedia.org/wiki/Bias%E2%80%93variance_tradeoff', k: 'wiki', unverified: true },
+    { t: 'Cross-validation — scikit-learn documentation', u: 'https://scikit-learn.org/stable/modules/cross_validation.html', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-ml-precision-recall',
@@ -395,9 +420,10 @@ window.SITE.questions.push({
   followups: ['ROC-AUC vs PR-AUC — when to use which?', 'How do you choose a classification threshold?', 'How do you handle class imbalance?'],
   tags: ['ml', 'metrics'],
   related: ['q-ml-bias-variance', 'q-ml-data-leakage'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Precision and recall — Wikipedia', u: 'https://en.wikipedia.org/wiki/Precision_and_recall', k: 'wiki' },
-    { t: 'Metrics and scoring — scikit-learn documentation', u: 'https://scikit-learn.org/stable/modules/model_evaluation.html', k: 'docs' }
+    { t: 'Precision and recall — Wikipedia', u: 'https://en.wikipedia.org/wiki/Precision_and_recall', k: 'wiki', unverified: true },
+    { t: 'Metrics and scoring — scikit-learn documentation', u: 'https://scikit-learn.org/stable/modules/model_evaluation.html', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-ml-supervised-unsupervised',
@@ -411,9 +437,10 @@ window.SITE.questions.push({
   followups: ['How does k-means work and how do you choose k?', 'Logistic regression is called regression — why is it used for classification?', 'Which model would you try first for tabular data?'],
   tags: ['ml', 'fundamentals'],
   related: ['q-ml-bias-variance', 'q-ml-precision-recall'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Machine learning — Wikipedia', u: 'https://en.wikipedia.org/wiki/Machine_learning', k: 'wiki' },
-    { t: 'scikit-learn user guide', u: 'https://scikit-learn.org/stable/user_guide.html', k: 'docs' }
+    { t: 'Machine learning — Wikipedia', u: 'https://en.wikipedia.org/wiki/Machine_learning', k: 'wiki', unverified: true },
+    { t: 'scikit-learn user guide', u: 'https://scikit-learn.org/stable/user_guide.html', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-ml-data-leakage',
@@ -429,8 +456,9 @@ window.SITE.questions.push({
   followups: ['How would you split data for a model predicting next month’s sales?', 'Why must a scaler be fitted only on training data?', 'What is data drift and how do you monitor it?'],
   tags: ['ml', 'evaluation'],
   related: ['q-ml-bias-variance', 'q-ml-precision-recall'],
+  checked: '2026-12',
   sources: [
-    { t: 'Leakage (machine learning) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Leakage_(machine_learning)', k: 'wiki' },
+    { t: 'Leakage (machine learning) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Leakage_(machine_learning)', k: 'wiki', unverified: true },
     { t: 'Common pitfalls and recommended practices — scikit-learn documentation', u: 'https://scikit-learn.org/stable/common_pitfalls.html', k: 'docs' }
   ]
 });

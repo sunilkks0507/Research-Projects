@@ -3,6 +3,7 @@ window.SITE.questions.push({
   id: 'q-two-sum',
   title: 'Given an array of integers and a target, return the indices of two numbers that add up to the target (Two Sum).',
   topic: 'dsa',
+  confidence: 'medium', checked: '2026-12',
   level: 'easy',
   answer: [
     'Start by stating the brute force: check every pair with two loops — O(n²) time, O(1) extra space. Then improve it.',
@@ -14,12 +15,13 @@ window.SITE.questions.push({
   tags: ['arrays', 'hashing', 'two-pointers'],
   related: ['q-subarray-sum-equals-k', 'q-group-anagrams'],
   sources: [
-    { t: 'Hash table — Wikipedia', u: 'https://en.wikipedia.org/wiki/Hash_table', k: 'wiki' }
+    { t: 'Hash table — Wikipedia', u: 'https://en.wikipedia.org/wiki/Hash_table', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-kadane-max-subarray',
   title: 'Find the contiguous subarray with the largest sum (Kadane’s algorithm).',
   topic: 'dsa',
+  checked: '2026-12',
   level: 'medium',
   answer: [
     'Brute force checks all O(n²) subarrays. Kadane’s algorithm solves it in one pass.',
@@ -37,6 +39,7 @@ window.SITE.questions.push({
   id: 'q-longest-substring-no-repeat',
   title: 'Find the length of the longest substring without repeating characters.',
   topic: 'dsa',
+  confidence: 'medium', checked: '2026-12',
   level: 'medium',
   answer: [
     'This is the classic **sliding window** question: a window `[left, right]` that only ever moves forward, so each character is processed a constant number of times.',
@@ -48,12 +51,13 @@ window.SITE.questions.push({
   tags: ['strings', 'sliding-window', 'hashing'],
   related: ['q-sliding-window-maximum'],
   sources: [
-    { t: 'Hash table — Wikipedia', u: 'https://en.wikipedia.org/wiki/Hash_table', k: 'wiki' }
+    { t: 'Hash table — Wikipedia', u: 'https://en.wikipedia.org/wiki/Hash_table', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-dutch-national-flag',
   title: 'Sort an array of 0s, 1s and 2s in one pass without using a sorting function.',
   topic: 'dsa',
+  checked: '2026-12',
   level: 'medium',
   answer: [
     'A counting solution (count 0s, 1s, 2s and rewrite) is O(n) but takes two passes. Interviewers usually want **Dijkstra’s Dutch National Flag** algorithm with three pointers.',
@@ -71,6 +75,7 @@ window.SITE.questions.push({
   id: 'q-trapping-rain-water',
   title: 'Given bar heights, compute how much rain water can be trapped between them.',
   topic: 'dsa',
+  confidence: 'medium', checked: '2026-12',
   level: 'hard',
   answer: [
     '**Key fact:** water above bar `i` = `min(maxLeft[i], maxRight[i]) - height[i]` (never negative). Everything else is about computing those maxima efficiently.',
@@ -82,12 +87,13 @@ window.SITE.questions.push({
   tags: ['arrays', 'two-pointers', 'prefix-sum'],
   related: ['q-next-greater-element'],
   sources: [
-    { t: 'Prefix sum — Wikipedia', u: 'https://en.wikipedia.org/wiki/Prefix_sum', k: 'wiki' }
+    { t: 'Prefix sum — Wikipedia', u: 'https://en.wikipedia.org/wiki/Prefix_sum', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-merge-intervals',
   title: 'Merge all overlapping intervals, e.g. [[1,3],[2,6],[8,10]] → [[1,6],[8,10]].',
   topic: 'dsa',
+  checked: '2026-12',
   level: 'medium',
   answer: [
     '**Approach:** sort the intervals by start time. Walk through them keeping the last merged interval: if the next interval’s start ≤ the current end, extend the end to `max(end, next.end)`; otherwise push the current one and start a new one.',
@@ -105,6 +111,7 @@ window.SITE.questions.push({
   id: 'q-group-anagrams',
   title: 'Check if two strings are anagrams, then group a list of words into anagram groups.',
   topic: 'dsa',
+  confidence: 'medium', checked: '2026-12',
   level: 'easy',
   answer: [
     '**Two strings:** they are anagrams if they have the same character counts. Use a 26-length count array for lowercase English: increment for one string, decrement for the other, and check that everything is zero. O(n) time, O(1) space. Sorting both strings and comparing also works in O(n log n).',
@@ -115,13 +122,14 @@ window.SITE.questions.push({
   tags: ['strings', 'hashing'],
   related: ['q-two-sum', 'q-longest-substring-no-repeat'],
   sources: [
-    { t: 'Anagram — Wikipedia', u: 'https://en.wikipedia.org/wiki/Anagram', k: 'wiki' },
-    { t: 'Hash table — Wikipedia', u: 'https://en.wikipedia.org/wiki/Hash_table', k: 'wiki' }
+    { t: 'Anagram — Wikipedia', u: 'https://en.wikipedia.org/wiki/Anagram', k: 'wiki', unverified: true },
+    { t: 'Hash table — Wikipedia', u: 'https://en.wikipedia.org/wiki/Hash_table', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-subarray-sum-equals-k',
   title: 'Count the subarrays whose sum equals K (array may contain negative numbers).',
   topic: 'dsa',
+  confidence: 'medium', checked: '2026-12',
   level: 'medium',
   answer: [
     'A sliding window does **not** work here because negative numbers break the “grow/shrink” logic. Use **prefix sums with a hash map**.',
@@ -133,12 +141,13 @@ window.SITE.questions.push({
   tags: ['arrays', 'prefix-sum', 'hashing'],
   related: ['q-two-sum'],
   sources: [
-    { t: 'Prefix sum — Wikipedia', u: 'https://en.wikipedia.org/wiki/Prefix_sum', k: 'wiki' }
+    { t: 'Prefix sum — Wikipedia', u: 'https://en.wikipedia.org/wiki/Prefix_sum', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-reverse-linked-list',
   title: 'Reverse a singly linked list — iteratively and recursively.',
   topic: 'dsa',
+  confidence: 'medium', checked: '2026-12',
   level: 'easy',
   answer: [
     '**Iterative (preferred):** keep three references — `prev = null`, `curr = head`, and `next`. In a loop: save `next = curr.next`, point `curr.next = prev`, then move `prev = curr` and `curr = next`. When `curr` is null, `prev` is the new head. O(n) time, O(1) space.',
@@ -149,12 +158,13 @@ window.SITE.questions.push({
   tags: ['linked-list'],
   related: ['q-detect-cycle-linked-list', 'q-lru-cache'],
   sources: [
-    { t: 'Linked list — Wikipedia', u: 'https://en.wikipedia.org/wiki/Linked_list', k: 'wiki' }
+    { t: 'Linked list — Wikipedia', u: 'https://en.wikipedia.org/wiki/Linked_list', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-detect-cycle-linked-list',
   title: 'Detect a cycle in a linked list and find the node where the cycle starts.',
   topic: 'dsa',
+  checked: '2026-12',
   level: 'medium',
   answer: [
     'A hash set of visited nodes works in O(n) time and O(n) space. The expected answer is **Floyd’s tortoise-and-hare** algorithm in O(1) space.',
@@ -173,6 +183,7 @@ window.SITE.questions.push({
   id: 'q-lru-cache',
   title: 'Design and implement an LRU (Least Recently Used) cache with O(1) get and put.',
   topic: 'dsa',
+  checked: '2026-12',
   level: 'medium',
   answer: [
     'An LRU cache holds at most `capacity` keys; when full, it evicts the key that was used least recently. Both `get` and `put` must be O(1).',
@@ -186,12 +197,13 @@ window.SITE.questions.push({
   related: ['q-reverse-linked-list', 'q-java-hashmap-internals'],
   sources: [
     { t: 'Cache replacement policies — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cache_replacement_policies', k: 'wiki' },
-    { t: 'LinkedHashMap (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/LinkedHashMap.html', k: 'docs' }
+    { t: 'LinkedHashMap (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/LinkedHashMap.html', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-valid-parentheses',
   title: 'Check whether a string of brackets like "{[()]}" is balanced.',
   topic: 'dsa',
+  confidence: 'medium', checked: '2026-12',
   level: 'easy',
   answer: [
     '**Approach:** use a stack. Push every opening bracket. For a closing bracket, the stack must be non-empty and its top must be the matching opener; pop it. At the end the stack must be empty.',
@@ -203,12 +215,13 @@ window.SITE.questions.push({
   tags: ['stack', 'strings'],
   related: ['q-next-greater-element', 'q-queue-using-stacks'],
   sources: [
-    { t: 'Stack (abstract data type) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Stack_(abstract_data_type)', k: 'wiki' }
+    { t: 'Stack (abstract data type) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Stack_(abstract_data_type)', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-next-greater-element',
   title: 'For each element of an array, find the next greater element to its right (monotonic stack).',
   topic: 'dsa',
+  confidence: 'medium', checked: '2026-12',
   level: 'medium',
   answer: [
     'Brute force scans right for each element — O(n²). A **monotonic stack** solves it in O(n).',
@@ -220,12 +233,13 @@ window.SITE.questions.push({
   tags: ['stack', 'arrays', 'monotonic-stack'],
   related: ['q-valid-parentheses', 'q-trapping-rain-water'],
   sources: [
-    { t: 'Stack (abstract data type) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Stack_(abstract_data_type)', k: 'wiki' }
+    { t: 'Stack (abstract data type) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Stack_(abstract_data_type)', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-queue-using-stacks',
   title: 'Implement a queue using two stacks (and a stack using queues).',
   topic: 'dsa',
+  confidence: 'medium', checked: '2026-12',
   level: 'easy',
   answer: [
     '**Queue with two stacks:** keep an `in` stack and an `out` stack. `enqueue` pushes onto `in`. `dequeue`/`peek`: if `out` is empty, pop everything from `in` and push onto `out` (this reverses the order), then pop from `out`.',
@@ -238,12 +252,13 @@ window.SITE.questions.push({
   related: ['q-valid-parentheses', 'q-big-o-basics'],
   sources: [
     { t: 'Queue (abstract data type) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Queue_(abstract_data_type)', k: 'wiki' },
-    { t: 'Amortized analysis — Wikipedia', u: 'https://en.wikipedia.org/wiki/Amortized_analysis', k: 'wiki' }
+    { t: 'Amortized analysis — Wikipedia', u: 'https://en.wikipedia.org/wiki/Amortized_analysis', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-sliding-window-maximum',
   title: 'Find the maximum of every window of size k in an array.',
   topic: 'dsa',
+  confidence: 'medium', checked: '2026-12',
   level: 'hard',
   answer: [
     'Brute force is O(n·k). A max-heap gives O(n log n). The optimal answer uses a **deque** (double-ended queue) of indices.',
@@ -255,12 +270,13 @@ window.SITE.questions.push({
   tags: ['sliding-window', 'deque', 'arrays'],
   related: ['q-longest-substring-no-repeat', 'q-kth-largest-element'],
   sources: [
-    { t: 'Double-ended queue — Wikipedia', u: 'https://en.wikipedia.org/wiki/Double-ended_queue', k: 'wiki' }
+    { t: 'Double-ended queue — Wikipedia', u: 'https://en.wikipedia.org/wiki/Double-ended_queue', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-binary-search-basics',
   title: 'Implement binary search, and find the first and last position of a target in a sorted array.',
   topic: 'dsa',
+  confidence: 'medium', checked: '2026-12',
   level: 'easy',
   answer: [
     '**Binary search** repeatedly halves a sorted search range: compare the middle element with the target and discard the half that cannot contain it. O(log n) time, O(1) space iteratively — about 30 steps for a billion elements.',
@@ -272,12 +288,13 @@ window.SITE.questions.push({
   tags: ['binary-search'],
   related: ['q-search-rotated-array', 'q-binary-search-on-answer'],
   sources: [
-    { t: 'Binary search — Wikipedia', u: 'https://en.wikipedia.org/wiki/Binary_search_algorithm', k: 'wiki' }
+    { t: 'Binary search — Wikipedia', u: 'https://en.wikipedia.org/wiki/Binary_search_algorithm', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-search-rotated-array',
   title: 'Search for a target in a sorted array that has been rotated at an unknown pivot.',
   topic: 'dsa',
+  confidence: 'medium', checked: '2026-12',
   level: 'medium',
   answer: [
     'Example: `[4,5,6,7,0,1,2]`. A modified binary search still runs in O(log n).',
@@ -289,12 +306,13 @@ window.SITE.questions.push({
   tags: ['binary-search', 'arrays'],
   related: ['q-binary-search-basics'],
   sources: [
-    { t: 'Binary search — Wikipedia', u: 'https://en.wikipedia.org/wiki/Binary_search_algorithm', k: 'wiki' }
+    { t: 'Binary search — Wikipedia', u: 'https://en.wikipedia.org/wiki/Binary_search_algorithm', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-binary-search-on-answer',
   title: 'Allocate books / Koko eating bananas: how do you binary search on the answer?',
   topic: 'dsa',
+  confidence: 'medium', checked: '2026-12',
   level: 'hard',
   answer: [
     'Many “minimise the maximum” or “find the smallest speed/capacity” problems can be solved by binary searching over the **answer space** instead of the array. Example (book allocation, popular in Indian interviews): split n books, in order, among m students so that the maximum pages any student reads is as small as possible.',
@@ -306,12 +324,13 @@ window.SITE.questions.push({
   tags: ['binary-search', 'greedy'],
   related: ['q-binary-search-basics'],
   sources: [
-    { t: 'Binary search — Wikipedia', u: 'https://en.wikipedia.org/wiki/Binary_search_algorithm', k: 'wiki' }
+    { t: 'Binary search — Wikipedia', u: 'https://en.wikipedia.org/wiki/Binary_search_algorithm', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-quicksort-vs-mergesort',
   title: 'Compare quicksort and merge sort. Which would you use and why?',
   topic: 'dsa',
+  checked: '2026-12',
   level: 'medium',
   answer: [
     '**Merge sort:** split in halves, sort each recursively, merge. Always O(n log n); **stable** (equal keys keep their order); needs O(n) extra space for arrays. Great for linked lists (no extra space needed) and for external sorting of data larger than memory.',
@@ -323,13 +342,14 @@ window.SITE.questions.push({
   tags: ['sorting'],
   related: ['q-stable-sort', 'q-dutch-national-flag'],
   sources: [
-    { t: 'Quicksort — Wikipedia', u: 'https://en.wikipedia.org/wiki/Quicksort', k: 'wiki' },
+    { t: 'Quicksort — Wikipedia', u: 'https://en.wikipedia.org/wiki/Quicksort', k: 'wiki', unverified: true },
     { t: 'Merge sort — Wikipedia', u: 'https://en.wikipedia.org/wiki/Merge_sort', k: 'wiki' }
   ]
 }, {
   id: 'q-stable-sort',
   title: 'What is a stable sort? Sort employees by department, then by salary within each department.',
   topic: 'dsa',
+  checked: '2026-12',
   level: 'easy',
   answer: [
     'A sort is **stable** if elements with equal keys stay in the same relative order as in the input. Merge sort, insertion sort and TimSort are stable; quicksort, heapsort and selection sort (in usual implementations) are not.',
@@ -348,6 +368,7 @@ window.SITE.questions.push({
   id: 'q-missing-number-xor',
   title: 'An array contains n distinct numbers from 0..n with one missing. Find it. What if one number repeats and one is missing?',
   topic: 'dsa',
+  confidence: 'medium', checked: '2026-12',
   level: 'easy',
   answer: [
     '**Sum formula:** expected sum is `n(n+1)/2`; subtract the actual sum. O(n) time, O(1) space — but watch for integer overflow in Java/C++ with large n (use `long`).',
@@ -359,12 +380,13 @@ window.SITE.questions.push({
   tags: ['arrays', 'bit-manipulation'],
   related: ['q-detect-cycle-linked-list'],
   sources: [
-    { t: 'Bitwise operation — Wikipedia', u: 'https://en.wikipedia.org/wiki/Bitwise_operation', k: 'wiki' }
+    { t: 'Bitwise operation — Wikipedia', u: 'https://en.wikipedia.org/wiki/Bitwise_operation', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-majority-element',
   title: 'Find the element that appears more than n/2 times in an array (majority element).',
   topic: 'dsa',
+  checked: '2026-12',
   level: 'easy',
   answer: [
     'Simple options: a hash map of counts (O(n) time, O(n) space) or sorting and taking the middle element (O(n log n)).',

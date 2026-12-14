@@ -8,14 +8,16 @@ window.SITE.questions.push({
     'The **Global Interpreter Lock (GIL)** is a mutex in CPython (the standard interpreter) that allows only one thread to execute Python bytecode at a time. It keeps CPython’s memory management (reference counting) simple and safe.',
     '**Consequences:**\n- **CPU-bound** code (number crunching in pure Python) does not get faster with more threads — threads take turns.\n- **I/O-bound** code (HTTP calls, DB queries, file reads) *does* benefit, because a thread releases the GIL while it waits for I/O.\n- Many C extensions (NumPy, many image and crypto libraries) release the GIL during heavy work, so they can run in parallel.',
     '**Workarounds for CPU-bound work:** `multiprocessing` or `concurrent.futures.ProcessPoolExecutor` (separate processes, each with its own GIL), vectorised NumPy, or moving hot loops into C/Rust/Cython.',
-    '- Recent change: Python 3.13 introduced an experimental **free-threaded** build (PEP 703) that can run without the GIL; it is opt-in, and the default build still has the GIL.\n- Other interpreters differ: Jython has no GIL; PyPy has one.'
+    '- Recent change: Python 3.13 introduced an experimental **free-threaded** build (PEP 703) that can run without the GIL; since Python 3.14 it is officially supported (PEP 779) but still optional, and the default build still has the GIL.\n- Other interpreters differ: Jython has no GIL; PyPy has one.'
   ],
   followups: ['How would you speed up a CPU-heavy Python job on an 8-core machine?', 'When would you choose asyncio over threads?', 'Is a Python list thread-safe?'],
   tags: ['python', 'concurrency'],
   related: ['q-python-async-threads-processes', 'q-os-process-vs-thread'],
+  checked: '2026-12',
   sources: [
     { t: 'Glossary: global interpreter lock — Python documentation', u: 'https://docs.python.org/3/glossary.html#term-global-interpreter-lock', k: 'docs' },
-    { t: 'PEP 703 – Making the Global Interpreter Lock Optional in CPython', u: 'https://peps.python.org/pep-0703/', k: 'docs' }
+    { t: 'PEP 779 – Criteria for supported status for free-threaded Python', u: 'https://peps.python.org/pep-0779/', k: 'docs' },
+    { t: 'PEP 703 – Making the Global Interpreter Lock Optional in CPython', u: 'https://peps.python.org/pep-0703/', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-python-generators',
@@ -31,8 +33,10 @@ window.SITE.questions.push({
   followups: ['What is the difference between `return` and `yield`?', 'What does `yield from` do?', 'How would you implement a generator that produces Fibonacci numbers forever?'],
   tags: ['python', 'iterators'],
   related: ['q-python-decorators', 'q-python-context-managers'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Functional Programming HOWTO (generators) — Python documentation', u: 'https://docs.python.org/3/howto/functional.html', k: 'docs' },
+    { t: 'Functional Programming HOWTO (generators) — Python documentation', u: 'https://docs.python.org/3/howto/functional.html', k: 'docs', unverified: true },
     { t: 'Glossary: generator — Python documentation', u: 'https://docs.python.org/3/glossary.html#term-generator', k: 'docs' }
   ]
 }, {
@@ -48,9 +52,10 @@ window.SITE.questions.push({
   followups: ['Write a @retry(times=3) decorator.', 'In what order are stacked decorators applied?', 'How can a class be used as a decorator?'],
   tags: ['python', 'closures'],
   related: ['q-js-closures', 'q-python-generators'],
+  checked: '2026-12',
   sources: [
     { t: 'Glossary: decorator — Python documentation', u: 'https://docs.python.org/3/glossary.html#term-decorator', k: 'docs' },
-    { t: 'PEP 318 – Decorators for Functions and Methods', u: 'https://peps.python.org/pep-0318/', k: 'docs' }
+    { t: 'PEP 318 – Decorators for Functions and Methods', u: 'https://peps.python.org/pep-0318/', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-python-mutable-default',
@@ -61,14 +66,16 @@ window.SITE.questions.push({
     '**Mutable** objects can change in place: `list`, `dict`, `set`, most user objects. **Immutable** ones cannot: `int`, `float`, `str`, `tuple`, `frozenset`, `bytes`. “Changing” an immutable value actually creates a new object and rebinds the name.',
     '**The bug:** default argument values are evaluated **once**, when the `def` statement runs, not on each call. So every call that relies on the default shares the *same* list: `add(1)` → `[1]`, then `add(2)` → `[1, 2]`.',
     '**Fix:** use `None` as a sentinel: `def add(item, items=None):\n    if items is None:\n        items = []\n    items.append(item)\n    return items`',
-    '- Python passes references to objects (“call by object reference”). A function can mutate a list you pass in, but reassigning the parameter inside the function does not affect the caller.\n- Only immutable (hashable) objects can be dict keys or set members — which is why a tuple can be a key and a list cannot.'
+    '- Python passes references to objects (“call by object reference”). A function can mutate a list you pass in, but reassigning the parameter inside the function does not affect the caller.\n- Only hashable objects can be dict keys or set members — which is why a tuple of immutable items can be a key and a list cannot.'
   ],
   followups: ['Is a tuple containing a list hashable?', 'Explain “Python is pass-by-object-reference” with an example.'],
   tags: ['python', 'gotchas'],
   related: ['q-python-copy', 'q-python-list-vs-tuple'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Programming FAQ — Python documentation', u: 'https://docs.python.org/3/faq/programming.html', k: 'docs' },
-    { t: 'Data model — Python documentation', u: 'https://docs.python.org/3/reference/datamodel.html', k: 'docs' }
+    { t: 'Programming FAQ — Python documentation', u: 'https://docs.python.org/3/faq/programming.html', k: 'docs', unverified: true },
+    { t: 'Data model — Python documentation', u: 'https://docs.python.org/3/reference/datamodel.html', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-python-list-vs-tuple',
@@ -83,9 +90,11 @@ window.SITE.questions.push({
   followups: ['How would you remove duplicates from a list while preserving order?', 'Why can’t a list be a dictionary key?', 'When would you use a deque?'],
   tags: ['python', 'data-structures'],
   related: ['q-python-mutable-default', 'q-big-o-basics'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Built-in Types — Python documentation', u: 'https://docs.python.org/3/library/stdtypes.html', k: 'docs' },
-    { t: 'collections — Container datatypes — Python documentation', u: 'https://docs.python.org/3/library/collections.html', k: 'docs' }
+    { t: 'Built-in Types — Python documentation', u: 'https://docs.python.org/3/library/stdtypes.html', k: 'docs', unverified: true },
+    { t: 'collections — Container datatypes — Python documentation', u: 'https://docs.python.org/3/library/collections.html', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-python-copy',
@@ -100,6 +109,7 @@ window.SITE.questions.push({
   followups: ['Why does `[[0]*3]*3` behave strangely?', 'How do you customise copying for your own class?'],
   tags: ['python'],
   related: ['q-python-mutable-default', 'q-python-is-vs-eq'],
+  checked: '2026-12',
   sources: [
     { t: 'copy — Shallow and deep copy operations — Python documentation', u: 'https://docs.python.org/3/library/copy.html', k: 'docs' }
   ]
@@ -116,8 +126,10 @@ window.SITE.questions.push({
   followups: ['Why does `256 is 256` behave differently from `257 is 257` in some cases?', 'What does id() return?'],
   tags: ['python', 'gotchas'],
   related: ['q-python-copy', 'q-js-equality'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Expressions (comparisons) — Python documentation', u: 'https://docs.python.org/3/reference/expressions.html', k: 'docs' }
+    { t: 'Expressions (comparisons) — Python documentation', u: 'https://docs.python.org/3/reference/expressions.html', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-python-args-kwargs',
@@ -132,9 +144,11 @@ window.SITE.questions.push({
   followups: ['What is the order of parameters in a function signature?', 'When is a generator expression better than a list comprehension?'],
   tags: ['python', 'functions'],
   related: ['q-python-decorators'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'More Control Flow Tools (defining functions) — Python tutorial', u: 'https://docs.python.org/3/tutorial/controlflow.html', k: 'docs' },
-    { t: 'Data Structures (list comprehensions) — Python tutorial', u: 'https://docs.python.org/3/tutorial/datastructures.html', k: 'docs' }
+    { t: 'More Control Flow Tools (defining functions) — Python tutorial', u: 'https://docs.python.org/3/tutorial/controlflow.html', k: 'docs', unverified: true },
+    { t: 'Data Structures (list comprehensions) — Python tutorial', u: 'https://docs.python.org/3/tutorial/datastructures.html', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-python-async-threads-processes',
@@ -149,9 +163,11 @@ window.SITE.questions.push({
   followups: ['What happens if you call `time.sleep` inside an async function?', 'How does `asyncio.gather` handle exceptions?', 'How do FastAPI and Django handle async views?'],
   tags: ['python', 'concurrency', 'async'],
   related: ['q-python-gil', 'q-js-event-loop'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'asyncio — Asynchronous I/O — Python documentation', u: 'https://docs.python.org/3/library/asyncio.html', k: 'docs' },
-    { t: 'multiprocessing — Process-based parallelism — Python documentation', u: 'https://docs.python.org/3/library/multiprocessing.html', k: 'docs' }
+    { t: 'asyncio — Asynchronous I/O — Python documentation', u: 'https://docs.python.org/3/library/asyncio.html', k: 'docs', unverified: true },
+    { t: 'multiprocessing — Process-based parallelism — Python documentation', u: 'https://docs.python.org/3/library/multiprocessing.html', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-python-context-managers',
@@ -167,9 +183,10 @@ window.SITE.questions.push({
   followups: ['Write a context manager that times a block of code.', 'What happens if __exit__ returns True?'],
   tags: ['python'],
   related: ['q-python-generators', 'q-java-final-finally-finalize'],
+  checked: '2026-12',
   sources: [
     { t: 'contextlib — Utilities for with-statement contexts — Python documentation', u: 'https://docs.python.org/3/library/contextlib.html', k: 'docs' },
-    { t: 'Data model: With Statement Context Managers — Python documentation', u: 'https://docs.python.org/3/reference/datamodel.html#context-managers', k: 'docs' }
+    { t: 'Data model: With Statement Context Managers — Python documentation', u: 'https://docs.python.org/3/reference/datamodel.html#context-managers', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-js-event-loop',
@@ -185,9 +202,10 @@ window.SITE.questions.push({
   followups: ['Where does process.nextTick run relative to promises?', 'Why can an infinite chain of microtasks freeze the page?', 'How does async/await relate to the microtask queue?'],
   tags: ['javascript', 'event-loop', 'async'],
   related: ['q-js-promises-async-await', 'q-node-single-thread'],
+  checked: '2026-12',
   sources: [
     { t: 'Using microtasks in JavaScript with queueMicrotask() — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/API/HTML_DOM_API/Microtask_guide', k: 'docs' },
-    { t: 'HTML Standard — Event loops', u: 'https://html.spec.whatwg.org/multipage/webappapis.html#event-loops', k: 'reference' }
+    { t: 'HTML Standard — Event loops', u: 'https://html.spec.whatwg.org/multipage/webappapis.html#event-loops', k: 'reference', unverified: true }
   ]
 }, {
   id: 'q-js-closures',
@@ -203,6 +221,7 @@ window.SITE.questions.push({
   followups: ['Implement a `once(fn)` function.', 'What is a stale closure in React?', 'How do closures enable memoization?'],
   tags: ['javascript', 'closures', 'scope'],
   related: ['q-js-var-let-const', 'q-js-debounce-throttle', 'q-python-decorators'],
+  checked: '2026-12',
   sources: [
     { t: 'Closures — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript/Closures', k: 'docs' }
   ]
@@ -219,9 +238,11 @@ window.SITE.questions.push({
   followups: ['Implement Promise.all yourself.', 'How would you add a timeout to a fetch call?', 'Run at most 5 async tasks at a time.'],
   tags: ['javascript', 'async', 'promises'],
   related: ['q-js-event-loop', 'q-js-promise-combinators', 'q-java-completablefuture'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Promise — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise', k: 'docs' },
-    { t: 'async function — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function', k: 'docs' }
+    { t: 'Promise — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise', k: 'docs', unverified: true },
+    { t: 'async function — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/async_function', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-js-promise-combinators',
@@ -235,9 +256,11 @@ window.SITE.questions.push({
   followups: ['Implement Promise.allSettled using Promise.all.', 'How do you cancel a fetch request?'],
   tags: ['javascript', 'promises'],
   related: ['q-js-promises-async-await'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Promise.all() — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all', k: 'docs' },
-    { t: 'Promise.allSettled() — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/allSettled', k: 'docs' }
+    { t: 'Promise.all() — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/all', k: 'docs', unverified: true },
+    { t: 'Promise.allSettled() — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise/allSettled', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-js-this',
@@ -252,9 +275,11 @@ window.SITE.questions.push({
   followups: ['What is the difference between call, apply and bind?', 'Why did React class components bind handlers in the constructor?'],
   tags: ['javascript', 'this'],
   related: ['q-js-call-apply-bind', 'q-js-prototypes'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'this — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this', k: 'docs' },
-    { t: 'Arrow function expressions — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions', k: 'docs' }
+    { t: 'this — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Operators/this', k: 'docs', unverified: true },
+    { t: 'Arrow function expressions — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Functions/Arrow_functions', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-js-call-apply-bind',
@@ -269,9 +294,11 @@ window.SITE.questions.push({
   followups: ['Write polyfills for Array.prototype.map and reduce.', 'What happens when you call `new` on a bound function?'],
   tags: ['javascript', 'polyfills'],
   related: ['q-js-this'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Function.prototype.bind() — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/bind', k: 'docs' },
-    { t: 'Function.prototype.call() — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/call', k: 'docs' }
+    { t: 'Function.prototype.bind() — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/bind', k: 'docs', unverified: true },
+    { t: 'Function.prototype.call() — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/call', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-js-var-let-const',
@@ -287,8 +314,9 @@ window.SITE.questions.push({
   followups: ['What does `console.log(x); var x = 5;` print? What about with let?', 'Are function expressions hoisted?'],
   tags: ['javascript', 'scope'],
   related: ['q-js-closures'],
+  checked: '2026-12',
   sources: [
-    { t: 'Hoisting — MDN Glossary', u: 'https://developer.mozilla.org/en-US/docs/Glossary/Hoisting', k: 'docs' },
+    { t: 'Hoisting — MDN Glossary', u: 'https://developer.mozilla.org/en-US/docs/Glossary/Hoisting', k: 'docs', unverified: true },
     { t: 'let — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/let', k: 'docs' }
   ]
 }, {
@@ -304,8 +332,10 @@ window.SITE.questions.push({
   followups: ['How do you deep-compare two objects?', 'What is the output of `typeof null`?'],
   tags: ['javascript', 'gotchas'],
   related: ['q-python-is-vs-eq'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Equality comparisons and sameness — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript/Equality_comparisons_and_sameness', k: 'docs' }
+    { t: 'Equality comparisons and sameness — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript/Equality_comparisons_and_sameness', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-js-prototypes',
@@ -321,6 +351,7 @@ window.SITE.questions.push({
   followups: ['What is the difference between __proto__ and prototype?', 'Implement inheritance without the class keyword.'],
   tags: ['javascript', 'oop'],
   related: ['q-js-this', 'q-oop-four-pillars'],
+  checked: '2026-12',
   sources: [
     { t: 'Inheritance and the prototype chain — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/JavaScript/Inheritance_and_the_prototype_chain', k: 'docs' }
   ]
@@ -338,9 +369,11 @@ window.SITE.questions.push({
   followups: ['Implement throttle with leading and trailing options.', 'How do you debounce inside a React component correctly?'],
   tags: ['javascript', 'performance', 'closures'],
   related: ['q-js-closures', 'q-fe-react-hooks'],
+  confidence: 'medium',
+  checked: '2026-12',
   sources: [
-    { t: 'Debounce — MDN Glossary', u: 'https://developer.mozilla.org/en-US/docs/Glossary/Debounce', k: 'docs' },
-    { t: 'setTimeout() — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/API/setTimeout', k: 'docs' }
+    { t: 'Debounce — MDN Glossary', u: 'https://developer.mozilla.org/en-US/docs/Glossary/Debounce', k: 'docs', unverified: true },
+    { t: 'setTimeout() — MDN', u: 'https://developer.mozilla.org/en-US/docs/Web/API/setTimeout', k: 'docs', unverified: true }
   ]
 }, {
   id: 'q-node-single-thread',
@@ -356,6 +389,7 @@ window.SITE.questions.push({
   followups: ['What is the libuv thread pool used for?', 'How would you use all 8 cores of a server with Node.js?', 'process.nextTick vs setImmediate?'],
   tags: ['nodejs', 'event-loop'],
   related: ['q-js-event-loop', 'q-os-process-vs-thread'],
+  checked: '2026-12',
   sources: [
     { t: 'Worker threads — Node.js documentation', u: 'https://nodejs.org/api/worker_threads.html', k: 'docs' },
     { t: 'libuv documentation', u: 'https://docs.libuv.org/', k: 'docs' }

@@ -13,6 +13,7 @@ window.SITE.questions.push({
   followups: ['Print the zigzag (spiral) level order.', 'Print the left view and top view of a binary tree.', 'Build a tree from its inorder and preorder traversals.'],
   tags: ['trees', 'bfs', 'dfs'],
   related: ['q-validate-bst', 'q-tree-height-diameter'],
+  checked: '2026-12',
   sources: [
     { t: 'Tree traversal — Wikipedia', u: 'https://en.wikipedia.org/wiki/Tree_traversal', k: 'wiki' }
   ]
@@ -31,8 +32,9 @@ window.SITE.questions.push({
   followups: ['Find the kth smallest element in a BST.', 'Two nodes of a BST were swapped by mistake — recover the tree.', 'Convert a sorted array into a height-balanced BST.'],
   tags: ['trees', 'bst'],
   related: ['q-tree-traversals', 'q-lowest-common-ancestor'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Binary search tree — Wikipedia', u: 'https://en.wikipedia.org/wiki/Binary_search_tree', k: 'wiki' }
+    { t: 'Binary search tree — Wikipedia', u: 'https://en.wikipedia.org/wiki/Binary_search_tree', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-lowest-common-ancestor',
@@ -48,6 +50,7 @@ window.SITE.questions.push({
   followups: ['Find the distance between two nodes.', 'What if nodes have parent pointers?', 'Answer many LCA queries quickly.'],
   tags: ['trees', 'bst', 'recursion'],
   related: ['q-validate-bst', 'q-tree-traversals'],
+  checked: '2026-12',
   sources: [
     { t: 'Lowest common ancestor — Wikipedia', u: 'https://en.wikipedia.org/wiki/Lowest_common_ancestor', k: 'wiki' }
   ]
@@ -65,8 +68,9 @@ window.SITE.questions.push({
   followups: ['Find the maximum path sum between any two nodes.', 'Why is the naive diameter O(n²)?'],
   tags: ['trees', 'recursion'],
   related: ['q-tree-traversals'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Binary tree — Wikipedia', u: 'https://en.wikipedia.org/wiki/Binary_tree', k: 'wiki' }
+    { t: 'Binary tree — Wikipedia', u: 'https://en.wikipedia.org/wiki/Binary_tree', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-kth-largest-element',
@@ -81,6 +85,7 @@ window.SITE.questions.push({
   followups: ['Find the k closest points to the origin.', 'Find the kth largest in a stream (online).', 'Why is quickselect average O(n)?'],
   tags: ['heap', 'quickselect'],
   related: ['q-top-k-frequent', 'q-median-data-stream', 'q-merge-k-sorted-lists'],
+  checked: '2026-12',
   sources: [
     { t: 'Heap (data structure) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Heap_(data_structure)', k: 'wiki' },
     { t: 'Quickselect — Wikipedia', u: 'https://en.wikipedia.org/wiki/Quickselect', k: 'wiki' }
@@ -99,6 +104,7 @@ window.SITE.questions.push({
   followups: ['How would you sort a 100 GB file on a machine with 4 GB RAM?', 'Find the smallest range that includes at least one number from each of k lists.'],
   tags: ['heap', 'linked-list', 'divide-and-conquer'],
   related: ['q-kth-largest-element', 'q-quicksort-vs-mergesort'],
+  checked: '2026-12',
   sources: [
     { t: 'K-way merge algorithm — Wikipedia', u: 'https://en.wikipedia.org/wiki/K-way_merge_algorithm', k: 'wiki' },
     { t: 'External sorting — Wikipedia', u: 'https://en.wikipedia.org/wiki/External_sorting', k: 'wiki' }
@@ -117,9 +123,10 @@ window.SITE.questions.push({
   followups: ['Sliding window median of size k.', 'How would you handle deleting arbitrary numbers?', 'What if 99% of numbers are in the range 0–100?'],
   tags: ['heap', 'streams'],
   related: ['q-kth-largest-element'],
+  checked: '2026-12',
   sources: [
     { t: 'Heap (data structure) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Heap_(data_structure)', k: 'wiki' },
-    { t: 'Median — Wikipedia', u: 'https://en.wikipedia.org/wiki/Median', k: 'wiki' }
+    { t: 'Median — Wikipedia', u: 'https://en.wikipedia.org/wiki/Median', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-top-k-frequent',
@@ -134,9 +141,10 @@ window.SITE.questions.push({
   followups: ['Top k trending searches over the last hour across many servers.', 'Sort characters by frequency.'],
   tags: ['heap', 'hashing', 'bucket-sort'],
   related: ['q-kth-largest-element', 'q-group-anagrams'],
+  checked: '2026-12',
   sources: [
     { t: 'Heap (data structure) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Heap_(data_structure)', k: 'wiki' },
-    { t: 'Bucket sort — Wikipedia', u: 'https://en.wikipedia.org/wiki/Bucket_sort', k: 'wiki' }
+    { t: 'Bucket sort — Wikipedia', u: 'https://en.wikipedia.org/wiki/Bucket_sort', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-bfs-vs-dfs',
@@ -152,8 +160,9 @@ window.SITE.questions.push({
   followups: ['Find the shortest path in a binary maze.', 'Solve word ladder.', 'Why does BFS give the shortest path only for unweighted graphs?'],
   tags: ['graphs', 'bfs', 'dfs'],
   related: ['q-number-of-islands', 'q-dijkstra', 'q-topological-sort'],
+  checked: '2026-12',
   sources: [
-    { t: 'Breadth-first search — Wikipedia', u: 'https://en.wikipedia.org/wiki/Breadth-first_search', k: 'wiki' },
+    { t: 'Breadth-first search — Wikipedia', u: 'https://en.wikipedia.org/wiki/Breadth-first_search', k: 'wiki', unverified: true },
     { t: 'Depth-first search — Wikipedia', u: 'https://en.wikipedia.org/wiki/Depth-first_search', k: 'wiki' }
   ]
 }, {
@@ -170,6 +179,7 @@ window.SITE.questions.push({
   followups: ['Find the area of the largest island.', 'Number of islands II — land added one cell at a time.', 'Count distinct island shapes.'],
   tags: ['graphs', 'dfs', 'bfs', 'grid'],
   related: ['q-bfs-vs-dfs', 'q-union-find', 'q-rotten-oranges'],
+  checked: '2026-12',
   sources: [
     { t: 'Flood fill — Wikipedia', u: 'https://en.wikipedia.org/wiki/Flood_fill', k: 'wiki' },
     { t: 'Component (graph theory) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Component_(graph_theory)', k: 'wiki' }
@@ -188,8 +198,9 @@ window.SITE.questions.push({
   followups: ['Find the distance from every cell to the nearest 0.', 'Why does single-source BFS from each rotten orange give the wrong answer or poor complexity?'],
   tags: ['graphs', 'bfs', 'grid'],
   related: ['q-bfs-vs-dfs', 'q-number-of-islands'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Breadth-first search — Wikipedia', u: 'https://en.wikipedia.org/wiki/Breadth-first_search', k: 'wiki' }
+    { t: 'Breadth-first search — Wikipedia', u: 'https://en.wikipedia.org/wiki/Breadth-first_search', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-dijkstra',
@@ -205,6 +216,7 @@ window.SITE.questions.push({
   followups: ['Cheapest flight within K stops.', 'Why does Dijkstra fail with negative edges?', 'How does A* use a heuristic?'],
   tags: ['graphs', 'shortest-path', 'heap'],
   related: ['q-bfs-vs-dfs', 'q-kth-largest-element'],
+  checked: '2026-12',
   sources: [
     { t: 'Dijkstra’s algorithm — Wikipedia', u: 'https://en.wikipedia.org/wiki/Dijkstra%27s_algorithm', k: 'wiki' },
     { t: 'Bellman–Ford algorithm — Wikipedia', u: 'https://en.wikipedia.org/wiki/Bellman%E2%80%93Ford_algorithm', k: 'wiki' }
@@ -223,6 +235,7 @@ window.SITE.questions.push({
   followups: ['Return all possible topological orders.', 'Find the alien dictionary’s character order from sorted words.', 'Minimum number of semesters to finish all courses.'],
   tags: ['graphs', 'topological-sort', 'dag'],
   related: ['q-bfs-vs-dfs', 'q-detect-cycle-graph'],
+  checked: '2026-12',
   sources: [
     { t: 'Topological sorting — Wikipedia', u: 'https://en.wikipedia.org/wiki/Topological_sorting', k: 'wiki' }
   ]
@@ -240,9 +253,10 @@ window.SITE.questions.push({
   followups: ['Print the nodes that form the cycle.', 'Detect a negative-weight cycle.'],
   tags: ['graphs', 'dfs', 'cycle-detection'],
   related: ['q-topological-sort', 'q-union-find'],
+  checked: '2026-12',
   sources: [
     { t: 'Depth-first search — Wikipedia', u: 'https://en.wikipedia.org/wiki/Depth-first_search', k: 'wiki' },
-    { t: 'Cycle (graph theory) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cycle_(graph_theory)', k: 'wiki' }
+    { t: 'Cycle (graph theory) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cycle_(graph_theory)', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-union-find',
@@ -258,6 +272,7 @@ window.SITE.questions.push({
   followups: ['Implement path compression iteratively.', 'Compare Kruskal’s and Prim’s algorithms.', 'Accounts merge problem.'],
   tags: ['graphs', 'union-find', 'mst'],
   related: ['q-number-of-islands', 'q-detect-cycle-graph'],
+  checked: '2026-12',
   sources: [
     { t: 'Disjoint-set data structure — Wikipedia', u: 'https://en.wikipedia.org/wiki/Disjoint-set_data_structure', k: 'wiki' },
     { t: 'Kruskal’s algorithm — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kruskal%27s_algorithm', k: 'wiki' }
@@ -276,9 +291,10 @@ window.SITE.questions.push({
   followups: ['Minimum cost to climb stairs.', 'House robber problem.', 'When does greedy work instead of DP?'],
   tags: ['dynamic-programming', 'recursion'],
   related: ['q-coin-change', 'q-kadane-max-subarray', 'q-knapsack-01'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Dynamic programming — Wikipedia', u: 'https://en.wikipedia.org/wiki/Dynamic_programming', k: 'wiki' },
-    { t: 'Memoization — Wikipedia', u: 'https://en.wikipedia.org/wiki/Memoization', k: 'wiki' }
+    { t: 'Dynamic programming — Wikipedia', u: 'https://en.wikipedia.org/wiki/Dynamic_programming', k: 'wiki', unverified: true },
+    { t: 'Memoization — Wikipedia', u: 'https://en.wikipedia.org/wiki/Memoization', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-coin-change',
@@ -294,6 +310,7 @@ window.SITE.questions.push({
   followups: ['Why does the loop order change combinations into permutations?', 'Print the actual coins used.', 'When is the greedy approach provably correct?'],
   tags: ['dynamic-programming', 'greedy'],
   related: ['q-dp-memo-vs-tabulation', 'q-knapsack-01'],
+  checked: '2026-12',
   sources: [
     { t: 'Change-making problem — Wikipedia', u: 'https://en.wikipedia.org/wiki/Change-making_problem', k: 'wiki' }
   ]
@@ -311,8 +328,9 @@ window.SITE.questions.push({
   followups: ['Can you partition an array into two subsets with equal sums?', 'Why must the 1-D loop go backwards?', 'Reconstruct which items were chosen.'],
   tags: ['dynamic-programming'],
   related: ['q-coin-change', 'q-dp-memo-vs-tabulation'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Knapsack problem — Wikipedia', u: 'https://en.wikipedia.org/wiki/Knapsack_problem', k: 'wiki' }
+    { t: 'Knapsack problem — Wikipedia', u: 'https://en.wikipedia.org/wiki/Knapsack_problem', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-longest-common-subsequence',
@@ -328,6 +346,7 @@ window.SITE.questions.push({
   followups: ['Longest palindromic subsequence (LCS of a string and its reverse).', 'Longest common substring.', 'Print all LCSs.'],
   tags: ['dynamic-programming', 'strings'],
   related: ['q-edit-distance', 'q-dp-memo-vs-tabulation'],
+  checked: '2026-12',
   sources: [
     { t: 'Longest common subsequence — Wikipedia', u: 'https://en.wikipedia.org/wiki/Longest_common_subsequence', k: 'wiki' }
   ]
@@ -345,6 +364,7 @@ window.SITE.questions.push({
   followups: ['Check if two strings are exactly one edit apart in O(n).', 'How would you suggest corrections for a misspelt word from a dictionary of a million words?'],
   tags: ['dynamic-programming', 'strings'],
   related: ['q-longest-common-subsequence', 'q-trie'],
+  checked: '2026-12',
   sources: [
     { t: 'Levenshtein distance — Wikipedia', u: 'https://en.wikipedia.org/wiki/Levenshtein_distance', k: 'wiki' },
     { t: 'Edit distance — Wikipedia', u: 'https://en.wikipedia.org/wiki/Edit_distance', k: 'wiki' }
@@ -362,6 +382,7 @@ window.SITE.questions.push({
   followups: ['Print one actual LIS.', 'Count the number of LIS.', 'Russian-doll envelopes.'],
   tags: ['dynamic-programming', 'binary-search'],
   related: ['q-binary-search-basics', 'q-dp-memo-vs-tabulation'],
+  checked: '2026-12',
   sources: [
     { t: 'Longest increasing subsequence — Wikipedia', u: 'https://en.wikipedia.org/wiki/Longest_increasing_subsequence', k: 'wiki' }
   ]
@@ -379,8 +400,9 @@ window.SITE.questions.push({
   followups: ['Return the top 3 suggestions for each typed character.', 'Word search II on a grid.', 'How would you reduce trie memory (compressed/radix trie)?'],
   tags: ['trie', 'strings'],
   related: ['q-edit-distance', 'q-sd-search-autocomplete'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Trie — Wikipedia', u: 'https://en.wikipedia.org/wiki/Trie', k: 'wiki' }
+    { t: 'Trie — Wikipedia', u: 'https://en.wikipedia.org/wiki/Trie', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-big-o-basics',
@@ -396,8 +418,9 @@ window.SITE.questions.push({
   followups: ['Why is building a heap O(n) and not O(n log n)?', 'What is the space complexity of recursive merge sort?'],
   tags: ['complexity'],
   related: ['q-queue-using-stacks', 'q-java-hashmap-internals'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Big O notation — Wikipedia', u: 'https://en.wikipedia.org/wiki/Big_O_notation', k: 'wiki' },
-    { t: 'Amortized analysis — Wikipedia', u: 'https://en.wikipedia.org/wiki/Amortized_analysis', k: 'wiki' }
+    { t: 'Big O notation — Wikipedia', u: 'https://en.wikipedia.org/wiki/Big_O_notation', k: 'wiki', unverified: true },
+    { t: 'Amortized analysis — Wikipedia', u: 'https://en.wikipedia.org/wiki/Amortized_analysis', k: 'wiki', unverified: true }
   ]
 });

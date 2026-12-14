@@ -13,9 +13,10 @@ window.SITE.questions.push({
   followups: ['What happens if you use a mutable object as a key and change it after insertion?', 'Why is the capacity a power of two?', 'Why is the treeify threshold 8?'],
   tags: ['collections', 'hashmap'],
   related: ['q-java-equals-hashcode', 'q-java-hashmap-vs-concurrenthashmap', 'q-lru-cache'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'HashMap (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/HashMap.html', k: 'docs' },
-    { t: 'Hash table — Wikipedia', u: 'https://en.wikipedia.org/wiki/Hash_table', k: 'wiki' }
+    { t: 'HashMap (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/HashMap.html', unverified: true, k: 'docs' },
+    { t: 'Hash table — Wikipedia', u: 'https://en.wikipedia.org/wiki/Hash_table', unverified: true, k: 'wiki' }
   ]
 }, {
   id: 'q-java-equals-hashcode',
@@ -31,8 +32,9 @@ window.SITE.questions.push({
   followups: ['Why should hashCode use the same fields as equals?', 'What is the difference between == and equals() for Strings?', 'How do records implement equals and hashCode?'],
   tags: ['core-java', 'collections'],
   related: ['q-java-hashmap-internals', 'q-java-string-immutable'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Object (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html', k: 'docs' }
+    { t: 'Object (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html', unverified: true, k: 'docs' }
   ]
 }, {
   id: 'q-java-hashmap-vs-concurrenthashmap',
@@ -47,8 +49,9 @@ window.SITE.questions.push({
   followups: ['Why are null keys not allowed in ConcurrentHashMap?', 'Is `if (!map.containsKey(k)) map.put(k, v)` safe on a ConcurrentHashMap?', 'What does size() return under concurrent updates?'],
   tags: ['collections', 'concurrency'],
   related: ['q-java-hashmap-internals', 'q-java-synchronized-volatile', 'q-java-fail-fast-iterator'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'ConcurrentHashMap (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/concurrent/ConcurrentHashMap.html', k: 'docs' }
+    { t: 'ConcurrentHashMap (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/concurrent/ConcurrentHashMap.html', unverified: true, k: 'docs' }
   ]
 }, {
   id: 'q-java-arraylist-vs-linkedlist',
@@ -64,9 +67,10 @@ window.SITE.questions.push({
   followups: ['How does ArrayList grow internally?', 'Why is ArrayDeque preferred over Stack and LinkedList?', 'When is CopyOnWriteArrayList a good choice?'],
   tags: ['collections'],
   related: ['q-java-fail-fast-iterator', 'q-big-o-basics'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'ArrayList (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/ArrayList.html', k: 'docs' },
-    { t: 'LinkedList (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/LinkedList.html', k: 'docs' }
+    { t: 'ArrayList (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/ArrayList.html', unverified: true, k: 'docs' },
+    { t: 'LinkedList (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/LinkedList.html', unverified: true, k: 'docs' }
   ]
 }, {
   id: 'q-java-fail-fast-iterator',
@@ -82,8 +86,9 @@ window.SITE.questions.push({
   followups: ['Why does removing the second-last element in a for-each loop sometimes not throw?', 'What is the cost of CopyOnWriteArrayList writes?'],
   tags: ['collections'],
   related: ['q-java-arraylist-vs-linkedlist', 'q-java-hashmap-vs-concurrenthashmap'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'ConcurrentModificationException (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/ConcurrentModificationException.html', k: 'docs' }
+    { t: 'ConcurrentModificationException (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/ConcurrentModificationException.html', unverified: true, k: 'docs' }
   ]
 }, {
   id: 'q-java-comparable-comparator',
@@ -99,9 +104,10 @@ window.SITE.questions.push({
   followups: ['Why can subtraction-based comparators fail?', 'What happens if compareTo is inconsistent with equals in a TreeSet?'],
   tags: ['collections', 'core-java'],
   related: ['q-stable-sort', 'q-java-equals-hashcode'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Comparator (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Comparator.html', k: 'docs' },
-    { t: 'Comparable (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Comparable.html', k: 'docs' }
+    { t: 'Comparator (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Comparator.html', unverified: true, k: 'docs' },
+    { t: 'Comparable (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Comparable.html', unverified: true, k: 'docs' }
   ]
 }, {
   id: 'q-java-string-immutable',
@@ -117,8 +123,9 @@ window.SITE.questions.push({
   followups: ['How many objects does `new String("abc")` create?', 'What does intern() do?', 'Since which version is the string pool in the heap rather than PermGen?'],
   tags: ['core-java', 'strings'],
   related: ['q-java-equals-hashcode', 'q-jvm-memory-areas'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'String (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html', k: 'docs' }
+    { t: 'String (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/String.html', unverified: true, k: 'docs' }
   ]
 }, {
   id: 'q-java-final-finally-finalize',
@@ -126,16 +133,17 @@ window.SITE.questions.push({
   topic: 'java',
   level: 'easy',
   answer: [
-    '- **final** (keyword): a final variable cannot be reassigned; a final method cannot be overridden; a final class cannot be extended (e.g. `String`). Note: a `final List` reference cannot point elsewhere, but the list’s contents can still change.\n- **finally** (block): runs after `try`/`catch` whether or not an exception was thrown — used for cleanup. It does not run if the JVM exits (`System.exit`) or the process is killed.\n- **finalize()** (method): was called by the garbage collector before reclaiming an object. It is unpredictable, slow and can resurrect objects; it has been **deprecated since Java 9** and marked for removal in later versions.',
+    '- **final** (keyword): a final variable cannot be reassigned; a final method cannot be overridden; a final class cannot be extended (e.g. `String`). Note: a `final List` reference cannot point elsewhere, but the list’s contents can still change.\n- **finally** (block): runs after `try`/`catch` whether or not an exception was thrown — used for cleanup. It does not run if the JVM exits (`System.exit`) or the process is killed.\n- **finalize()** (method): was called by the garbage collector before reclaiming an object. It is unpredictable, slow and can resurrect objects; it was deprecated in Java 9 and **deprecated for removal in Java 18** (JEP 421).',
     'Modern cleanup: use **try-with-resources** for anything implementing `AutoCloseable` (files, DB connections, streams), and `java.lang.ref.Cleaner` if you truly need GC-linked cleanup.',
     '- Trick question: if both `try` and `finally` have `return` statements, the `finally` return wins and silently swallows any exception — avoid returning from finally.'
   ],
   followups: ['Does finally run if there is a return in the try block?', 'What is try-with-resources and what are suppressed exceptions?'],
   tags: ['core-java'],
   related: ['q-java-checked-unchecked'],
+  checked: '2026-12',
   sources: [
     { t: 'The try-with-resources Statement — The Java Tutorials', u: 'https://docs.oracle.com/javase/tutorial/essential/exceptions/tryResourceClose.html', k: 'docs' },
-    { t: 'Object (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html', k: 'docs' }
+    { t: 'Object (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/lang/Object.html', unverified: true, k: 'docs' }
   ]
 }, {
   id: 'q-java-checked-unchecked',
@@ -151,8 +159,9 @@ window.SITE.questions.push({
   followups: ['Can you catch an Error? Should you?', 'What is exception chaining?', 'How do you return a consistent error JSON from a Spring Boot API?'],
   tags: ['core-java', 'exceptions'],
   related: ['q-java-final-finally-finalize'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Lesson: Exceptions — The Java Tutorials', u: 'https://docs.oracle.com/javase/tutorial/essential/exceptions/index.html', k: 'docs' }
+    { t: 'Lesson: Exceptions — The Java Tutorials', u: 'https://docs.oracle.com/javase/tutorial/essential/exceptions/index.html', unverified: true, k: 'docs' }
   ]
 }, {
   id: 'q-jvm-memory-areas',
@@ -167,8 +176,9 @@ window.SITE.questions.push({
   followups: ['Where are static variables stored?', 'Why was PermGen replaced by Metaspace?', 'How would you investigate an OutOfMemoryError in production?'],
   tags: ['jvm', 'memory'],
   related: ['q-java-garbage-collection', 'q-java-memory-leak'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'The Java Virtual Machine Specification, Chapter 2 (SE 17)', u: 'https://docs.oracle.com/javase/specs/jvms/se17/html/jvms-2.html', k: 'docs' }
+    { t: 'The Java Virtual Machine Specification, Chapter 2 (SE 17)', u: 'https://docs.oracle.com/javase/specs/jvms/se17/html/jvms-2.html', unverified: true, k: 'docs' }
   ]
 }, {
   id: 'q-java-garbage-collection',
@@ -184,9 +194,10 @@ window.SITE.questions.push({
   followups: ['What are GC roots?', 'What is a stop-the-world pause?', 'Strong, soft, weak and phantom references — when would you use each?'],
   tags: ['jvm', 'gc'],
   related: ['q-jvm-memory-areas', 'q-java-memory-leak'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'HotSpot Virtual Machine Garbage Collection Tuning Guide (Java SE 17)', u: 'https://docs.oracle.com/en/java/javase/17/gctuning/', k: 'docs' },
-    { t: 'Garbage collection (computer science) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Garbage_collection_(computer_science)', k: 'wiki' }
+    { t: 'HotSpot Virtual Machine Garbage Collection Tuning Guide (Java SE 17)', u: 'https://docs.oracle.com/en/java/javase/17/gctuning/', unverified: true, k: 'docs' },
+    { t: 'Garbage collection (computer science) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Garbage_collection_(computer_science)', unverified: true, k: 'wiki' }
   ]
 }, {
   id: 'q-java-memory-leak',
@@ -202,9 +213,10 @@ window.SITE.questions.push({
   followups: ['How does WeakHashMap work?', 'Why are ThreadLocals dangerous with thread pools?'],
   tags: ['jvm', 'memory', 'debugging'],
   related: ['q-java-garbage-collection', 'q-jvm-memory-areas'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Memory leak — Wikipedia', u: 'https://en.wikipedia.org/wiki/Memory_leak', k: 'wiki' },
-    { t: 'The jcmd Command (Java SE 17)', u: 'https://docs.oracle.com/en/java/javase/17/docs/specs/man/jcmd.html', k: 'docs' }
+    { t: 'Memory leak — Wikipedia', u: 'https://en.wikipedia.org/wiki/Memory_leak', unverified: true, k: 'wiki' },
+    { t: 'The jcmd Command (Java SE 17)', u: 'https://docs.oracle.com/en/java/javase/17/docs/specs/man/jcmd.html', unverified: true, k: 'docs' }
   ]
 }, {
   id: 'q-java-executor-service',
@@ -220,9 +232,10 @@ window.SITE.questions.push({
   followups: ['What happens when a ThreadPoolExecutor’s queue is full?', 'What is the difference between submit() and execute()?', 'When do virtual threads not help?'],
   tags: ['concurrency', 'threads'],
   related: ['q-java-synchronized-volatile', 'q-java-completablefuture', 'q-os-process-vs-thread'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'ExecutorService (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/concurrent/ExecutorService.html', k: 'docs' },
-    { t: 'ThreadPoolExecutor (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/concurrent/ThreadPoolExecutor.html', k: 'docs' }
+    { t: 'ExecutorService (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/concurrent/ExecutorService.html', unverified: true, k: 'docs' },
+    { t: 'ThreadPoolExecutor (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/concurrent/ThreadPoolExecutor.html', unverified: true, k: 'docs' }
   ]
 }, {
   id: 'q-java-synchronized-volatile',
@@ -238,9 +251,10 @@ window.SITE.questions.push({
   followups: ['Why is count++ not thread-safe even on a volatile field?', 'What is a happens-before relationship?', 'Compare synchronized with ReentrantLock.'],
   tags: ['concurrency'],
   related: ['q-java-executor-service', 'q-java-deadlock', 'q-oop-singleton'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Java Language Specification, Chapter 17: Threads and Locks (SE 17)', u: 'https://docs.oracle.com/javase/specs/jls/se17/html/jls-17.html', k: 'docs' },
-    { t: 'AtomicInteger (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/concurrent/atomic/AtomicInteger.html', k: 'docs' }
+    { t: 'Java Language Specification, Chapter 17: Threads and Locks (SE 17)', u: 'https://docs.oracle.com/javase/specs/jls/se17/html/jls-17.html', unverified: true, k: 'docs' },
+    { t: 'AtomicInteger (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/concurrent/atomic/AtomicInteger.html', unverified: true, k: 'docs' }
   ]
 }, {
   id: 'q-java-deadlock',
@@ -256,9 +270,10 @@ window.SITE.questions.push({
   followups: ['What are the four necessary conditions for deadlock?', 'Difference between deadlock and livelock?'],
   tags: ['concurrency', 'deadlock'],
   related: ['q-os-deadlock', 'q-java-synchronized-volatile'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Deadlock — The Java Tutorials', u: 'https://docs.oracle.com/javase/tutorial/essential/concurrency/deadlock.html', k: 'docs' },
-    { t: 'Deadlock (computer science) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Deadlock_(computer_science)', k: 'wiki' }
+    { t: 'Deadlock — The Java Tutorials', u: 'https://docs.oracle.com/javase/tutorial/essential/concurrency/deadlock.html', unverified: true, k: 'docs' },
+    { t: 'Deadlock (computer science) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Deadlock_(computer_science)', unverified: true, k: 'wiki' }
   ]
 }, {
   id: 'q-java-completablefuture',
@@ -273,8 +288,9 @@ window.SITE.questions.push({
   followups: ['Difference between thenApply and thenCompose?', 'What happens if one of the futures in allOf fails?', 'How would virtual threads change this design?'],
   tags: ['concurrency', 'async'],
   related: ['q-java-executor-service', 'q-js-promises-async-await'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'CompletableFuture (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/concurrent/CompletableFuture.html', k: 'docs' }
+    { t: 'CompletableFuture (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/concurrent/CompletableFuture.html', unverified: true, k: 'docs' }
   ]
 }, {
   id: 'q-java-streams',
@@ -290,9 +306,10 @@ window.SITE.questions.push({
   followups: ['Difference between map and flatMap?', 'When can a parallel stream be slower?', 'What does Collectors.partitioningBy do?'],
   tags: ['streams', 'java8'],
   related: ['q-java-functional-interfaces', 'q-java-optional'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'java.util.stream package summary (Java SE 17)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/stream/package-summary.html', k: 'docs' },
-    { t: 'Collectors (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/stream/Collectors.html', k: 'docs' }
+    { t: 'java.util.stream package summary (Java SE 17)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/stream/package-summary.html', unverified: true, k: 'docs' },
+    { t: 'Collectors (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/stream/Collectors.html', unverified: true, k: 'docs' }
   ]
 }, {
   id: 'q-java-functional-interfaces',
@@ -308,9 +325,10 @@ window.SITE.questions.push({
   followups: ['Why must captured variables be effectively final?', 'Can a functional interface have default methods?'],
   tags: ['java8', 'lambdas'],
   related: ['q-java-streams', 'q-java-interface-vs-abstract'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'java.util.function package summary (Java SE 17)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/function/package-summary.html', k: 'docs' },
-    { t: 'Lambda Expressions — The Java Tutorials', u: 'https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html', k: 'docs' }
+    { t: 'java.util.function package summary (Java SE 17)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/function/package-summary.html', unverified: true, k: 'docs' },
+    { t: 'Lambda Expressions — The Java Tutorials', u: 'https://docs.oracle.com/javase/tutorial/java/javaOO/lambdaexpressions.html', unverified: true, k: 'docs' }
   ]
 }, {
   id: 'q-java-optional',
@@ -325,8 +343,9 @@ window.SITE.questions.push({
   followups: ['Difference between orElse and orElseGet?', 'Should a repository method return Optional or null?'],
   tags: ['java8'],
   related: ['q-java-streams'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Optional (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Optional.html', k: 'docs' }
+    { t: 'Optional (Java SE 17 API)', u: 'https://docs.oracle.com/en/java/javase/17/docs/api/java.base/java/util/Optional.html', unverified: true, k: 'docs' }
   ]
 }, {
   id: 'q-java-interface-vs-abstract',
@@ -341,9 +360,10 @@ window.SITE.questions.push({
   followups: ['How is the diamond problem resolved with default methods?', 'Can an abstract class have a constructor? Why?'],
   tags: ['oop', 'core-java'],
   related: ['q-oop-four-pillars', 'q-java-functional-interfaces'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Abstract Methods and Classes — The Java Tutorials', u: 'https://docs.oracle.com/javase/tutorial/java/IandI/abstract.html', k: 'docs' },
-    { t: 'Default Methods — The Java Tutorials', u: 'https://docs.oracle.com/javase/tutorial/java/IandI/defaultmethods.html', k: 'docs' }
+    { t: 'Abstract Methods and Classes — The Java Tutorials', u: 'https://docs.oracle.com/javase/tutorial/java/IandI/abstract.html', unverified: true, k: 'docs' },
+    { t: 'Default Methods — The Java Tutorials', u: 'https://docs.oracle.com/javase/tutorial/java/IandI/defaultmethods.html', unverified: true, k: 'docs' }
   ]
 }, {
   id: 'q-spring-dependency-injection',
@@ -359,9 +379,10 @@ window.SITE.questions.push({
   followups: ['How does Spring resolve circular dependencies, and why is constructor injection stricter about them?', 'Difference between @Component and @Bean?', 'What is the default bean scope?'],
   tags: ['spring', 'di'],
   related: ['q-spring-boot-autoconfig', 'q-spring-bean-scopes', 'q-oop-solid'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
     { t: 'Spring Framework Reference Documentation', u: 'https://docs.spring.io/spring-framework/reference/', k: 'docs' },
-    { t: 'Dependency injection — Wikipedia', u: 'https://en.wikipedia.org/wiki/Dependency_injection', k: 'wiki' }
+    { t: 'Dependency injection — Wikipedia', u: 'https://en.wikipedia.org/wiki/Dependency_injection', unverified: true, k: 'wiki' }
   ]
 }, {
   id: 'q-spring-boot-autoconfig',
@@ -376,9 +397,10 @@ window.SITE.questions.push({
   followups: ['How would you write your own starter?', 'How do you exclude an auto-configuration?', 'What does Actuator expose and how do you secure it?'],
   tags: ['spring', 'spring-boot'],
   related: ['q-spring-dependency-injection'],
+  confidence: 'medium', checked: '2026-12',
   sources: [
-    { t: 'Spring Boot documentation', u: 'https://docs.spring.io/spring-boot/', k: 'docs' },
-    { t: 'Spring Framework — Wikipedia', u: 'https://en.wikipedia.org/wiki/Spring_Framework', k: 'wiki' }
+    { t: 'Spring Boot documentation', u: 'https://docs.spring.io/spring-boot/', unverified: true, k: 'docs' },
+    { t: 'Spring Framework — Wikipedia', u: 'https://en.wikipedia.org/wiki/Spring_Framework', unverified: true, k: 'wiki' }
   ]
 }, {
   id: 'q-spring-bean-scopes',
@@ -394,6 +416,7 @@ window.SITE.questions.push({
   followups: ['Why does @Transactional not work when you call the method from the same class?', 'How do you inject a prototype bean into a singleton correctly?'],
   tags: ['spring'],
   related: ['q-spring-dependency-injection', 'q-oop-singleton'],
+  checked: '2026-12',
   sources: [
     { t: 'Spring Framework Reference Documentation', u: 'https://docs.spring.io/spring-framework/reference/', k: 'docs' }
   ]
@@ -403,15 +426,16 @@ window.SITE.questions.push({
   topic: 'java',
   level: 'easy',
   answer: [
-    'Java 8, 11, 17 and 21 are **long-term support (LTS)** releases, which is why most Indian companies run one of them. Since Java 9, a new feature release arrives every six months.',
+    'Java 8, 11, 17, 21 and 25 are **long-term support (LTS) releases**, which is why most Indian companies run one of them. Since Java 9, a new feature release arrives every six months.',
     '- **Java 8 (2014):** lambdas, functional interfaces, Streams API, `Optional`, default methods in interfaces, the new `java.time` date/time API, `CompletableFuture`.\n- **Java 9–11:** module system (9), `List.of`/`Map.of` factory methods, `var` for local variables (10), standard `HttpClient`, new String methods such as `isBlank`, `strip` and `lines` (11), running a single source file with `java File.java`.\n- **Java 12–17:** switch expressions, text blocks (`"""` multi-line strings), **records** (concise immutable data classes), pattern matching for `instanceof`, **sealed classes**, helpful NullPointerException messages.\n- **Java 21 (2023):** **virtual threads** (Project Loom), pattern matching for `switch`, record patterns, sequenced collections (`getFirst`, `getLast`, `reversed`).',
     'Be ready to say which version your project uses and one feature you actually used — interviewers value practical examples (e.g. replacing DTO boilerplate with records).'
   ],
   followups: ['What is a record and what does it generate?', 'How are virtual threads different from platform threads?', 'Why did you (or didn’t you) upgrade from Java 8?'],
   tags: ['java-versions'],
   related: ['q-java-streams', 'q-java-executor-service'],
+  checked: '2026-12',
   sources: [
     { t: 'Java version history — Wikipedia', u: 'https://en.wikipedia.org/wiki/Java_version_history', k: 'wiki' },
-    { t: 'JDK Project — OpenJDK', u: 'https://openjdk.org/projects/jdk/', k: 'official' }
+    { t: 'JDK Project — OpenJDK', u: 'https://openjdk.org/projects/jdk/', unverified: true, k: 'official' }
   ]
 });

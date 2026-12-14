@@ -13,6 +13,7 @@ window.SITE.questions.push({
   followups: ['What would you do differently next time?', 'What was your specific contribution versus the team’s?'],
   tags: ['behavioral', 'star'],
   related: ['q-beh-conflict', 'q-beh-failure', 'q-beh-tell-me-about-yourself'],
+  checked: '2026-12',
   sources: [
     { t: 'Situation, task, action, result — Wikipedia', u: 'https://en.wikipedia.org/wiki/Situation,_task,_action,_result', k: 'wiki' },
     { t: 'Job interview — Wikipedia', u: 'https://en.wikipedia.org/wiki/Job_interview', k: 'wiki' }
@@ -31,6 +32,7 @@ window.SITE.questions.push({
   followups: ['Walk me through the project you mentioned.', 'Why did you choose this technology stack?'],
   tags: ['behavioral', 'introduction'],
   related: ['q-beh-star-method', 'q-beh-why-this-company'],
+  checked: '2026-12',
   sources: [
     { t: 'Job interview — Wikipedia', u: 'https://en.wikipedia.org/wiki/Job_interview', k: 'wiki' },
     { t: 'Elevator pitch — Wikipedia', u: 'https://en.wikipedia.org/wiki/Elevator_pitch', k: 'wiki' }
@@ -48,9 +50,10 @@ window.SITE.questions.push({
   followups: ['What if the data had shown he was right?', 'What would you do if the conflict could not be resolved between you?'],
   tags: ['behavioral', 'conflict', 'teamwork'],
   related: ['q-beh-star-method', 'q-beh-disagree-manager'],
+  checked: '2026-12',
   sources: [
     { t: 'Situation, task, action, result — Wikipedia', u: 'https://en.wikipedia.org/wiki/Situation,_task,_action,_result', k: 'wiki' },
-    { t: 'Conflict resolution — Wikipedia', u: 'https://en.wikipedia.org/wiki/Conflict_resolution', k: 'wiki' }
+    { t: 'Conflict resolution — Wikipedia', u: 'https://en.wikipedia.org/wiki/Conflict_resolution', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-beh-failure',
@@ -65,6 +68,7 @@ window.SITE.questions.push({
   followups: ['How did you communicate the issue to stakeholders?', 'What process changes did you make?'],
   tags: ['behavioral', 'failure', 'ownership'],
   related: ['q-beh-production-incident', 'q-beh-star-method'],
+  checked: '2026-12',
   sources: [
     { t: 'Situation, task, action, result — Wikipedia', u: 'https://en.wikipedia.org/wiki/Situation,_task,_action,_result', k: 'wiki' },
     { t: 'Postmortem Culture: Learning from Failure — Google SRE Book', u: 'https://sre.google/sre-book/postmortem-culture/', k: 'book' }
@@ -82,9 +86,10 @@ window.SITE.questions.push({
   followups: ['How did you convince people who were sceptical?', 'What would you do if your lead had said no?'],
   tags: ['behavioral', 'leadership', 'initiative'],
   related: ['q-beh-star-method', 'q-beh-challenging-project'],
+  checked: '2026-12',
   sources: [
     { t: 'Situation, task, action, result — Wikipedia', u: 'https://en.wikipedia.org/wiki/Situation,_task,_action,_result', k: 'wiki' },
-    { t: 'Leadership — Wikipedia', u: 'https://en.wikipedia.org/wiki/Leadership', k: 'wiki' }
+    { t: 'Leadership — Wikipedia', u: 'https://en.wikipedia.org/wiki/Leadership', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-beh-why-leave',
@@ -100,6 +105,7 @@ window.SITE.questions.push({
   followups: ['What would make you stay at your current company?', 'Where do you see yourself in a few years?'],
   tags: ['behavioral', 'hr-round'],
   related: ['q-beh-why-this-company', 'q-beh-five-years'],
+  checked: '2026-12',
   sources: [
     { t: 'Job interview — Wikipedia', u: 'https://en.wikipedia.org/wiki/Job_interview', k: 'wiki' }
   ]
@@ -117,6 +123,8 @@ window.SITE.questions.push({
   followups: ['Are you holding any other offers?', 'What is your last working day if you resign this week?'],
   tags: ['behavioral', 'hr-round', 'india'],
   related: ['q-beh-salary-expectations', 'q-beh-counter-offer'],
+  checked: '2026-12',
+  confidence: 'medium',
   sources: [
     { t: 'Ministry of Labour and Employment, Government of India', u: 'https://labour.gov.in/', k: 'gov' },
     { t: 'Garden leave — Wikipedia', u: 'https://en.wikipedia.org/wiki/Garden_leave', k: 'wiki' }
@@ -134,9 +142,11 @@ window.SITE.questions.push({
   followups: ['How much of your CTC is variable?', 'Would you accept a lower fixed salary for more ESOPs?'],
   tags: ['behavioral', 'hr-round', 'negotiation', 'india'],
   related: ['q-beh-notice-period', 'q-beh-counter-offer'],
+  checked: '2026-12',
+  confidence: 'medium',
   sources: [
     { t: 'Employees’ Provident Fund Organisation (EPFO)', u: 'https://www.epfindia.gov.in/', k: 'gov' },
-    { t: 'Income Tax Department, Government of India', u: 'https://www.incometax.gov.in/', k: 'gov' }
+    { t: 'Income Tax Department, Government of India', u: 'https://www.incometax.gov.in/', k: 'gov', unverified: true }
   ]
 }, {
   id: 'q-beh-why-this-company',
@@ -152,6 +162,7 @@ window.SITE.questions.push({
   followups: ['What do you know about our products?', 'Which of our competitors would you also consider, and why?'],
   tags: ['behavioral', 'hr-round'],
   related: ['q-beh-tell-me-about-yourself', 'q-beh-questions-for-interviewer'],
+  checked: '2026-12',
   sources: [
     { t: 'Job interview — Wikipedia', u: 'https://en.wikipedia.org/wiki/Job_interview', k: 'wiki' }
   ]
@@ -168,6 +179,7 @@ window.SITE.questions.push({
   followups: ['What feedback have you received from your manager about this weakness?', 'How would your colleagues describe you?'],
   tags: ['behavioral', 'self-awareness'],
   related: ['q-beh-feedback', 'q-beh-star-method'],
+  checked: '2026-12',
   sources: [
     { t: 'Job interview — Wikipedia', u: 'https://en.wikipedia.org/wiki/Job_interview', k: 'wiki' }
   ]
@@ -184,8 +196,9 @@ window.SITE.questions.push({
   followups: ['What did you decide not to do?', 'What would you do if the deadline could not be met?'],
   tags: ['behavioral', 'prioritisation'],
   related: ['q-beh-star-method', 'q-beh-challenging-project'],
+  checked: '2026-12',
   sources: [
-    { t: 'Time management — Wikipedia', u: 'https://en.wikipedia.org/wiki/Time_management', k: 'wiki' }
+    { t: 'Time management — Wikipedia', u: 'https://en.wikipedia.org/wiki/Time_management', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-beh-disagree-manager',
@@ -200,6 +213,7 @@ window.SITE.questions.push({
   followups: ['What if your manager had still said no?', 'Tell me about a time you were wrong in a disagreement.'],
   tags: ['behavioral', 'communication'],
   related: ['q-beh-conflict', 'q-beh-star-method'],
+  checked: '2026-12',
   sources: [
     { t: 'Situation, task, action, result — Wikipedia', u: 'https://en.wikipedia.org/wiki/Situation,_task,_action,_result', k: 'wiki' }
   ]
@@ -217,6 +231,7 @@ window.SITE.questions.push({
   followups: ['What would you change if you rebuilt it today?', 'What was the hardest bug in that project?', 'How did you measure success?'],
   tags: ['behavioral', 'project-deep-dive'],
   related: ['q-beh-leadership', 'q-sd-approach'],
+  checked: '2026-12',
   sources: [
     { t: 'Situation, task, action, result — Wikipedia', u: 'https://en.wikipedia.org/wiki/Situation,_task,_action,_result', k: 'wiki' }
   ]
@@ -233,9 +248,10 @@ window.SITE.questions.push({
   followups: ['How did you decide between rolling back and fixing forward?', 'What was in the post-mortem?'],
   tags: ['behavioral', 'incident', 'ownership'],
   related: ['q-beh-failure', 'q-observability'],
+  checked: '2026-12',
   sources: [
     { t: 'Postmortem Culture: Learning from Failure — Google SRE Book', u: 'https://sre.google/sre-book/postmortem-culture/', k: 'book' },
-    { t: 'Incident management — Wikipedia', u: 'https://en.wikipedia.org/wiki/Incident_management', k: 'wiki' }
+    { t: 'Incident management — Wikipedia', u: 'https://en.wikipedia.org/wiki/Incident_management', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-beh-career-gap',
@@ -246,14 +262,16 @@ window.SITE.questions.push({
     'Gaps are common — layoffs, higher studies, health, family responsibilities, caregiving, maternity or paternity, exam preparation (GATE, CAT, UPSC), or a startup attempt. Interviewers mainly want to know that your skills are current and that you are committed now.',
     '**Approach:**\n- State the reason briefly and honestly, without over-explaining or apologising. “I took a year off to care for a family member; that’s resolved now.”\n- Show what you did to stay current: courses, certifications, open-source contributions, freelance work, projects on GitHub, LeetCode practice.\n- Pivot to why you are ready and excited for this role.',
     'Mention the gap on your resume and LinkedIn rather than hiding it with misleading dates — background verification checks employment dates and mismatches can cost you the offer.',
-    'Several Indian companies run “returnship” programmes, particularly for women returning after a break — worth searching for.'
+    'Some companies run “returnship” programmes for people returning after a break — worth searching for.'
   ],
   followups: ['What did you do to keep your skills updated?', 'Why do you want to return now?'],
   tags: ['behavioral', 'hr-round', 'career-gap'],
   related: ['q-beh-why-leave'],
+  checked: '2026-12',
+  confidence: 'medium',
   sources: [
     { t: 'Job interview — Wikipedia', u: 'https://en.wikipedia.org/wiki/Job_interview', k: 'wiki' },
-    { t: 'Résumé — Wikipedia', u: 'https://en.wikipedia.org/wiki/R%C3%A9sum%C3%A9', k: 'wiki' }
+    { t: 'Résumé — Wikipedia', u: 'https://en.wikipedia.org/wiki/R%C3%A9sum%C3%A9', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-beh-five-years',
@@ -268,6 +286,7 @@ window.SITE.questions.push({
   followups: ['Do you want to move into management?', 'What skills are you building now towards that goal?'],
   tags: ['behavioral', 'career-goals'],
   related: ['q-beh-why-leave', 'q-beh-why-this-company'],
+  checked: '2026-12',
   sources: [
     { t: 'Job interview — Wikipedia', u: 'https://en.wikipedia.org/wiki/Job_interview', k: 'wiki' }
   ]
@@ -285,8 +304,10 @@ window.SITE.questions.push({
   followups: ['What would make you choose the other offer over ours?', 'What is the most important factor in your decision?'],
   tags: ['behavioral', 'hr-round', 'negotiation', 'india'],
   related: ['q-beh-salary-expectations', 'q-beh-notice-period'],
+  checked: '2026-12',
+  confidence: 'medium',
   sources: [
-    { t: 'Negotiation — Wikipedia', u: 'https://en.wikipedia.org/wiki/Negotiation', k: 'wiki' }
+    { t: 'Negotiation — Wikipedia', u: 'https://en.wikipedia.org/wiki/Negotiation', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-beh-feedback',
@@ -301,9 +322,10 @@ window.SITE.questions.push({
   followups: ['Tell me about feedback you disagreed with.', 'How do you give feedback to a peer who is senior to you?'],
   tags: ['behavioral', 'feedback', 'growth'],
   related: ['q-beh-strengths-weaknesses', 'q-beh-star-method'],
+  checked: '2026-12',
   sources: [
     { t: 'Situation, task, action, result — Wikipedia', u: 'https://en.wikipedia.org/wiki/Situation,_task,_action,_result', k: 'wiki' },
-    { t: 'Feedback — Wikipedia', u: 'https://en.wikipedia.org/wiki/Feedback', k: 'wiki' }
+    { t: 'Feedback — Wikipedia', u: 'https://en.wikipedia.org/wiki/Feedback', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-beh-service-to-product',
@@ -318,8 +340,10 @@ window.SITE.questions.push({
   followups: ['Give an example where you took ownership beyond your assigned task.', 'How do you handle ambiguous requirements?'],
   tags: ['behavioral', 'career-switch', 'india'],
   related: ['q-beh-why-leave', 'q-beh-leadership'],
+  checked: '2026-12',
+  confidence: 'medium',
   sources: [
-    { t: 'Information technology in India — Wikipedia', u: 'https://en.wikipedia.org/wiki/Information_technology_in_India', k: 'wiki' }
+    { t: 'Information technology in India — Wikipedia', u: 'https://en.wikipedia.org/wiki/Information_technology_in_India', k: 'wiki', unverified: true }
   ]
 }, {
   id: 'q-beh-questions-for-interviewer',
@@ -336,6 +360,7 @@ window.SITE.questions.push({
   followups: ['What would make someone fail in this role?'],
   tags: ['behavioral', 'closing'],
   related: ['q-beh-why-this-company'],
+  checked: '2026-12',
   sources: [
     { t: 'Job interview — Wikipedia', u: 'https://en.wikipedia.org/wiki/Job_interview', k: 'wiki' }
   ]

@@ -1,6 +1,7 @@
 /* data/career/questions-cloud-devops.js — collection: questions (Docker, Kubernetes, CI/CD, deployments, cloud, observability) */
 window.SITE.questions.push({
   id: 'q-docker-vs-vm',
+  confidence: 'medium', checked: '2026-12',
   title: 'What is the difference between a Docker container and a virtual machine?',
   topic: 'devops',
   level: 'easy',
@@ -14,11 +15,12 @@ window.SITE.questions.push({
   tags: ['docker', 'containers', 'virtualisation'],
   related: ['q-docker-image-container', 'q-dockerfile-best-practices'],
   sources: [
-    { t: 'Docker documentation', u: 'https://docs.docker.com/', k: 'docs' },
-    { t: 'OS-level virtualization — Wikipedia', u: 'https://en.wikipedia.org/wiki/OS-level_virtualization', k: 'wiki' }
+    { t: 'Docker documentation', u: 'https://docs.docker.com/', unverified: true, k: 'docs' },
+    { t: 'OS-level virtualization — Wikipedia', u: 'https://en.wikipedia.org/wiki/OS-level_virtualization', unverified: true, k: 'wiki' }
   ]
 }, {
   id: 'q-docker-image-container',
+  confidence: 'medium', checked: '2026-12',
   title: 'Image vs container, layers, volumes and networking in Docker — explain the basics.',
   topic: 'devops',
   level: 'easy',
@@ -32,11 +34,12 @@ window.SITE.questions.push({
   tags: ['docker', 'containers'],
   related: ['q-docker-vs-vm', 'q-dockerfile-best-practices'],
   sources: [
-    { t: 'Docker documentation', u: 'https://docs.docker.com/', k: 'docs' },
-    { t: 'Docker (software) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Docker_(software)', k: 'wiki' }
+    { t: 'Docker documentation', u: 'https://docs.docker.com/', unverified: true, k: 'docs' },
+    { t: 'Docker (software) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Docker_(software)', unverified: true, k: 'wiki' }
   ]
 }, {
   id: 'q-dockerfile-best-practices',
+  checked: '2026-12',
   title: 'Your Docker image is 1.5 GB and builds slowly. How do you optimise the Dockerfile?',
   topic: 'devops',
   level: 'medium',
@@ -50,10 +53,11 @@ window.SITE.questions.push({
   related: ['q-docker-image-container', 'q-cicd-pipeline'],
   sources: [
     { t: 'Multi-stage builds — Docker documentation', u: 'https://docs.docker.com/build/building/multi-stage/', k: 'docs' },
-    { t: 'Docker documentation', u: 'https://docs.docker.com/', k: 'docs' }
+    { t: 'Docker documentation', u: 'https://docs.docker.com/', unverified: true, k: 'docs' }
   ]
 }, {
   id: 'q-k8s-architecture',
+  checked: '2026-12',
   title: 'Explain the Kubernetes architecture: control plane and worker node components.',
   topic: 'devops',
   level: 'medium',
@@ -71,6 +75,7 @@ window.SITE.questions.push({
   ]
 }, {
   id: 'q-k8s-pod-deployment-service',
+  confidence: 'medium', checked: '2026-12',
   title: 'What are Pods, ReplicaSets, Deployments, Services and Ingress in Kubernetes?',
   topic: 'devops',
   level: 'medium',
@@ -82,11 +87,12 @@ window.SITE.questions.push({
   tags: ['kubernetes'],
   related: ['q-k8s-architecture', 'q-k8s-statefulset', 'q-k8s-configmap-secret'],
   sources: [
-    { t: 'Pods — Kubernetes documentation', u: 'https://kubernetes.io/docs/concepts/workloads/pods/', k: 'docs' },
-    { t: 'Service — Kubernetes documentation', u: 'https://kubernetes.io/docs/concepts/services-networking/service/', k: 'docs' }
+    { t: 'Pods — Kubernetes documentation', u: 'https://kubernetes.io/docs/concepts/workloads/pods/', unverified: true, k: 'docs' },
+    { t: 'Service — Kubernetes documentation', u: 'https://kubernetes.io/docs/concepts/services-networking/service/', unverified: true, k: 'docs' }
   ]
 }, {
   id: 'q-k8s-configmap-secret',
+  checked: '2026-12',
   title: 'ConfigMap vs Secret in Kubernetes. Are Secrets actually secure?',
   topic: 'devops',
   level: 'medium',
@@ -99,11 +105,12 @@ window.SITE.questions.push({
   tags: ['kubernetes', 'security', 'configuration'],
   related: ['q-k8s-pod-deployment-service', 'q-sec-encryption-hashing-encoding'],
   sources: [
-    { t: 'ConfigMaps — Kubernetes documentation', u: 'https://kubernetes.io/docs/concepts/configuration/configmap/', k: 'docs' },
+    { t: 'ConfigMaps — Kubernetes documentation', u: 'https://kubernetes.io/docs/concepts/configuration/configmap/', unverified: true, k: 'docs' },
     { t: 'Secrets — Kubernetes documentation', u: 'https://kubernetes.io/docs/concepts/configuration/secret/', k: 'docs' }
   ]
 }, {
   id: 'q-k8s-probes',
+  confidence: 'medium', checked: '2026-12',
   title: 'Explain liveness, readiness and startup probes. A pod is in CrashLoopBackOff — how do you debug it?',
   topic: 'devops',
   level: 'medium',
@@ -116,11 +123,12 @@ window.SITE.questions.push({
   tags: ['kubernetes', 'debugging'],
   related: ['q-k8s-pod-deployment-service', 'q-k8s-hpa'],
   sources: [
-    { t: 'Configure Liveness, Readiness and Startup Probes — Kubernetes documentation', u: 'https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/', k: 'docs' },
-    { t: 'Pod Lifecycle — Kubernetes documentation', u: 'https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/', k: 'docs' }
+    { t: 'Configure Liveness, Readiness and Startup Probes — Kubernetes documentation', u: 'https://kubernetes.io/docs/tasks/configure-pod-container/configure-liveness-readiness-startup-probes/', unverified: true, k: 'docs' },
+    { t: 'Pod Lifecycle — Kubernetes documentation', u: 'https://kubernetes.io/docs/concepts/workloads/pods/pod-lifecycle/', unverified: true, k: 'docs' }
   ]
 }, {
   id: 'q-k8s-hpa',
+  confidence: 'medium', checked: '2026-12',
   title: 'How does autoscaling work in Kubernetes? Explain requests, limits and the Horizontal Pod Autoscaler.',
   topic: 'devops',
   level: 'medium',
@@ -134,11 +142,12 @@ window.SITE.questions.push({
   tags: ['kubernetes', 'autoscaling'],
   related: ['q-k8s-probes', 'q-sd-scaling-basics'],
   sources: [
-    { t: 'Horizontal Pod Autoscaling — Kubernetes documentation', u: 'https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/', k: 'docs' },
-    { t: 'Resource Management for Pods and Containers — Kubernetes documentation', u: 'https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/', k: 'docs' }
+    { t: 'Horizontal Pod Autoscaling — Kubernetes documentation', u: 'https://kubernetes.io/docs/tasks/run-application/horizontal-pod-autoscale/', unverified: true, k: 'docs' },
+    { t: 'Resource Management for Pods and Containers — Kubernetes documentation', u: 'https://kubernetes.io/docs/concepts/configuration/manage-resources-containers/', unverified: true, k: 'docs' }
   ]
 }, {
   id: 'q-k8s-statefulset',
+  confidence: 'medium', checked: '2026-12',
   title: 'Deployment vs StatefulSet vs DaemonSet — when would you use each?',
   topic: 'devops',
   level: 'medium',
@@ -151,11 +160,12 @@ window.SITE.questions.push({
   tags: ['kubernetes', 'storage'],
   related: ['q-k8s-pod-deployment-service'],
   sources: [
-    { t: 'StatefulSets — Kubernetes documentation', u: 'https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/', k: 'docs' },
-    { t: 'DaemonSet — Kubernetes documentation', u: 'https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/', k: 'docs' }
+    { t: 'StatefulSets — Kubernetes documentation', u: 'https://kubernetes.io/docs/concepts/workloads/controllers/statefulset/', unverified: true, k: 'docs' },
+    { t: 'DaemonSet — Kubernetes documentation', u: 'https://kubernetes.io/docs/concepts/workloads/controllers/daemonset/', unverified: true, k: 'docs' }
   ]
 }, {
   id: 'q-cicd-pipeline',
+  confidence: 'medium', checked: '2026-12',
   title: 'What is CI/CD? Describe a CI/CD pipeline you would build for a microservice.',
   topic: 'devops',
   level: 'medium',
@@ -168,11 +178,12 @@ window.SITE.questions.push({
   tags: ['ci-cd', 'devops'],
   related: ['q-blue-green-canary', 'q-dockerfile-best-practices', 'q-test-pyramid'],
   sources: [
-    { t: 'CI/CD — Wikipedia', u: 'https://en.wikipedia.org/wiki/CI/CD', k: 'wiki' },
-    { t: 'Continuous Integration — Martin Fowler', u: 'https://martinfowler.com/articles/continuousIntegration.html', k: 'blog' }
+    { t: 'CI/CD — Wikipedia', u: 'https://en.wikipedia.org/wiki/CI/CD', unverified: true, k: 'wiki' },
+    { t: 'Continuous Integration — Martin Fowler', u: 'https://martinfowler.com/articles/continuousIntegration.html', unverified: true, k: 'blog' }
   ]
 }, {
   id: 'q-blue-green-canary',
+  checked: '2026-12',
   title: 'Explain rolling, blue-green and canary deployments, and feature flags.',
   topic: 'devops',
   level: 'medium',
@@ -189,6 +200,7 @@ window.SITE.questions.push({
   ]
 }, {
   id: 'q-iac-terraform',
+  checked: '2026-12',
   title: 'What is Infrastructure as Code? How does Terraform work and what is its state file?',
   topic: 'devops',
   level: 'medium',
@@ -202,11 +214,13 @@ window.SITE.questions.push({
   tags: ['iac', 'terraform', 'devops'],
   related: ['q-cicd-pipeline', 'q-cloud-service-models'],
   sources: [
-    { t: 'Terraform documentation — HashiCorp', u: 'https://developer.hashicorp.com/terraform/docs', k: 'docs' },
-    { t: 'Infrastructure as code — Wikipedia', u: 'https://en.wikipedia.org/wiki/Infrastructure_as_code', k: 'wiki' }
+    { t: 'Terraform documentation — HashiCorp', u: 'https://developer.hashicorp.com/terraform/docs', unverified: true, k: 'docs' },
+    { t: 'State — Terraform documentation', u: 'https://developer.hashicorp.com/terraform/language/state/purpose', k: 'docs' },
+    { t: 'Infrastructure as code — Wikipedia', u: 'https://en.wikipedia.org/wiki/Infrastructure_as_code', unverified: true, k: 'wiki' }
   ]
 }, {
   id: 'q-cloud-service-models',
+  checked: '2026-12',
   title: 'Explain IaaS, PaaS, SaaS and serverless with examples.',
   topic: 'cloud',
   level: 'easy',
@@ -221,10 +235,11 @@ window.SITE.questions.push({
   related: ['q-cloud-regions-ha', 'q-iac-terraform'],
   sources: [
     { t: 'NIST SP 800-145: The NIST Definition of Cloud Computing', u: 'https://csrc.nist.gov/pubs/sp/800/145/final', k: 'gov' },
-    { t: 'Serverless computing — Wikipedia', u: 'https://en.wikipedia.org/wiki/Serverless_computing', k: 'wiki' }
+    { t: 'Serverless computing — Wikipedia', u: 'https://en.wikipedia.org/wiki/Serverless_computing', unverified: true, k: 'wiki' }
   ]
 }, {
   id: 'q-cloud-regions-ha',
+  confidence: 'medium', checked: '2026-12',
   title: 'How do you design a highly available application on AWS (regions, availability zones, RTO/RPO)?',
   topic: 'cloud',
   level: 'medium',
@@ -232,33 +247,37 @@ window.SITE.questions.push({
     'A **region** is a geographic area (e.g. Mumbai `ap-south-1`, Hyderabad `ap-south-2`); each region has several **Availability Zones (AZs)** — separate data centres with independent power and networking, connected by low-latency links.',
     '**Within one region (the usual baseline):**\n- Spread app instances across at least 2–3 AZs behind a load balancer, in an Auto Scaling group or Kubernetes cluster spanning AZs.\n- Use a Multi-AZ database (synchronous standby with automatic failover) plus read replicas.\n- Keep app servers stateless; store files in S3 (already replicated across AZs).\n- Health checks, auto-healing, and no single points of failure (NAT gateways per AZ, etc.).',
     '**Disaster recovery across regions** is chosen by **RTO** (Recovery Time Objective — how long you can be down) and **RPO** (Recovery Point Objective — how much data you can lose): backup-and-restore (cheapest, hours) → pilot light → warm standby → multi-site active-active (most expensive, near-zero downtime).',
-    '- For Indian regulated data (e.g. payments), keep DR within Indian regions to meet data-localisation requirements.\n- Test failover regularly — an untested DR plan is only a hope.\n- Availability maths: two independent 99.9% components in series give about 99.8%; redundancy in parallel raises it.'
+    '- For regulated Indian data (e.g. payments), check the regulator’s data-localisation rules (such as RBI’s) before choosing DR regions; keeping DR within Indian regions is the usual safe choice.\n- Test failover regularly — an untested DR plan is only a hope.\n- Availability maths: two independent 99.9% components in series give about 99.8%; redundancy in parallel raises it.'
   ],
   followups: ['What are RTO and RPO for your current project?', 'Active-active vs active-passive?', 'How do you test disaster recovery?'],
   tags: ['cloud', 'aws', 'high-availability'],
   related: ['q-cloud-service-models', 'q-sre-sli-slo', 'q-db-sharding-replication'],
   sources: [
-    { t: 'AWS Global Infrastructure', u: 'https://aws.amazon.com/about-aws/global-infrastructure/', k: 'official' },
-    { t: 'AWS Well-Architected Framework', u: 'https://aws.amazon.com/architecture/well-architected/', k: 'official' }
+    { t: 'AWS Global Infrastructure', u: 'https://aws.amazon.com/about-aws/global-infrastructure/', unverified: true, k: 'official' },
+    { t: 'Disaster recovery options in the cloud — AWS whitepaper', u: 'https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-options-in-the-cloud.html', k: 'official' },
+    { t: 'AWS Well-Architected Framework', u: 'https://aws.amazon.com/architecture/well-architected/', unverified: true, k: 'official' }
   ]
 }, {
   id: 'q-cloud-iam-least-privilege',
+  confidence: 'medium', checked: '2026-12',
   title: 'How do you manage access and secrets securely in the cloud (IAM, roles, least privilege)?',
   topic: 'cloud',
   level: 'medium',
   answer: [
     '**IAM (Identity and Access Management)** decides who (users, groups, roles, services) can do what on which resources.',
-    '- **Least privilege:** grant only the actions and resources needed — `s3:GetObject` on one bucket, not `s3:*` on everything. Start narrow and widen if required.\n- **Roles, not long-lived keys:** EC2 instance roles, ECS task roles, Kubernetes service accounts mapped to cloud roles (IRSA on EKS, Workload Identity on GKE). Credentials are temporary and rotated automatically.\n- **Never commit access keys** to Git — leaked keys are found by bots within minutes and used for crypto-mining. Use secret scanning in CI.\n- **Secrets** go in a secret manager (AWS Secrets Manager, Parameter Store, Vault) with rotation; apps fetch them at runtime.\n- MFA for humans, SSO for the organisation, no daily use of the root account.\n- **Audit:** CloudTrail logs of API calls, alerts on unusual activity, regular access reviews.\n- Separate accounts/projects for prod and non-prod to contain mistakes.'
+    '- **Least privilege:** grant only the actions and resources needed — `s3:GetObject` on one bucket, not `s3:*` on everything. Start narrow and widen if required.\n- **Roles, not long-lived keys:** EC2 instance roles, ECS task roles, Kubernetes service accounts mapped to cloud roles (IRSA on EKS, Workload Identity on GKE). Credentials are temporary and rotated automatically.\n- **Never commit access keys** to Git — leaked keys are often found by automated scanners quickly and abused (for example for crypto-mining). Use secret scanning in CI.\n- **Secrets** go in a secret manager (AWS Secrets Manager, Parameter Store, Vault) with rotation; apps fetch them at runtime.\n- MFA for humans, SSO for the organisation, no daily use of the root account.\n- **Audit:** CloudTrail logs of API calls, alerts on unusual activity, regular access reviews.\n- Separate accounts/projects for prod and non-prod to contain mistakes.'
   ],
   followups: ['A developer accidentally pushed AWS keys to a public repo — what do you do?', 'IAM user vs role?', 'How does a pod get cloud permissions without static keys?'],
   tags: ['cloud', 'security', 'iam'],
   related: ['q-k8s-configmap-secret', 'q-sec-owasp-top10'],
   sources: [
-    { t: 'AWS Identity and Access Management documentation', u: 'https://docs.aws.amazon.com/iam/', k: 'docs' },
-    { t: 'Principle of least privilege — Wikipedia', u: 'https://en.wikipedia.org/wiki/Principle_of_least_privilege', k: 'wiki' }
+    { t: 'AWS Identity and Access Management documentation', u: 'https://docs.aws.amazon.com/iam/', unverified: true, k: 'docs' },
+    { t: 'Security best practices in IAM — AWS', u: 'https://docs.aws.amazon.com/IAM/latest/UserGuide/IAMBestPractices.html', k: 'docs' },
+    { t: 'Principle of least privilege — Wikipedia', u: 'https://en.wikipedia.org/wiki/Principle_of_least_privilege', unverified: true, k: 'wiki' }
   ]
 }, {
   id: 'q-observability',
+  checked: '2026-12',
   title: 'What is observability? Explain logs, metrics and traces, and how you would monitor a service.',
   topic: 'devops',
   level: 'medium',
@@ -273,10 +292,12 @@ window.SITE.questions.push({
   related: ['q-sre-sli-slo', 'q-linux-debug-high-cpu'],
   sources: [
     { t: 'OpenTelemetry documentation', u: 'https://opentelemetry.io/docs/', k: 'docs' },
-    { t: 'Prometheus overview', u: 'https://prometheus.io/docs/introduction/overview/', k: 'docs' }
+    { t: 'Monitoring Distributed Systems — Google SRE Book', u: 'https://sre.google/sre-book/monitoring-distributed-systems/', k: 'book' },
+    { t: 'Prometheus overview', u: 'https://prometheus.io/docs/introduction/overview/', unverified: true, k: 'docs' }
   ]
 }, {
   id: 'q-sre-sli-slo',
+  checked: '2026-12',
   title: 'What are SLI, SLO, SLA and error budgets?',
   topic: 'devops',
   level: 'medium',
@@ -291,10 +312,11 @@ window.SITE.questions.push({
   related: ['q-observability', 'q-blue-green-canary'],
   sources: [
     { t: 'Service Level Objectives — Google SRE Book', u: 'https://sre.google/sre-book/service-level-objectives/', k: 'book' },
-    { t: 'Service-level objective — Wikipedia', u: 'https://en.wikipedia.org/wiki/Service-level_objective', k: 'wiki' }
+    { t: 'Service-level objective — Wikipedia', u: 'https://en.wikipedia.org/wiki/Service-level_objective', unverified: true, k: 'wiki' }
   ]
 }, {
   id: 'q-git-merge-rebase',
+  checked: '2026-12',
   title: 'git merge vs git rebase — and how do you undo a bad commit that is already pushed?',
   topic: 'devops',
   level: 'easy',
@@ -309,10 +331,11 @@ window.SITE.questions.push({
   related: ['q-cicd-pipeline', 'q-binary-search-basics'],
   sources: [
     { t: 'git-rebase documentation', u: 'https://git-scm.com/docs/git-rebase', k: 'docs' },
-    { t: 'git-revert documentation', u: 'https://git-scm.com/docs/git-revert', k: 'docs' }
+    { t: 'git-revert documentation', u: 'https://git-scm.com/docs/git-revert', unverified: true, k: 'docs' }
   ]
 }, {
   id: 'q-linux-debug-high-cpu',
+  confidence: 'medium', checked: '2026-12',
   title: 'A production Linux server shows high CPU or the disk is full. Which commands do you use to investigate?',
   topic: 'devops',
   level: 'medium',
@@ -326,7 +349,7 @@ window.SITE.questions.push({
   tags: ['linux', 'debugging', 'sre'],
   related: ['q-observability', 'q-java-memory-leak', 'q-os-fork-zombie'],
   sources: [
-    { t: 'Linux man pages online — man7.org', u: 'https://man7.org/linux/man-pages/', k: 'docs' },
-    { t: 'ss(8) — Linux manual page', u: 'https://man7.org/linux/man-pages/man8/ss.8.html', k: 'docs' }
+    { t: 'Linux man pages online — man7.org', u: 'https://man7.org/linux/man-pages/', unverified: true, k: 'docs' },
+    { t: 'ss(8) — Linux manual page', u: 'https://man7.org/linux/man-pages/man8/ss.8.html', unverified: true, k: 'docs' }
   ]
 });

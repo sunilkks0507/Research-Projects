@@ -372,41 +372,44 @@ window.SITE.places.push({
   confidence: 'medium', checked: '2026-12'
 }, {
   id: 'uttari-betta',
-  title: 'Uttari Betta',
+  title: 'Uttari Betta (another name for Huthridurga)',
   type: 'trek',
-  district: 'Bengaluru South (Ramanagara)',
+  district: 'Tumakuru (Kunigal taluk)',
   state: 'Karnataka',
-  lat: 12.6940, lng: 77.3970,
-  distanceKm: 60, driveTime: '1h 45m',
-  difficulty: 'easy',
+  lat: 12.9640, lng: 77.0450,
+  distanceKm: 75, driveTime: '2h',
+  difficulty: 'moderate',
   bestMonths: [9, 10, 11, 12, 1, 2],
-  fees: 'Free (no formal fee known as of 2024)',
-  timings: 'Daylight only; best at sunrise',
+  fees: 'No formal fee known (check locally)',
+  timings: 'Daylight only; popular at sunrise',
   howToReach: [
-    'Drive out on Kanakapura Road (NH 948) past Harohalli and take village roads west towards the hill; use a map pin, as the turn-offs are poorly signposted.',
-    'KSRTC buses to Kanakapura stop at Harohalli; there is no regular transport to the base.'
+    'Uttari Betta is the same hill as Huthridurga, about 15 km south-east of Kunigal. Drive via Magadi Road and Magadi towards Kunigal, or via Tumakuru Road (NH 48) and Kunigal; use a map pin for the base village.',
+    'KSRTC buses run Bengaluru–Magadi–Kunigal; local transport to the base village is limited.'
   ],
   safety: [
-    'Rock slabs near the top are slippery when wet.',
-    'Little shade and no water — carry your own.',
-    'Isolated area: go in a group and leave before dark.',
-    'The countryside is part of an elephant movement zone; avoid dawn/dusk forest edges.'
+    'Rock steps and slabs near the top are steep and slippery when wet.',
+    'Little shade and no water on the hill — carry at least 2 litres.',
+    'Go in a group, start early and leave before dark.'
   ],
   highlights: [
-    'Short, rocky climb with a hilltop temple',
-    'Sunrise views over Kanakapura and Ramanagara hills',
-    'Much quieter than the popular Nandi or Skandagiri routes'
+    'Fortified hill with ruined walls and gateways (see the Huthridurga entry)',
+    'Shankareshwara temple on the summit',
+    'Popular sunrise trek from Bengaluru'
   ],
-  summary: 'A short, rocky hill climb between Kanakapura and Ramanagara with a small hilltop temple and big sunrise views.',
+  summary: 'Uttari Betta is the local name trekkers use for Huthridurga, the fortified hill near Kunigal with a Shiva temple on top — a popular sunrise trek.',
   body: [
-    'Uttari Betta is one of many granite hills scattered across the Ramanagara–Kanakapura plateau. A small temple sits on top, and the walk up is a mix of footpath and bare rock that most reasonably fit people can do in under an hour each way.',
-    'It is best as a sunrise outing — leave Bengaluru by 5 am. Facilities are non-existent, so carry water and breakfast, and take your litter home.'
+    'Trek operators and travel sites often list “Uttari Betta” separately, but it is the same fortified hill as Huthridurga in Kunigal taluk, Tumakuru district, rising to roughly 1,140 m. Old fort walls, gateways and rock-cut steps lead to the Shankareshwara temple on the summit.',
+    'It is best as a sunrise outing — leave Bengaluru very early. Facilities are minimal, so carry water and breakfast, and take your litter home. See the Huthridurga entry for history and route details.'
   ],
-  tags: ['trek', 'sunrise', 'offbeat', 'short-hike'],
+  tags: ['trek', 'sunrise', 'fort', 'kunigal'],
+  related: ['huthridurga'],
   sources: [
-    { t: 'Ramanagara district (official)', u: 'https://ramanagara.nic.in/', k: 'gov' },
-    { t: 'Karnataka Tourism (official)', u: 'https://www.karnatakatourism.org/', k: 'official' }
-  ]
+    { t: 'Ramanagara district (official)', u: 'https://ramanagara.nic.in/', k: 'gov', unverified: true },
+    { t: 'Karnataka Tourism (official)', u: 'https://www.karnatakatourism.org/', k: 'official', unverified: true },
+    { t: 'Hutridurga — Wikipedia', u: 'https://en.wikipedia.org/wiki/Hutridurga', k: 'wiki' },
+    { t: 'Hutridurga Trek – Uttari Betta Trekking — I\'m Voyager', u: 'https://imvoyager.com/hutridurga-trek-uttari-betta-trekking/', k: 'blog' }
+  ],
+  confidence: 'medium', checked: '2026-12'
 }, {
   id: 'big-banyan-tree',
   title: 'Big Banyan Tree (Dodda Alada Mara)',
@@ -417,7 +420,7 @@ window.SITE.places.push({
   distanceKm: 28, driveTime: '1h',
   difficulty: 'none',
   bestMonths: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12],
-  fees: 'Free; small parking charge may apply',
+  fees: 'Free entry; a small parking charge may apply',
   timings: 'Daylight hours',
   howToReach: [
     'Drive out on Mysuru Road to Kengeri, then turn right towards Kumbalgodu–Ramohalli; the tree is at Kethohalli, signposted from Ramohalli. Total about 28 km from MG Road.',
@@ -435,15 +438,17 @@ window.SITE.places.push({
   ],
   summary: 'A centuries-old banyan tree at Kethohalli whose aerial roots have turned into a small forest covering about three acres.',
   body: [
-    'Dodda Alada Mara (“big banyan tree”) is commonly said to be around 400 years old. Its original main trunk died of disease decades ago, so what you see today is a ring of separate-looking trunks — all aerial roots of the same tree — spreading over about three acres.',
-    'The horticulture department maintains the site with a fence and a few paths. It takes only half an hour to walk round, so most people pair it with the drive to Manchanabele dam or Savandurga.'
+    'Dodda Alada Mara (“big banyan tree”) is commonly said to be around 400 years old. Its original main root succumbed to disease in the 2000s, so what you see today is a ring of separate-looking trunks — all aerial roots of the same tree — spreading over about three acres.',
+    'It is recognised as a heritage tree. It takes only half an hour to walk round, so most people pair it with the drive to Manchanabele dam or Savandurga.'
   ],
   tags: ['tree', 'family', 'half-day', 'easy'],
   related: ['savandurga', 'manchanabele-dam'],
   sources: [
     { t: 'Dodda Alada Mara — Wikipedia', u: 'https://en.wikipedia.org/wiki/Dodda_Alada_Mara', k: 'wiki' },
-    { t: 'Karnataka Tourism (official)', u: 'https://www.karnatakatourism.org/', k: 'official' }
-  ]
+    { t: 'Karnataka Tourism (official)', u: 'https://www.karnatakatourism.org/', k: 'official', unverified: true },
+    { t: 'Dodda Aalada Mara, a 400-year-old banyan tree near Bengaluru — GKToday', u: 'https://www.gktoday.in/dodda-aalada-mara-a-400-year-old-banyan-tree-near-bengaluru/', k: 'news' }
+  ],
+  checked: '2026-12'
 }, {
   id: 'kabbaladurga',
   title: 'Kabbaladurga',
@@ -451,13 +456,13 @@ window.SITE.places.push({
   district: 'Bengaluru South (Ramanagara), Kanakapura taluk',
   state: 'Karnataka',
   lat: 12.5010, lng: 77.4110,
-  distanceKm: 90, driveTime: '2h 15m',
-  difficulty: 'hard',
+  distanceKm: 80, driveTime: '2h',
+  difficulty: 'moderate',
   bestMonths: [10, 11, 12, 1, 2],
   fees: 'Free (no formal fee known as of 2024)',
   timings: 'Daylight only',
   howToReach: [
-    'Drive via Kanakapura Road (NH 948) to Kanakapura, then south on the Sathanur road to Kabbal village; the climb starts from the Kabbalamma temple at the base.',
+    'Drive via Kanakapura Road (NH 948) to Kanakapura, then about 20 km south on the Sathanur road to Kabbal village, where the climb starts.',
     'KSRTC buses run from Kanakapura to Sathanur and pass near Kabbal.'
   ],
   safety: [
@@ -467,20 +472,23 @@ window.SITE.places.push({
     'Go in a group; the area is remote.'
   ],
   highlights: [
-    'Kabbalamma temple at the base and a shrine on the summit',
+    'Kabbalamma shrine on the summit, with small Bheemalingeshwara and Kabbalamma temples within the fort',
     'Old fort walls and steps carved into a steep monolith',
     'Sweeping views over the Kanakapura countryside'
   ],
   summary: 'A steep, exposed monolith near Kanakapura with old fortifications, rock-cut steps and a temple to the goddess Kabbalamma.',
   body: [
-    'Kabbaladurga (“Kabbal fort”) is a sheer granite dome with remains of fortifications, and local lore says it was used as a prison in the time of Hyder Ali and Tipu Sultan. The Kabbalamma temple at the base is an important local shrine with a fair that draws large crowds.',
-    'The climb is short — around an hour — but genuinely steep, using footholds and steps cut into the rock. It is one of the harder day climbs near Bengaluru for its steepness; turn back if you are not comfortable on the slabs.'
+    'Kabbaladurga (“Kabbal fort”) is a sheer granite dome with remains of fortifications, named after the goddess Kabbalamma. It was used as a prison under the Mysore rulers — Hyder Ali is said to have held Murari Rao Ghorpade of Gooty here — and under Tipu Sultan it was briefly renamed Jafferabad.',
+    'The round trip is about 5 km and takes 2–3 hours, with genuinely steep sections using footholds and steps cut into the rock. Guides rate it easy to moderate, but the exposure near the top makes it feel harder; turn back if you are not comfortable on the slabs.'
   ],
   tags: ['trek', 'fort', 'monolith', 'temple', 'steep'],
   sources: [
-    { t: 'Kabbaladurga — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kabbaladurga', k: 'wiki' },
-    { t: 'Ramanagara district (official)', u: 'https://ramanagara.nic.in/', k: 'gov' }
-  ]
+    { t: 'Kabbaladurga — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kabbaladurga', k: 'wiki', unverified: true },
+    { t: 'Ramanagara district (official)', u: 'https://ramanagara.nic.in/', k: 'gov', unverified: true },
+    { t: 'Kabbaldurga — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kabbaldurga', k: 'wiki' },
+    { t: 'A Complete Guide to the Kabbaladurga Trek — Indiahikes', u: 'https://indiahikes.com/documented-trek/kabbaladurga-trek', k: 'guide' }
+  ],
+  confidence: 'medium', checked: '2026-12'
 }, {
   id: 'huthridurga',
   title: 'Huthridurga',
@@ -491,7 +499,7 @@ window.SITE.places.push({
   distanceKm: 75, driveTime: '2h',
   difficulty: 'moderate',
   bestMonths: [9, 10, 11, 12, 1, 2],
-  fees: 'Free (no formal fee known as of 2024)',
+  fees: 'No fee or prior permission reported (check locally)',
   timings: 'Daylight only',
   howToReach: [
     'Drive via Magadi Road to Magadi, continue towards Kunigal and turn off at Santhemaranahalli for the base village; or go via Tumakuru Road (NH 48) and Kunigal.',
@@ -503,20 +511,23 @@ window.SITE.places.push({
     'Monsoon fog can hide the path near the top — stay together.'
   ],
   highlights: [
-    'Concentric fort walls and gateways climbing the hill',
-    'Shankareshwara temple near the summit',
+    'Ruins of a fort said to have had seven tiers of walls and gateways',
+    'Shankareshwara (Shiva) temple and a spring on the summit',
     'Views over Kunigal’s lakes and farmland'
   ],
-  summary: 'A fortified hill near Kunigal, one of the hill forts linked with Kempegowda, with gateways and walls all the way to the top.',
+  summary: 'A fortified hill near Kunigal (also called Uttari Betta), one of the hill forts linked with Kempegowda, with gateways and walls all the way to the top.',
   body: [
-    'Huthridurga is one of the hill forts associated with the Yelahanka chieftains of the Kempegowda line, who held several such strongholds around Magadi. Later it passed to Hyder Ali and Tipu Sultan. Layers of walls and gateways still ring the hill, and the Shankareshwara temple stands near the top.',
+    'Huthridurga, also known as Uttari Betta, lies about 15 km south-east of Kunigal. The fort is credited to Kempegowda in the 16th century (an inscription of 1534 names Chennamma Nayaka as its builder under his orders); it later became a military base of Tipu Sultan and fell to the British in 1791. Layers of walls and gateways still ring the hill, and the Shankareshwara temple stands on the summit.',
     'The climb takes 1.5–2 hours up through gateways, steps and rock. It sees far fewer visitors than Savandurga, making it a good choice for a quiet weekend morning.'
   ],
   tags: ['fort', 'trek', 'kempegowda', 'offbeat'],
   sources: [
-    { t: 'Huthridurga — Wikipedia', u: 'https://en.wikipedia.org/wiki/Huthridurga', k: 'wiki' },
-    { t: 'Karnataka Tourism (official)', u: 'https://www.karnatakatourism.org/', k: 'official' }
-  ]
+    { t: 'Huthridurga — Wikipedia', u: 'https://en.wikipedia.org/wiki/Huthridurga', k: 'wiki', unverified: true },
+    { t: 'Karnataka Tourism (official)', u: 'https://www.karnatakatourism.org/', k: 'official', unverified: true },
+    { t: 'Hutridurga — Wikipedia', u: 'https://en.wikipedia.org/wiki/Hutridurga', k: 'wiki' },
+    { t: 'Historic Hutridurga — Deccan Herald', u: 'https://deccanherald.com/features/historic-hutridurga-1003626.html', k: 'news' }
+  ],
+  checked: '2026-12'
 }, {
   id: 'chunchi-falls',
   title: 'Chunchi Falls',

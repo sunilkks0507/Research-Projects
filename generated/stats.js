@@ -3,9 +3,9 @@ window.SITE_STATS = {
  "markets": {
   "entries": 403,
   "scored": 255,
-  "checked": 54,
-  "medium": 51,
-  "pending": 150,
+  "checked": 60,
+  "medium": 69,
+  "pending": 126,
   "logs": 5,
   "byCollection": {
    "cases": {
@@ -59,21 +59,21 @@ window.SITE_STATS = {
    "timeline": {
     "label": "Timeline",
     "entries": 70,
-    "checked": 38,
-    "medium": 7,
-    "pending": 25,
+    "checked": 44,
+    "medium": 25,
+    "pending": 1,
     "scored": true
    }
   },
-  "pct": 41.2
+  "pct": 50.6
  },
  "explore": {
   "entries": 112,
   "scored": 112,
-  "checked": 19,
-  "medium": 38,
-  "pending": 55,
-  "logs": 2,
+  "checked": 21,
+  "medium": 40,
+  "pending": 51,
+  "logs": 3,
   "byCollection": {
    "guides": {
     "label": "Guides",
@@ -86,13 +86,13 @@ window.SITE_STATS = {
    "places": {
     "label": "Places",
     "entries": 104,
-    "checked": 19,
-    "medium": 38,
-    "pending": 47,
+    "checked": 21,
+    "medium": 40,
+    "pending": 43,
     "scored": true
    }
   },
-  "pct": 50.9
+  "pct": 54.5
  },
  "research": {
   "entries": 160,
@@ -127,7 +127,7 @@ window.SITE_STATS = {
   "checked": 26,
   "medium": 24,
   "pending": 203,
-  "logs": 0,
+  "logs": 2,
   "byCollection": {
    "concepts": {
     "label": "Concepts",

@@ -406,7 +406,7 @@ window.SITE.people.push(
     born: '1924', died: '2020',
     summary: 'Faqir Chand Kohli led Tata Consultancy Services from its early years, built it into India’s first large software-services company, and is widely called the father of the Indian IT industry.',
     body: [
-      'Born in Peshawar in 1924, Kohli trained as an electrical engineer and worked in the Tata group’s power business before joining the newly formed TCS in 1969 at the request of J. R. D. Tata.',
+      'Born in Peshawar in 1924, Kohli worked as an engineer in the Tata group before joining the newly formed TCS in 1969 at the request of J. R. D. Tata.',
       'He pushed TCS to win overseas software contracts at a time when importing computers into India was difficult, and championed industry–academia links and computer-based adult literacy. He received the Padma Bhushan in 2002. TCS is today one of India’s most valuable companies.'
     ],
     tags: ['india', 'it-services', 'business'],

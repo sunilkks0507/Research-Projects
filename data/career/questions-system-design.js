@@ -15,7 +15,9 @@ window.SITE.questions.push({
   sources: [
     { t: 'Back-of-the-envelope calculation — Wikipedia', u: 'https://en.wikipedia.org/wiki/Back-of-the-envelope_calculation', k: 'wiki', unverified: true },
     { t: 'Scalability — Wikipedia', u: 'https://en.wikipedia.org/wiki/Scalability', k: 'wiki', unverified: true }
-  ]
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 }, {
   id: 'q-sd-scaling-basics',
   title: 'Your app’s traffic grows 100×. How do you scale it? Vertical vs horizontal scaling and stateless services.',
@@ -32,7 +34,9 @@ window.SITE.questions.push({
   sources: [
     { t: 'Scalability — Wikipedia', u: 'https://en.wikipedia.org/wiki/Scalability', k: 'wiki', unverified: true },
     { t: 'The Twelve-Factor App', u: 'https://12factor.net/', k: 'reference', unverified: true }
-  ]
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 }, {
   id: 'q-sd-url-shortener',
   title: 'Design a URL shortener like bit.ly or TinyURL.',
@@ -51,7 +55,9 @@ window.SITE.questions.push({
   sources: [
     { t: 'URL shortening — Wikipedia', u: 'https://en.wikipedia.org/wiki/URL_shortening', k: 'wiki', unverified: true },
     { t: 'Base62 — Wikipedia', u: 'https://en.wikipedia.org/wiki/Base62', k: 'wiki', unverified: true }
-  ]
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 }, {
   id: 'q-sd-rate-limiter',
   title: 'Design a rate limiter for an API (e.g. 100 requests per minute per user).',
@@ -68,8 +74,10 @@ window.SITE.questions.push({
   related: ['q-sd-distributed-cache', 'q-net-http-methods-status'],
   sources: [
     { t: 'Token bucket — Wikipedia', u: 'https://en.wikipedia.org/wiki/Token_bucket', k: 'wiki', unverified: true },
-    { t: 'Rate limiting — Wikipedia', u: 'https://en.wikipedia.org/wiki/Rate_limiting', k: 'wiki', unverified: true }
-  ]
+    { t: 'Rate limiting — Wikipedia', u: 'https://en.wikipedia.org/wiki/Rate_limiting', k: 'wiki', unverified: true },
+    { t: 'RFC 6585: Additional HTTP Status Codes (429)', u: 'https://rfc-editor.org/rfc/rfc6585', k: 'reference' }
+  ],
+  checked: '2026-12'
 }, {
   id: 'q-sd-chat-app',
   title: 'Design a chat application like WhatsApp (one-to-one and group messages, delivery receipts, online status).',
@@ -88,8 +96,11 @@ window.SITE.questions.push({
   related: ['q-net-websockets-polling', 'q-sd-notification-system', 'q-sd-message-queues'],
   sources: [
     { t: 'RFC 6455: The WebSocket Protocol', u: 'https://www.rfc-editor.org/rfc/rfc6455', k: 'reference', unverified: true },
-    { t: 'WhatsApp — Wikipedia', u: 'https://en.wikipedia.org/wiki/WhatsApp', k: 'wiki', unverified: true }
-  ]
+    { t: 'WhatsApp — Wikipedia', u: 'https://en.wikipedia.org/wiki/WhatsApp', k: 'wiki', unverified: true },
+    { t: 'WhatsApp Security Whitepaper', u: 'https://www.Whatsapp.Com/security/WhatsApp-Security-Whitepaper.pdf', k: 'reference' }
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 }, {
   id: 'q-sd-news-feed',
   title: 'Design a news feed like Instagram or LinkedIn.',
@@ -109,7 +120,9 @@ window.SITE.questions.push({
   sources: [
     { t: 'Cache (computing) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cache_(computing)', k: 'wiki', unverified: true },
     { t: 'Redis documentation', u: 'https://redis.io/docs/latest/', k: 'docs' }
-  ]
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 }, {
   id: 'q-sd-payment-system',
   title: 'Design a payment system or UPI-style money transfer. How do you avoid charging a customer twice?',
@@ -125,8 +138,10 @@ window.SITE.questions.push({
   related: ['q-db-acid', 'q-net-http-methods-status', 'q-sd-message-queues'],
   sources: [
     { t: 'Unified Payments Interface — Wikipedia', u: 'https://en.wikipedia.org/wiki/Unified_Payments_Interface', k: 'wiki', unverified: true },
-    { t: 'Idempotence — Wikipedia', u: 'https://en.wikipedia.org/wiki/Idempotence', k: 'wiki', unverified: true }
-  ]
+    { t: 'Idempotence — Wikipedia', u: 'https://en.wikipedia.org/wiki/Idempotence', k: 'wiki', unverified: true },
+    { t: 'RBI — Storage of Payment System Data', u: 'https://website.rbi.org.in/web/rbi/-/notifications/storage-of-payment-system-data-11244', k: 'official' }
+  ],
+  checked: '2026-12'
 }, {
   id: 'q-sd-ticket-booking',
   title: 'Design a ticket booking system like BookMyShow or IRCTC Tatkal, where thousands want the same seats at once.',
@@ -145,7 +160,9 @@ window.SITE.questions.push({
   sources: [
     { t: 'Indian Railway Catering and Tourism Corporation — Wikipedia', u: 'https://en.wikipedia.org/wiki/Indian_Railway_Catering_and_Tourism_Corporation', k: 'wiki', unverified: true },
     { t: 'Optimistic concurrency control — Wikipedia', u: 'https://en.wikipedia.org/wiki/Optimistic_concurrency_control', k: 'wiki', unverified: true }
-  ]
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 }, {
   id: 'q-sd-ride-hailing',
   title: 'Design a ride-hailing service like Ola or Uber (or the rider-matching part of a food-delivery app).',
@@ -163,8 +180,11 @@ window.SITE.questions.push({
   related: ['q-sd-chat-app', 'q-sd-message-queues'],
   sources: [
     { t: 'Geohash — Wikipedia', u: 'https://en.wikipedia.org/wiki/Geohash', k: 'wiki', unverified: true },
-    { t: 'Quadtree — Wikipedia', u: 'https://en.wikipedia.org/wiki/Quadtree', k: 'wiki', unverified: true }
-  ]
+    { t: 'Quadtree — Wikipedia', u: 'https://en.wikipedia.org/wiki/Quadtree', k: 'wiki', unverified: true },
+    { t: 'Uber Engineering — H3 hexagonal hierarchical spatial index', u: 'https://www.uber.com/en-US/blog/h3/', k: 'blog' },
+    { t: 'Redis GEOSEARCH', u: 'https://redis.io/docs/latest/commands/geosearch/', k: 'docs' }
+  ],
+  checked: '2026-12'
 }, {
   id: 'q-sd-notification-system',
   title: 'Design a notification system that sends SMS, email and push notifications (e.g. order updates and OTPs).',
@@ -181,7 +201,9 @@ window.SITE.questions.push({
   sources: [
     { t: 'Message queue — Wikipedia', u: 'https://en.wikipedia.org/wiki/Message_queue', k: 'wiki', unverified: true },
     { t: 'Firebase Cloud Messaging documentation', u: 'https://firebase.google.com/docs/cloud-messaging', k: 'docs', unverified: true }
-  ]
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 }, {
   id: 'q-sd-video-streaming',
   title: 'Design a video streaming platform like YouTube or Hotstar that can handle an IPL final.',
@@ -197,8 +219,10 @@ window.SITE.questions.push({
   related: ['q-sd-caching-strategies', 'q-sd-message-queues'],
   sources: [
     { t: 'Adaptive bitrate streaming — Wikipedia', u: 'https://en.wikipedia.org/wiki/Adaptive_bitrate_streaming', k: 'wiki', unverified: true },
-    { t: 'Content delivery network — Wikipedia', u: 'https://en.wikipedia.org/wiki/Content_delivery_network', k: 'wiki', unverified: true }
-  ]
+    { t: 'Content delivery network — Wikipedia', u: 'https://en.wikipedia.org/wiki/Content_delivery_network', k: 'wiki', unverified: true },
+    { t: 'ICC — Records tumble as hundreds of millions tune in to Men\u2019s Cricket World Cup 2023', u: 'https://www.icc-cricket.com/news/records-tumble-as-hundreds-of-millions-of-fans-tune-in-to-mens-cricket-world-cup-2023', k: 'news' }
+  ],
+  checked: '2026-12'
 }, {
   id: 'q-sd-search-autocomplete',
   title: 'Design search autocomplete (typeahead) suggestions for an e-commerce site.',
@@ -217,7 +241,9 @@ window.SITE.questions.push({
   sources: [
     { t: 'Trie — Wikipedia', u: 'https://en.wikipedia.org/wiki/Trie', k: 'wiki', unverified: true },
     { t: 'Autocomplete — Wikipedia', u: 'https://en.wikipedia.org/wiki/Autocomplete', k: 'wiki', unverified: true }
-  ]
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 }, {
   id: 'q-sd-caching-strategies',
   title: 'Explain caching strategies: cache-aside, write-through, write-back. How do you handle cache invalidation and stampedes?',
@@ -235,7 +261,8 @@ window.SITE.questions.push({
   sources: [
     { t: 'Cache (computing) — Wikipedia', u: 'https://en.wikipedia.org/wiki/Cache_(computing)', k: 'wiki', unverified: true },
     { t: 'Redis documentation', u: 'https://redis.io/docs/latest/', k: 'docs' }
-  ]
+  ],
+  checked: '2026-12'
 }, {
   id: 'q-sd-distributed-cache',
   title: 'Design a distributed cache. What is consistent hashing and why is it needed?',
@@ -252,8 +279,11 @@ window.SITE.questions.push({
   related: ['q-sd-caching-strategies', 'q-db-sharding-replication'],
   sources: [
     { t: 'Consistent hashing — Wikipedia', u: 'https://en.wikipedia.org/wiki/Consistent_hashing', k: 'wiki', unverified: true },
-    { t: 'Redis Cluster specification', u: 'https://redis.io/docs/latest/operate/oss_and_stack/reference/cluster-spec/', k: 'docs', unverified: true }
-  ]
+    { t: 'Redis Cluster specification', u: 'https://redis.io/docs/latest/operate/oss_and_stack/reference/cluster-spec/', k: 'docs', unverified: true },
+    { t: 'Scale with Redis Cluster', u: 'https://redis.io/docs/latest/operate/oss_and_stack/management/scaling/', k: 'docs' },
+    { t: 'Cassandra documentation — Dynamo-style architecture', u: 'https://cassandra.apache.org/doc/4.0/cassandra/architecture/dynamo.html', k: 'docs' }
+  ],
+  checked: '2026-12'
 }, {
   id: 'q-sd-message-queues',
   title: 'Why use a message queue? Compare Kafka and RabbitMQ, and explain delivery guarantees.',
@@ -271,7 +301,9 @@ window.SITE.questions.push({
   sources: [
     { t: 'Apache Kafka documentation', u: 'https://kafka.apache.org/documentation/', k: 'docs', unverified: true },
     { t: 'RabbitMQ documentation', u: 'https://www.rabbitmq.com/docs', k: 'docs', unverified: true }
-  ]
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 }, {
   id: 'q-sd-microservices-vs-monolith',
   title: 'Monolith vs microservices — when would you choose each?',
@@ -290,7 +322,8 @@ window.SITE.questions.push({
   sources: [
     { t: 'Microservices — Wikipedia', u: 'https://en.wikipedia.org/wiki/Microservices', k: 'wiki', unverified: true },
     { t: 'Microservices — Martin Fowler', u: 'https://martinfowler.com/articles/microservices.html', k: 'blog' }
-  ]
+  ],
+  checked: '2026-12'
 }, {
   id: 'q-sd-consistency-models',
   title: 'Strong vs eventual consistency — explain with examples. How do you get read-your-writes?',
@@ -307,7 +340,9 @@ window.SITE.questions.push({
   sources: [
     { t: 'Eventual consistency — Wikipedia', u: 'https://en.wikipedia.org/wiki/Eventual_consistency', k: 'wiki', unverified: true },
     { t: 'Consistency model — Wikipedia', u: 'https://en.wikipedia.org/wiki/Consistency_model', k: 'wiki', unverified: true }
-  ]
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 }, {
   id: 'q-sd-unique-id',
   title: 'Design a unique ID generator for a distributed system (like Twitter Snowflake).',
@@ -324,7 +359,9 @@ window.SITE.questions.push({
   sources: [
     { t: 'Snowflake ID — Wikipedia', u: 'https://en.wikipedia.org/wiki/Snowflake_ID', k: 'wiki', unverified: true },
     { t: 'RFC 9562: Universally Unique IDentifiers (UUIDs)', u: 'https://www.rfc-editor.org/rfc/rfc9562', k: 'reference' }
-  ]
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 }, {
   id: 'q-sd-file-storage',
   title: 'Design a file storage and sync service like Google Drive or Dropbox.',
@@ -342,7 +379,9 @@ window.SITE.questions.push({
   sources: [
     { t: 'Object storage — Wikipedia', u: 'https://en.wikipedia.org/wiki/Object_storage', k: 'wiki', unverified: true },
     { t: 'Amazon S3 documentation', u: 'https://docs.aws.amazon.com/s3/', k: 'docs', unverified: true }
-  ]
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 }, {
   id: 'q-sd-food-delivery',
   title: 'Design the order flow of a food-delivery app like Swiggy or Zomato.',

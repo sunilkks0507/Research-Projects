@@ -127,7 +127,7 @@ window.SITE_STATS = {
   "checked": 169,
   "medium": 84,
   "pending": 0,
-  "logs": 11,
+  "logs": 12,
   "byCollection": {
    "concepts": {
     "label": "Concepts",

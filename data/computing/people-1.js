@@ -409,7 +409,7 @@ window.SITE.people.push(
       { t: 'Whitfield Diffie — Wikipedia', u: 'https://en.wikipedia.org/wiki/Whitfield_Diffie', k: 'wiki', unverified: true },
       { t: 'Whitfield Diffie — ACM A.M. Turing Award', u: 'https://amturing.acm.org/award_recipient/diffie_8371646', k: 'official' },
       { t: 'Cryptography pioneers receive ACM A.M. Turing Award (2015)', u: 'https://www.acm.org/media-center/2016/march/turing-award-2015', k: 'official' },
-      { t: 'Diffie–Hellman key exchange — Wikipedia', u: 'https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange', k: 'wiki' }
+      { t: 'Diffie–Hellman key exchange — Wikipedia', u: 'https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange', k: 'wiki', unverified: true }
     ]
   },
   {
@@ -427,7 +427,7 @@ window.SITE.people.push(
     related: ['whitfield-diffie', 'diffie-hellman-1976'],
     sources: [
       { t: 'Martin Hellman — Wikipedia', u: 'https://en.wikipedia.org/wiki/Martin_Hellman', k: 'wiki' },
-      { t: 'Diffie–Hellman key exchange — Wikipedia', u: 'https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange', k: 'wiki' }
+      { t: 'Diffie–Hellman key exchange — Wikipedia', u: 'https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange', k: 'wiki', unverified: true }
     ]
   },
   {
@@ -445,7 +445,7 @@ window.SITE.people.push(
     related: ['rsa-1977', 'adi-shamir', 'leonard-adleman'],
     sources: [
       { t: 'Ron Rivest — Wikipedia', u: 'https://en.wikipedia.org/wiki/Ron_Rivest', k: 'wiki' },
-      { t: 'RSA (cryptosystem) — Wikipedia', u: 'https://en.wikipedia.org/wiki/RSA_(cryptosystem)', k: 'wiki' }
+      { t: 'RSA (cryptosystem) — Wikipedia', u: 'https://en.wikipedia.org/wiki/RSA_(cryptosystem)', k: 'wiki', unverified: true }
     ]
   },
   {

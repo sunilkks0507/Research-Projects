@@ -311,7 +311,7 @@ window.SITE.places.push({
   driveTime: '2h',
   difficulty: 'easy',
   bestMonths: [10, 11, 12, 1, 2],
-  fees: 'Free as of the last known reports.',
+  fees: 'Reported free, but not confirmed — check locally.',
   permits: 'None known.',
   timings: 'Daylight hours.',
   howToReach: [
@@ -325,21 +325,24 @@ window.SITE.places.push({
   ],
   highlights: [
     'Hill fort that played a part in the Anglo-Mysore wars',
-    'Dargah of Syed Basha at the top, which gives the hill its popular name',
+    'Syed Basha dargah at the top, which gives the hill its popular name; an annual Urs is held there',
     'Views over Krishnagiri town and the reservoir area'
   ],
-  summary: 'A hill fort right above Krishnagiri town, fought over in the Anglo-Mysore wars and topped by a dargah; an easy climb on the Hosur–Krishnagiri highway.',
+  summary: 'A Vijayanagara-era hill fort right above Krishnagiri town, fought over in the Anglo-Mysore wars and topped by a dargah; an easy climb on the Hosur–Krishnagiri highway.',
   body: [
-    'The fort on Krishnagiri hill was strengthened by the Mysore rulers Hyder Ali and Tipu Sultan and saw fighting in the Anglo-Mysore wars of the 18th century. Krishnagiri (“black hill”) takes its name from the dark rocks of the area.',
-    'The hill is popularly called Syed Basha Hill after the dargah of a Sufi saint at the top. A path and steps lead up past fort walls in about 45 minutes to an hour.',
+    'The fort on Krishnagiri hill dates from the Vijayanagara period and was later held by the Mysore rulers Hyder Ali and Tipu Sultan. British forces took it in 1768 during the First Anglo-Mysore War, Hyder regained it under the Treaty of Madras, and it passed to the British under the Treaty of Seringapatam in 1792. Krishnagiri (“black hill”) takes its name from the dark rocks of the area.',
+    'The hill is popularly called Syed Basha Hill after the dargah at the top, linked by local tradition to two Sufi saints who died in an old battle. A flight of steps leads up past fort walls; allow about an hour.',
     'Combine it with Rayakottai Fort and the Krishnagiri reservoir on the same day.'
   ],
   tags: ['fort', 'short-hike', 'heritage'],
   related: ['rayakottai-fort', 'kelavarapalli-dam'],
   sources: [
     { t: 'Krishnagiri — Wikipedia', u: 'https://en.wikipedia.org/wiki/Krishnagiri', k: 'wiki' },
-    { t: 'Krishnagiri district website', u: 'https://krishnagiri.nic.in/', k: 'gov' }
-  ]
+    { t: 'Krishnagiri district website', u: 'https://krishnagiri.nic.in/', k: 'gov' },
+    { t: 'Krishnagiri — Wikivoyage', u: 'https://en.wikivoyage.org/wiki/Krishnagiri', k: 'reference' }
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 }, {
   id: 'rayakottai-fort',
   title: 'Rayakottai Fort',
@@ -351,7 +354,7 @@ window.SITE.places.push({
   driveTime: '2h',
   difficulty: 'moderate',
   bestMonths: [10, 11, 12, 1, 2],
-  fees: 'Free as of the last known reports.',
+  fees: 'Reported free, but not confirmed — check locally.',
   permits: 'None known.',
   timings: 'Daylight hours.',
   howToReach: [
@@ -364,14 +367,14 @@ window.SITE.places.push({
     'Carry water; there is none on the hill.'
   ],
   highlights: [
-    'Hill fort captured by the British in 1791 during the Third Anglo-Mysore War',
+    'Hill fort captured by British forces under Major Gowdie in 1791 during the Third Anglo-Mysore War',
     'Several tiers of walls, gateways and water tanks',
     'Quiet climb with views over the Krishnagiri plateau'
   ],
   summary: 'An 18th-century hill fort near Hosur that guarded a route into the Mysore kingdom, now a quiet and moderately steep climb.',
   body: [
-    'Rayakottai (“king’s fort”) commanded the passes between the Mysore plateau and the Baramahal region. It was held by Tipu Sultan and captured by British forces in 1791 during the Third Anglo-Mysore War, after which it was used as a garrison.',
-    'The trail climbs past ruined walls and gateways to a summit with water tanks and broad views. Expect 1–1.5 hours up.',
+    'Rayakottai (“king’s fort”) is said to have been built by Vijayanagara rulers and stood on the routes between the Mysore plateau and the Baramahal region. In the 18th century it was held by Hyder Ali and Tipu Sultan; Major Gowdie captured it in 1791 during the Third Anglo-Mysore War, and the Treaty of Seringapatam (1792) left it with the British.',
+    'The trail climbs past ruined walls and gateways to a summit with water tanks and broad views. Allow roughly an hour or more to climb.',
     'Combine with Krishnagiri Fort, or with Hogenakkal if you are heading that way.'
   ],
   tags: ['trek', 'fort', 'anglo-mysore-wars'],
@@ -379,7 +382,9 @@ window.SITE.places.push({
   sources: [
     { t: 'Rayakottai — Wikipedia', u: 'https://en.wikipedia.org/wiki/Rayakottai', k: 'wiki' },
     { t: 'Krishnagiri district website', u: 'https://krishnagiri.nic.in/', k: 'gov' }
-  ]
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 }, {
   id: 'kelavarapalli-dam',
   title: 'Kelavarapalli Dam',
@@ -391,7 +396,7 @@ window.SITE.places.push({
   driveTime: '1h 30m',
   difficulty: 'none',
   bestMonths: [8, 9, 10, 11, 12, 1],
-  fees: 'Small entry fee for the park (approx.); check at the gate.',
+  fees: 'Not confirmed; there may be a small park entry fee — check at the gate.',
   permits: 'No swimming or fishing; follow public works department rules.',
   timings: 'Park roughly 9 am to 6 pm (approximate).',
   howToReach: [
@@ -410,16 +415,19 @@ window.SITE.places.push({
   ],
   summary: 'A reservoir on the Thenpennai river near Hosur with a park below the dam; a short outing, but the water is polluted from upstream.',
   body: [
-    'Kelavarapalli dam, built in the 1990s, stores water of the Thenpennai (South Pennar) river, which rises in the Nandi Hills region and flows through Bengaluru’s outskirts before entering Tamil Nadu.',
-    'Visitors come for the park and the view of the reservoir. Unfortunately the river brings untreated sewage and industrial waste from upstream, and froth on the water has made news in several monsoons.',
+    'Kelavarapalli dam stores water of the Thenpennai (South Pennar) river, which rises in the Nandi Hills region and flows through Bengaluru’s outskirts before entering Tamil Nadu.',
+    'Visitors come for the park and the view of the reservoir. Unfortunately the river brings untreated sewage and industrial waste from upstream, and froth on the water has made news in several monsoons — in October 2024, foam about 10 ft high from released water blocked a road below the dam.',
     'It is a pleasant short stop if you are in Hosur, but do not expect a pristine lake.'
   ],
   tags: ['dam', 'reservoir', 'short-trip'],
   related: ['krishnagiri-fort'],
   sources: [
-    { t: 'Hosur — Wikipedia', u: 'https://en.wikipedia.org/wiki/Hosur', k: 'wiki' },
-    { t: 'Krishnagiri district website', u: 'https://krishnagiri.nic.in/', k: 'gov' }
-  ]
+    { t: 'Hosur — Wikipedia', u: 'https://en.wikipedia.org/wiki/Hosur', k: 'wiki', unverified: true },
+    { t: 'Krishnagiri district website', u: 'https://krishnagiri.nic.in/', k: 'gov' },
+    { t: 'TN: Toxic foam covers river, roads, fields in Hosur after dam discharges water — The Federal', u: 'https://thefederal.com/category/states/south/tamil-nadu/tn-toxic-foam-covers-river-roads-fields-in-hosur-after-dam-discharges-water-152143', k: 'news' }
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 }, {
   id: 'hogenakkal-falls',
   title: 'Hogenakkal Falls',
@@ -431,9 +439,9 @@ window.SITE.places.push({
   driveTime: '3h 45m',
   difficulty: 'none',
   bestMonths: [9, 10, 11, 12, 1, 2],
-  fees: 'Coracle rides at government-fixed rates of roughly ₹750–1,500 per coracle depending on the route (approx., 2024); small parking and entry charges. Check at the official counter.',
-  permits: 'Coracle rides and bathing are suspended when the Kaveri is in high flow (often July–September when Karnataka dams release water). Only use licensed coracle operators and life jackets.',
-  timings: 'Coracle rides roughly 8 am to 5 pm (approximate).',
+  fees: 'Coracle rides at government-fixed rates — reported as about ₹750 per coracle for up to four people on the standard route and about ₹1,500 on the longer Mamarathu Kadavu–Manalmedu stretch; small parking and entry charges. Check the rate board at the official counter.',
+  permits: 'Coracle rides and bathing are suspended when the Kaveri is in high flow (often July–September when Karnataka dams release water; in 2025 rides stopped for nearly two months), and rides also need a minimum river flow. Rules have barred young children and elderly people from rides. Only use licensed coracle operators and life jackets.',
+  timings: 'Coracle rides from the morning until about 5 pm (last ride; approximate).',
   howToReach: [
     'Drive Hosur Road (NH 44) to Hosur, then via Rayakottai, Palacode and Pennagaram to Hogenakkal (about 180 km). A scenic but slower route runs through Denkanikottai and Anchetty forest.',
     'Buses from Bengaluru go to Dharmapuri; local buses run from Dharmapuri and Pennagaram to Hogenakkal.'
@@ -459,8 +467,10 @@ window.SITE.places.push({
   related: ['rayakottai-fort'],
   sources: [
     { t: 'Hogenakkal Falls — Wikipedia', u: 'https://en.wikipedia.org/wiki/Hogenakkal_Falls', k: 'wiki' },
-    { t: 'Tamil Nadu Tourism', u: 'https://www.tamilnadutourism.tn.gov.in/', k: 'official' }
-  ]
+    { t: 'Tamil Nadu Tourism', u: 'https://www.tamilnadutourism.tn.gov.in/', k: 'official' },
+    { t: 'The coracle rides are back in Hogenakkal, but with new regulations — The News Minute', u: 'https://www.thenewsminute.com/amp/story/tamil-nadu/coracle-rides-are-back-hogenakkal-new-regulations-35382', k: 'news' }
+  ],
+  checked: '2026-12'
 }, {
   id: 'yercaud',
   title: 'Yercaud',
@@ -476,11 +486,11 @@ window.SITE.places.push({
   permits: 'None.',
   timings: 'Open all day; attractions roughly 9 am to 6 pm (approximate).',
   howToReach: [
-    'Drive Hosur Road (NH 44) through Hosur, Krishnagiri and Dharmapuri to Salem, then climb the ghat road with 20 hairpin bends to Yercaud (about 230 km).',
+    'Drive Hosur Road (NH 44) through Hosur, Krishnagiri and Dharmapuri to Salem, then climb the winding ghat road (about 20 hairpin bends) to Yercaud (about 230 km).',
     'Salem Junction is the nearest railway station (about 30 km) with trains from Bengaluru; buses run up the hill.'
   ],
   safety: [
-    'Twenty hairpins — use low gear on the descent and watch for buses on bends.',
+    'Many hairpin bends — use low gear on the descent and watch for buses on bends.',
     'Fog and drizzle make roads slippery in the monsoon months.',
     'Steep drops at viewpoints like Lady’s Seat; stay behind railings.'
   ],
@@ -492,16 +502,20 @@ window.SITE.places.push({
   ],
   summary: 'A coffee-growing hill station at about 1,500 m in the Shevaroy Hills above Salem, with a lake, viewpoints and estates — a weekend trip rather than a day trip.',
   body: [
-    'Yercaud sits on the Shevaroy Hills of the Eastern Ghats. The British developed it in the 19th century, and coffee was introduced early on; estates still cover much of the hills.',
+    'Yercaud sits on the Shevaroy Hills of the Eastern Ghats. M. D. Cockburn, a Salem collector, is credited with opening up the hills around 1820 and pioneering coffee, orange and spice cultivation; estates still cover much of the hills.',
     'Main sights include the lake, Lady’s Seat (with views down to Salem), Pagoda Point, the Shevaroyan temple and Kiliyur Falls. It is quieter and cheaper than Ooty or Kodaikanal.',
-    'Plan an overnight stay; the drive is long. The Summer Festival in May draws big crowds.'
+    'Plan an overnight stay; the drive is long. The week-long Summer Festival in late May, with flower and dog shows and boat races, draws big crowds.'
   ],
   tags: ['hill-station', 'coffee', 'overnight', 'family'],
   related: ['kiliyur-falls'],
   sources: [
-    { t: 'Yercaud — Wikipedia', u: 'https://en.wikipedia.org/wiki/Yercaud', k: 'wiki' },
-    { t: 'Tamil Nadu Tourism', u: 'https://www.tamilnadutourism.tn.gov.in/', k: 'official' }
-  ]
+    { t: 'Yercaud — Wikipedia', u: 'https://en.wikipedia.org/wiki/Yercaud', k: 'wiki', unverified: true },
+    { t: 'Tamil Nadu Tourism', u: 'https://www.tamilnadutourism.tn.gov.in/', k: 'official' },
+    { t: 'Yercaud — Tamil Nadu Tourism', u: 'https://www.tamilnadutourism.tn.gov.in/destinations/yercaud', k: 'official' },
+    { t: 'Yercaud Flower Festival — Incredible India', u: 'https://www.incredibleindia.gov.in/en/festivals-and-events/tamil-nadu/yercaud-flower-festival', k: 'official' }
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 }, {
   id: 'kiliyur-falls',
   title: 'Kiliyur Falls (Yercaud)',
@@ -513,11 +527,11 @@ window.SITE.places.push({
   driveTime: '4h 45m',
   difficulty: 'moderate',
   bestMonths: [8, 9, 10, 11, 12],
-  fees: 'Small entry fee (approx.); check at the entrance.',
+  fees: 'Most sources report free entry (one lists about ₹20) plus a parking charge; check at the entrance.',
   permits: 'Access is sometimes closed during heavy rain; follow local notices.',
-  timings: 'Daylight hours (roughly 9 am to 5 pm).',
+  timings: 'Daylight hours (reported as sunrise to sunset).',
   howToReach: [
-    'Reach Yercaud via Salem (see Yercaud), then drive a few kilometres from Yercaud lake towards Kiliyur. From the road head, a steep path with steps leads down to the base of the falls.',
+    'Reach Yercaud via Salem (see Yercaud), then drive a few kilometres from Yercaud lake towards Kiliyur. From the road head, a steep path of roughly 200–300 steps leads down to the base of the falls.',
     'Taxis and autos from Yercaud town.'
   ],
   safety: [
@@ -540,8 +554,10 @@ window.SITE.places.push({
   related: ['yercaud'],
   sources: [
     { t: 'Kiliyur Falls — Wikipedia', u: 'https://en.wikipedia.org/wiki/Kiliyur_Falls', k: 'wiki' },
-    { t: 'Yercaud — Wikipedia', u: 'https://en.wikipedia.org/wiki/Yercaud', k: 'wiki' }
-  ]
+    { t: 'Yercaud — Wikipedia', u: 'https://en.wikipedia.org/wiki/Yercaud', k: 'wiki', unverified: true }
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 }, {
   id: 'javadhu-hills',
   title: 'Javadhu Hills',
@@ -553,9 +569,9 @@ window.SITE.places.push({
   driveTime: '4h 30m',
   difficulty: 'easy',
   bestMonths: [9, 10, 11, 12, 1, 2],
-  fees: 'Mostly free; the Vainu Bappu Observatory and some falls may have small entry fees or restricted visiting days (approx.).',
+  fees: 'Mostly free; the Vainu Bappu Observatory may charge a small entry fee (not confirmed on the official site) — check the Indian Institute of Astrophysics before going.',
   permits: 'Forest areas need forest department permission for anything beyond the public roads. The observatory admits the public only on limited days — check the Indian Institute of Astrophysics before going.',
-  timings: 'Observatory visiting hours are limited (traditionally Saturday afternoons; confirm). Waterfalls in daylight.',
+  timings: 'The observatory is open to the public on Saturdays, 2 pm to 9 pm, with evening sky-watching subject to weather (Indian Institute of Astrophysics). Waterfalls in daylight.',
   howToReach: [
     'Drive Hosur Road (NH 44) to Krishnagiri, then NH 48 to Vaniyambadi and climb via Alangayam to Kavalur and Jamunamarathur (about 210–220 km).',
     'Vaniyambadi and Jolarpettai are the nearest railway stations; buses run up from Vaniyambadi, Tirupattur and Polur.'
@@ -567,21 +583,24 @@ window.SITE.places.push({
   ],
   highlights: [
     'Vainu Bappu Observatory at Kavalur, home to one of India’s major optical telescopes',
-    'Sandalwood and dry forests, Beemanmadavu and other seasonal waterfalls',
+    'Dry forests, Beemanmadavu and other seasonal waterfalls',
     'Villages of the Malayali hill community and the Jamunamarathur market'
   ],
   summary: 'A remote Eastern Ghats range with forests, seasonal waterfalls and the Vainu Bappu Observatory at Kavalur; good for a slow, uncrowded weekend.',
   body: [
-    'The Javadhu (Javadi) Hills are an extension of the Eastern Ghats spread across Vellore, Tirupattur and Tiruvannamalai districts, rising to around 1,100 m. They are known for sandalwood, fruit orchards and the villages of the Malayali tribal community.',
-    'At Kavalur, the Vainu Bappu Observatory of the Indian Institute of Astrophysics houses one of India’s largest optical telescopes; the site was chosen for its dark skies. Jamunamarathur is the main village, with a weekly market, and several seasonal waterfalls lie nearby.',
+    'The Javadhu (Javadi) Hills are an extension of the Eastern Ghats spread across Vellore, Tirupattur and Tiruvannamalai districts; the Jamunamarathur plateau is at about 860 m and the peaks rise to roughly 1,100 m or more (sources differ). The hills were once known for sandalwood, much of it lost to illegal logging, and are home mainly to the Malayali tribal community.',
+    'At Kavalur, the Vainu Bappu Observatory of the Indian Institute of Astrophysics houses the 2.3 m (90-inch) Vainu Bappu Telescope, one of India’s largest optical telescopes; the site was chosen for its dark skies. Jamunamarathur is the main village, with a weekly market, and several seasonal waterfalls lie nearby.',
     'There is little tourist infrastructure. Plan a weekend, book a stay in advance and keep expectations simple.'
   ],
   tags: ['hill', 'astronomy', 'forest', 'offbeat', 'overnight'],
   related: ['yelagiri', 'vellore-fort'],
   sources: [
     { t: 'Javadi Hills — Wikipedia', u: 'https://en.wikipedia.org/wiki/Javadi_Hills', k: 'wiki' },
-    { t: 'Vainu Bappu Observatory — Wikipedia', u: 'https://en.wikipedia.org/wiki/Vainu_Bappu_Observatory', k: 'wiki' }
-  ]
+    { t: 'Vainu Bappu Observatory — Wikipedia', u: 'https://en.wikipedia.org/wiki/Vainu_Bappu_Observatory', k: 'wiki' },
+    { t: 'Visiting VBO — Indian Institute of Astrophysics', u: 'https://www.iiap.res.in/outreach/visit-us/visiting-vbo', k: 'official' }
+  ],
+  confidence: 'medium',
+  checked: '2026-12'
 }, {
   id: 'vellore-fort',
   title: 'Vellore Fort',
@@ -593,9 +612,9 @@ window.SITE.places.push({
   driveTime: '3h 45m',
   difficulty: 'none',
   bestMonths: [10, 11, 12, 1, 2],
-  fees: 'Free entry to the fort grounds; the Government Museum inside charges a small fee (approx.). Temple free.',
+  fees: 'Tamil Nadu Tourism lists a small fort entry fee (₹5); the museum inside charges a small separate fee (reported ₹5–10). Temple free. Check the official site for current fees.',
   permits: 'None. It is a protected monument; follow ASI rules and temple dress norms.',
-  timings: 'Fort roughly sunrise to sunset; museum and temple have their own hours (approximate).',
+  timings: 'Fort about 8 am to 6 pm (Tamil Nadu Tourism). Museum about 9 am to 12:30 pm and 2 to 5 pm, closed on public holidays (some listings say closed Fridays). Temple about 6:30 am to 1 pm and from late afternoon to 8:30 pm.',
   howToReach: [
     'Drive Hosur Road (NH 44) to Krishnagiri, then NH 48 via Vaniyambadi and Ambur to Vellore (about 210 km).',
     'Katpadi Junction (about 7 km) has frequent trains from Bengaluru; Vellore has buses to all major cities.'
@@ -613,14 +632,17 @@ window.SITE.places.push({
   ],
   summary: 'A 16th-century granite fort with a moat, a beautifully carved temple and a key place in Indian history as the site of the 1806 Vellore Mutiny.',
   body: [
-    'Vellore Fort was built in the 16th century by chiefs under the Vijayanagara empire and later passed through the hands of the Bijapur sultans, the Marathas, the Carnatic nawabs and the British. After 1799, the family of Tipu Sultan was held here.',
-    'In 1806 Indian soldiers in the fort rose against the East India Company over new dress rules and other grievances — the Vellore Mutiny, often described as an early precursor of the 1857 revolt.',
+    'Vellore Fort was built in about 1566 by Nayaka chiefs (Chinna Bommi and Thimma Reddy Nayak) under the Vijayanagara empire; in the 17th century the Aravidu emperors used it as a capital. It later passed through the hands of the Bijapur sultans, the Marathas, the Carnatic nawabs and the British. After Tipu Sultan’s death in 1799, his wife, mother and sons were held here.',
+    'On 10 July 1806 Indian soldiers in the fort rose against the East India Company over new dress rules and other grievances and raised the Mysore flag — the Vellore Mutiny, often described as an early precursor of the 1857 revolt. It was crushed by troops under Colonel Gillespie from Arcot, and Tipu’s family was then moved to Calcutta.',
     'Inside the walls, the Jalakandeswarar temple has superb carving, especially in its kalyana mantapa. There is also a church, a mosque and a government museum. Combine with the Javadhu Hills for a weekend.'
   ],
   tags: ['fort', 'heritage', 'history', 'temple', 'asi'],
   related: ['javadhu-hills'],
   sources: [
     { t: 'Vellore Fort — Wikipedia', u: 'https://en.wikipedia.org/wiki/Vellore_Fort', k: 'wiki' },
-    { t: 'Archaeological Survey of India', u: 'https://asi.nic.in/', k: 'gov' }
-  ]
+    { t: 'Archaeological Survey of India', u: 'https://asi.nic.in/', k: 'gov', unverified: true },
+    { t: 'Vellore Fort — Tamil Nadu Tourism', u: 'https://tamilnadutourism.tn.gov.in/destinations/vellore-fort', k: 'official' },
+    { t: 'Vellore Fort — Vellore district', u: 'https://vellore.nic.in/tourist-place/vellore-fort/', k: 'gov' }
+  ],
+  checked: '2026-12'
 });

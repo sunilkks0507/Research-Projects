@@ -70,9 +70,9 @@ window.SITE_STATS = {
  "explore": {
   "entries": 112,
   "scored": 112,
-  "checked": 17,
-  "medium": 32,
-  "pending": 63,
+  "checked": 19,
+  "medium": 38,
+  "pending": 55,
   "logs": 2,
   "byCollection": {
    "guides": {
@@ -86,13 +86,13 @@ window.SITE_STATS = {
    "places": {
     "label": "Places",
     "entries": 104,
-    "checked": 17,
-    "medium": 32,
-    "pending": 55,
+    "checked": 19,
+    "medium": 38,
+    "pending": 47,
     "scored": true
    }
   },
-  "pct": 43.8
+  "pct": 50.9
  },
  "research": {
   "entries": 160,
@@ -124,9 +124,9 @@ window.SITE_STATS = {
  "computing": {
   "entries": 403,
   "scored": 253,
-  "checked": 16,
-  "medium": 9,
-  "pending": 228,
+  "checked": 26,
+  "medium": 24,
+  "pending": 203,
   "logs": 0,
   "byCollection": {
    "concepts": {
@@ -164,9 +164,9 @@ window.SITE_STATS = {
    "people": {
     "label": "People",
     "entries": 50,
-    "checked": 16,
-    "medium": 9,
-    "pending": 25,
+    "checked": 26,
+    "medium": 24,
+    "pending": 0,
     "scored": true
    },
    "timeline": {
@@ -178,7 +178,7 @@ window.SITE_STATS = {
     "scored": true
    }
   },
-  "pct": 9.9
+  "pct": 19.8
  },
  "career": {
   "entries": 275,

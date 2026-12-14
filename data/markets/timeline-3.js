@@ -201,13 +201,16 @@ window.SITE.timeline.push(
     year: 2016,
     date: '2016-11-08',
     era: 'digital',
-    summary: 'On 8 November 2016 the government withdrew legal-tender status from ₹500 and ₹1,000 notes — the large majority of cash in circulation — causing short-term disruption but pushing savings and payments towards banks and digital channels.',
-    body: 'Share prices wobbled in the following weeks. Over the longer term, analysts often link demonetisation, together with the rise of UPI payments and falling real-estate and gold returns, to the shift of household savings into mutual funds and SIPs (systematic investment plans).',
+    summary: 'On 8 November 2016 the government withdrew legal-tender status from ₹500 and ₹1,000 notes — about 86% of cash in circulation — causing short-term disruption but pushing savings and payments towards banks and digital channels.',
+    body: 'Share prices fell in the following weeks: the Sensex lost about 6–7% in the fortnight after the announcement, a slide made worse by Donald Trump’s US election win the same week. Almost all the withdrawn cash (about 99%) eventually came back into banks. Over the longer term, RBI staff research and other analysts link demonetisation, together with the rise of UPI payments, to faster “financialisation” of household savings — more money going into bank deposits, mutual funds and SIPs (systematic investment plans).',
     tags: ['policy', 'demonetisation', 'savings'],
     related: ['npci', 'demat-10-crore-2022'],
+    checked: '2026-12',
     sources: [
       { t: '2016 Indian banknote demonetisation — Wikipedia', u: 'https://en.wikipedia.org/wiki/2016_Indian_banknote_demonetisation', k: 'wiki' },
-      { t: 'Reserve Bank of India — official site', u: 'https://www.rbi.org.in/', k: 'official' }
+      { t: 'Reserve Bank of India — official site', u: 'https://www.rbi.org.in/', k: 'official' },
+      { t: 'Financialisation of Savings — RBI Mint Street Memo', u: 'https://www.rbi.org.in/scripts/MSM_FinancialisationofSavings.aspx', k: 'official' },
+      { t: 'Demonetisation blues make markets see red, Sensex nears 6-month low — Business Standard', u: 'https://www.business-standard.com/article/markets/demonetisation-blues-make-markets-see-red-116111501924_1.html', k: 'news' }
     ]
   },
   {

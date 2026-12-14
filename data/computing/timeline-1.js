@@ -2,6 +2,7 @@
 window.SITE.timeline.push(
   {
     id: 'babbage-analytical-engine-1837',
+    checked: '2026-12',
     title: 'Charles Babbage designs the Analytical Engine',
     year: 1837,
     era: 'foundations',
@@ -14,11 +15,13 @@ window.SITE.timeline.push(
     related: ['charles-babbage', 'lovelace-notes-1843', 'ada-lovelace'],
     sources: [
       { t: 'Analytical engine — Wikipedia', u: 'https://en.wikipedia.org/wiki/Analytical_engine', k: 'wiki' },
-      { t: 'Charles Babbage — Wikipedia', u: 'https://en.wikipedia.org/wiki/Charles_Babbage', k: 'wiki' }
+      { t: 'Charles Babbage — Wikipedia', u: 'https://en.wikipedia.org/wiki/Charles_Babbage', k: 'wiki', unverified: true },
+      { t: 'The Engines — Computer History Museum', u: 'https://www.computerhistory.org/babbage/engines/', k: 'reference' }
     ]
   },
   {
     id: 'lovelace-notes-1843',
+    checked: '2026-12',
     title: 'Ada Lovelace publishes her Notes on the Analytical Engine',
     year: 1843,
     era: 'foundations',
@@ -30,29 +33,32 @@ window.SITE.timeline.push(
     tags: ['programming', 'history', '19th-century'],
     related: ['ada-lovelace', 'charles-babbage', 'babbage-analytical-engine-1837'],
     sources: [
-      { t: 'Ada Lovelace — Wikipedia', u: 'https://en.wikipedia.org/wiki/Ada_Lovelace', k: 'wiki' },
-      { t: 'Analytical engine — Wikipedia', u: 'https://en.wikipedia.org/wiki/Analytical_engine', k: 'wiki' }
+      { t: 'Ada Lovelace — Wikipedia', u: 'https://en.wikipedia.org/wiki/Ada_Lovelace', k: 'wiki', unverified: true },
+      { t: 'Analytical engine — Wikipedia', u: 'https://en.wikipedia.org/wiki/Analytical_engine', k: 'wiki' },
+      { t: 'Ada Lovelace’s 180-year-old notes previewed the future of computers — Scientific American', u: 'https://www.scientificamerican.com/article/ada-lovelaces-180-year-old-notes-previewed-the-future-of-computers/', k: 'news' }
     ]
   },
   {
     id: 'turing-computable-numbers-1936',
+    checked: '2026-12',
     title: 'Alan Turing defines what a computer can compute',
     year: 1936,
     era: 'foundations',
     summary: 'In his paper "On Computable Numbers", Alan Turing described an imaginary machine — now called a Turing machine — and used it to show that some problems can never be solved by any mechanical procedure.',
     body: [
       'A Turing machine is a very simple device: a tape of symbols, a head that reads and writes one symbol at a time, and a small table of rules. Turing argued that anything a human clerk could compute by following rules, this machine could compute too.',
-      'He also described a **universal** machine that reads another machine’s rules from its tape and imitates it — the idea of a stored-program computer that can run any software. He proved that no machine can decide, for every program, whether it will eventually stop (the "halting problem").'
+      'He also described a **universal** machine that reads another machine’s rules from its tape and imitates it — the idea of a stored-program computer that can run any software. He proved that some questions about machines cannot be settled by any machine; these results were later restated as the "halting problem" (no program can decide, for every program, whether it will eventually stop).'
     ],
     tags: ['theory', 'computability'],
     related: ['alan-turing'],
     sources: [
       { t: 'Turing machine — Wikipedia', u: 'https://en.wikipedia.org/wiki/Turing_machine', k: 'wiki' },
-      { t: 'Alan Turing — Wikipedia', u: 'https://en.wikipedia.org/wiki/Alan_Turing', k: 'wiki' }
+      { t: 'Alan Turing — Wikipedia', u: 'https://en.wikipedia.org/wiki/Alan_Turing', k: 'wiki', unverified: true }
     ]
   },
   {
     id: 'edvac-report-1945',
+    checked: '2026-12',
     title: 'Von Neumann’s EDVAC report describes the stored-program computer',
     year: 1945,
     date: '1945-06',
@@ -66,46 +72,51 @@ window.SITE.timeline.push(
     related: ['john-von-neumann', 'eniac-1946'],
     sources: [
       { t: 'First Draft of a Report on the EDVAC — Wikipedia', u: 'https://en.wikipedia.org/wiki/First_Draft_of_a_Report_on_the_EDVAC', k: 'wiki' },
-      { t: 'Von Neumann architecture — Wikipedia', u: 'https://en.wikipedia.org/wiki/Von_Neumann_architecture', k: 'wiki' }
+      { t: 'Von Neumann architecture — Wikipedia', u: 'https://en.wikipedia.org/wiki/Von_Neumann_architecture', k: 'wiki', unverified: true }
     ]
   },
   {
     id: 'eniac-1946',
+    checked: '2026-12',
     title: 'ENIAC is unveiled to the public',
     year: 1946,
     date: '1946-02',
     era: 'foundations',
     summary: 'ENIAC, an electronic computer built at the University of Pennsylvania for US Army artillery calculations, was publicly announced in February 1946 — one of the first general-purpose electronic computers.',
     body: [
-      'ENIAC used about 18,000 vacuum tubes, filled a large room and weighed roughly 30 tonnes. It could do thousands of additions per second — enormously fast for its day.',
+      'ENIAC used about 18,000 vacuum tubes, filled a large room and weighed about 30 short tons (some 27 tonnes). It could do thousands of additions per second — enormously fast for its day.',
       'It was "programmed" by rewiring cables and setting switches, which could take days. The six women who did much of this programming were largely uncredited for decades. The pain of rewiring pushed designers toward storing programs in memory instead.'
     ],
     tags: ['hardware', 'history'],
     related: ['edvac-report-1945', 'john-von-neumann'],
     sources: [
-      { t: 'ENIAC — Wikipedia', u: 'https://en.wikipedia.org/wiki/ENIAC', k: 'wiki' }
+      { t: 'ENIAC — Wikipedia', u: 'https://en.wikipedia.org/wiki/ENIAC', k: 'wiki' },
+      { t: 'Celebrating Penn Engineering History: ENIAC', u: 'https://www.seas.upenn.edu/about/history-heritage/eniac/', k: 'official' }
     ]
   },
   {
     id: 'transistor-1947',
+    checked: '2026-12',
     title: 'The transistor is invented at Bell Labs',
     year: 1947,
     date: '1947-12',
     era: 'foundations',
     summary: 'John Bardeen and Walter Brattain, working in William Shockley’s group at Bell Labs, demonstrated the first transistor in December 1947 — a tiny solid switch that replaced bulky, hot vacuum tubes.',
     body: [
-      'A transistor lets a small current control a larger one, so it can act as an amplifier or an on/off switch. Computers are built from billions of such switches; a modern phone chip holds well over ten billion transistors.',
+      'A transistor lets a small current control a larger one, so it can act as an amplifier or an on/off switch. Computers are built from billions of such switches; a modern phone chip holds many billions of transistors.',
       'Bardeen, Brattain and Shockley shared the 1956 Nobel Prize in Physics. Shockley later moved to California to start a company, and the engineers who left him founded Fairchild Semiconductor — a seed of Silicon Valley.'
     ],
     tags: ['hardware', 'semiconductors'],
     related: ['org-bell-labs', 'integrated-circuit-1958'],
     sources: [
-      { t: 'Transistor — Wikipedia', u: 'https://en.wikipedia.org/wiki/Transistor', k: 'wiki' },
-      { t: 'History of the transistor — Wikipedia', u: 'https://en.wikipedia.org/wiki/History_of_the_transistor', k: 'wiki' }
+      { t: 'Transistor — Wikipedia', u: 'https://en.wikipedia.org/wiki/Transistor', k: 'wiki', unverified: true },
+      { t: 'History of the transistor — Wikipedia', u: 'https://en.wikipedia.org/wiki/History_of_the_transistor', k: 'wiki', unverified: true },
+      { t: '1947: Invention of the Point-Contact Transistor — Computer History Museum', u: 'https://www.computerhistory.org/siliconengine/invention-of-the-point-contact-transistor/', k: 'reference' }
     ]
   },
   {
     id: 'shannon-information-theory-1948',
+    checked: '2026-12',
     title: 'Claude Shannon founds information theory',
     year: 1948,
     era: 'foundations',
@@ -118,11 +129,12 @@ window.SITE.timeline.push(
     related: ['claude-shannon', 'org-bell-labs'],
     sources: [
       { t: 'A Mathematical Theory of Communication — Wikipedia', u: 'https://en.wikipedia.org/wiki/A_Mathematical_Theory_of_Communication', k: 'wiki' },
-      { t: 'Information theory — Wikipedia', u: 'https://en.wikipedia.org/wiki/Information_theory', k: 'wiki' }
+      { t: 'Information theory — Wikipedia', u: 'https://en.wikipedia.org/wiki/Information_theory', k: 'wiki', unverified: true }
     ]
   },
   {
     id: 'hopper-compiler-1952',
+    checked: '2026-12',
     title: 'Grace Hopper’s team builds an early compiler',
     year: 1952,
     era: 'foundations',
@@ -135,11 +147,12 @@ window.SITE.timeline.push(
     related: ['grace-hopper'],
     sources: [
       { t: 'A-0 System — Wikipedia', u: 'https://en.wikipedia.org/wiki/A-0_System', k: 'wiki' },
-      { t: 'Grace Hopper — Wikipedia', u: 'https://en.wikipedia.org/wiki/Grace_Hopper', k: 'wiki' }
+      { t: 'Grace Hopper — Wikipedia', u: 'https://en.wikipedia.org/wiki/Grace_Hopper', k: 'wiki', unverified: true }
     ]
   },
   {
     id: 'integrated-circuit-1958',
+    checked: '2026-12',
     title: 'The integrated circuit is invented',
     year: 1958,
     date: '1958-09',
@@ -153,11 +166,12 @@ window.SITE.timeline.push(
     related: ['jack-kilby', 'robert-noyce', 'transistor-1947', 'moores-law-1965'],
     sources: [
       { t: 'Invention of the integrated circuit — Wikipedia', u: 'https://en.wikipedia.org/wiki/Invention_of_the_integrated_circuit', k: 'wiki' },
-      { t: 'Integrated circuit — Wikipedia', u: 'https://en.wikipedia.org/wiki/Integrated_circuit', k: 'wiki' }
+      { t: 'Integrated circuit — Wikipedia', u: 'https://en.wikipedia.org/wiki/Integrated_circuit', k: 'wiki', unverified: true }
     ]
   },
   {
     id: 'licklider-symbiosis-1960',
+    checked: '2026-12',
     title: 'Licklider imagines "man-computer symbiosis"',
     year: 1960,
     era: 'foundations',
@@ -174,6 +188,7 @@ window.SITE.timeline.push(
   },
   {
     id: 'licklider-ipto-1962',
+    checked: '2026-12',
     title: 'Licklider heads ARPA’s computing office',
     year: 1962,
     date: '1962-10',
@@ -192,6 +207,7 @@ window.SITE.timeline.push(
   },
   {
     id: 'baran-distributed-communications-1964',
+    checked: '2026-12',
     title: 'Paul Baran proposes a distributed, message-block network',
     year: 1964,
     era: 'arpanet',
@@ -204,18 +220,20 @@ window.SITE.timeline.push(
     related: ['paul-baran', 'davies-packet-switching-1965'],
     sources: [
       { t: 'Paul Baran — Wikipedia', u: 'https://en.wikipedia.org/wiki/Paul_Baran', k: 'wiki' },
-      { t: 'Packet switching — Wikipedia', u: 'https://en.wikipedia.org/wiki/Packet_switching', k: 'wiki' }
+      { t: 'Packet switching — Wikipedia', u: 'https://en.wikipedia.org/wiki/Packet_switching', k: 'wiki', unverified: true },
+      { t: 'Paul Baran and the Origins of the Internet — RAND', u: 'https://www.rand.org/about/history/baran.html', k: 'official' }
     ]
   },
   {
     id: 'davies-packet-switching-1965',
+    checked: '2026-12',
     title: 'Donald Davies independently invents "packet switching"',
     year: 1965,
     era: 'arpanet',
     summary: 'At Britain’s National Physical Laboratory (NPL), Donald Davies independently came up with the idea of splitting data into short "packets" — and coined the word — to share lines efficiently between computers.',
     body: [
       'Davies’s motivation was efficiency rather than survival: computer traffic comes in bursts, so dedicating a whole phone circuit to one conversation wastes most of its capacity. Sending short packets lets many conversations share the same line, like many cars sharing a road.',
-      'His team built the NPL network in London, which began operating around 1969–70. His work, presented at a 1967 conference, influenced the ARPANET designers, who adopted the word "packet".'
+      'His team built a local packet-switched network at NPL, which came into use between about 1969 and 1971. His colleague Roger Scantlebury presented the NPL work at a 1967 conference in Gatlinburg, Tennessee, where it influenced the ARPANET designers, who adopted the word "packet".'
     ],
     tags: ['packet-switching', 'networking', 'uk'],
     related: ['donald-davies', 'baran-distributed-communications-1964', 'arpanet-first-message-1969'],
@@ -226,6 +244,7 @@ window.SITE.timeline.push(
   },
   {
     id: 'moores-law-1965',
+    checked: '2026-12',
     title: 'Gordon Moore predicts the doubling of chip complexity',
     year: 1965,
     date: '1965-04',
@@ -239,36 +258,42 @@ window.SITE.timeline.push(
     related: ['gordon-moore', 'integrated-circuit-1958', 'org-intel'],
     sources: [
       { t: 'Moore’s law — Wikipedia', u: 'https://en.wikipedia.org/wiki/Moore%27s_law', k: 'wiki' },
-      { t: 'Gordon Moore — Wikipedia', u: 'https://en.wikipedia.org/wiki/Gordon_Moore', k: 'wiki' }
+      { t: 'Gordon Moore — Wikipedia', u: 'https://en.wikipedia.org/wiki/Gordon_Moore', k: 'wiki', unverified: true },
+      { t: 'Moore\'s Law — Intel', u: 'https://www.intel.com/content/www/us/en/history/virtual-vault/articles/moores-law.html', k: 'official' }
     ]
   },
   {
     id: 'arpanet-first-message-1969',
+    confidence: 'medium',
+    checked: '2026-12',
     title: 'First ARPANET message: "LO" from UCLA to SRI',
     year: 1969,
     date: '1969-10-29',
     era: 'arpanet',
     summary: 'On 29 October 1969 a student programmer at UCLA tried to log in to a computer at the Stanford Research Institute over the new ARPANET. The system crashed after two letters, so the first message was "LO".',
     body: [
-      'The ARPANET connected computers through small dedicated machines called **IMPs** (Interface Message Processors), built by the firm BBN. The first IMP was installed in Leonard Kleinrock’s lab at UCLA at the end of August 1969, the second at SRI shortly after.',
-      'Charley Kline at UCLA typed "L" and "O" of "LOGIN" before SRI’s system crashed; the full login worked about an hour later. By December 1969 four sites were connected: UCLA, SRI, UC Santa Barbara and the University of Utah.'
+      'The ARPANET connected computers through small dedicated machines called **IMPs** (Interface Message Processors), built by the firm BBN. The first IMP was installed in Leonard Kleinrock’s lab at UCLA in late summer 1969, the second at SRI shortly after.',
+      'Charley Kline at UCLA typed "L" and "O" of "LOGIN" before SRI’s system crashed; the full login worked about an hour later. By the end of 1969 four sites were connected: UCLA, SRI, UC Santa Barbara and the University of Utah.'
     ],
     tags: ['arpanet', 'networking', 'milestone'],
     related: ['leonard-kleinrock', 'larry-roberts', 'org-bbn', 'org-darpa'],
     sources: [
       { t: 'ARPANET — Wikipedia', u: 'https://en.wikipedia.org/wiki/ARPANET', k: 'wiki' },
-      { t: 'Interface Message Processor — Wikipedia', u: 'https://en.wikipedia.org/wiki/Interface_Message_Processor', k: 'wiki' }
+      { t: 'Interface Message Processor — Wikipedia', u: 'https://en.wikipedia.org/wiki/Interface_Message_Processor', k: 'wiki', unverified: true },
+      { t: 'The first message transmission — ICANN blog (Leonard Kleinrock)', u: 'https://www.icann.org/en/blogs/details/the-first-message-transmission-29-10-2019-en', k: 'blog' }
     ]
   },
   {
     id: 'unix-1969',
+    confidence: 'medium',
+    checked: '2026-12',
     title: 'Unix is born at Bell Labs',
     year: 1969,
     era: 'arpanet',
     summary: 'Ken Thompson, soon joined by Dennis Ritchie, began writing a small operating system on a spare PDP-7 minicomputer at Bell Labs. It became Unix, the ancestor of Linux, macOS, Android and iOS internals.',
     body: [
       'Bell Labs had just pulled out of Multics, an ambitious time-sharing project. Thompson and Ritchie wanted a simpler, pleasant system to work on. Unix introduced ideas that still feel modern: a hierarchical file system, "everything is a file", and small programs that can be chained with **pipes** (for example `ls | sort`).',
-      'In 1973 Unix was rewritten in the new C language, which made it portable to other machines. Because AT&T was barred from selling computer products at the time, Unix was licensed cheaply to universities, and a generation of students learned on it.'
+      'In 1973 Unix was rewritten in the new C language, which made it portable to other machines. Because of a 1956 antitrust consent decree, AT&T did not sell Unix as a product but licensed it to outside users, including universities, and a generation of students learned on it.'
     ],
     tags: ['os', 'unix'],
     related: ['ken-thompson', 'dennis-ritchie', 'c-language-1972', 'org-bell-labs'],
@@ -279,6 +304,7 @@ window.SITE.timeline.push(
   },
   {
     id: 'codd-relational-model-1970',
+    checked: '2026-12',
     title: 'Edgar Codd proposes the relational model of data',
     year: 1970,
     date: '1970-06',
@@ -291,29 +317,33 @@ window.SITE.timeline.push(
     tags: ['databases', 'sql'],
     related: ['edgar-codd', 'sequel-sql-1974', 'org-ibm'],
     sources: [
-      { t: 'Relational model — Wikipedia', u: 'https://en.wikipedia.org/wiki/Relational_model', k: 'wiki' },
-      { t: 'Edgar F. Codd — Wikipedia', u: 'https://en.wikipedia.org/wiki/Edgar_F._Codd', k: 'wiki' }
+      { t: 'Relational model — Wikipedia', u: 'https://en.wikipedia.org/wiki/Relational_model', k: 'wiki', unverified: true },
+      { t: 'Edgar F. Codd — Wikipedia', u: 'https://en.wikipedia.org/wiki/Edgar_F._Codd', k: 'wiki', unverified: true },
+      { t: 'The relational database — IBM history', u: 'https://www.ibm.com/history/relational-database', k: 'official' }
     ]
   },
   {
     id: 'email-1971',
+    checked: '2026-12',
     title: 'Ray Tomlinson sends network email and picks the @ sign',
     year: 1971,
     era: 'arpanet',
     summary: 'In late 1971 Ray Tomlinson, an engineer at BBN, sent the first email between two different computers on the ARPANET and chose the @ symbol to separate the user’s name from the host machine.',
     body: [
       'People could already leave messages for other users of the same time-sharing computer. Tomlinson combined a local mail program with a file-transfer program so messages could travel to another machine — the two computers were sitting side by side.',
-      'Email quickly became the ARPANET’s most popular use, far more than the remote computing it was built for. The `user@host` format he chose is still how every email address works.'
+      'Email soon became one of the ARPANET’s most popular uses, alongside the remote computing it was built for. The `user@host` format he chose is still how every email address works.'
     ],
     tags: ['email', 'arpanet', 'applications'],
     related: ['org-bbn', 'arpanet-first-message-1969'],
     sources: [
-      { t: 'Ray Tomlinson — Wikipedia', u: 'https://en.wikipedia.org/wiki/Ray_Tomlinson', k: 'wiki' },
-      { t: 'History of email — Wikipedia', u: 'https://en.wikipedia.org/wiki/History_of_email', k: 'wiki' }
+      { t: 'Ray Tomlinson — Wikipedia', u: 'https://en.wikipedia.org/wiki/Ray_Tomlinson', k: 'wiki', unverified: true },
+      { t: 'History of email — Wikipedia', u: 'https://en.wikipedia.org/wiki/History_of_email', k: 'wiki', unverified: true },
+      { t: 'Ray Tomlinson, inventor of modern email, has died — NPR', u: 'https://www.npr.org/2016/03/06/469428062/ray-tomlinson-inventor-of-modern-email-has-died', k: 'news' }
     ]
   },
   {
     id: 'c-language-1972',
+    checked: '2026-12',
     title: 'Dennis Ritchie creates the C programming language',
     year: 1972,
     era: 'arpanet',
@@ -326,29 +356,33 @@ window.SITE.timeline.push(
     related: ['dennis-ritchie', 'unix-1969', 'org-bell-labs'],
     sources: [
       { t: 'C (programming language) — Wikipedia', u: 'https://en.wikipedia.org/wiki/C_(programming_language)', k: 'wiki' },
-      { t: 'Dennis Ritchie — Wikipedia', u: 'https://en.wikipedia.org/wiki/Dennis_Ritchie', k: 'wiki' }
+      { t: 'Dennis Ritchie — Wikipedia', u: 'https://en.wikipedia.org/wiki/Dennis_Ritchie', k: 'wiki', unverified: true },
+      { t: 'The Development of the C Language — Dennis Ritchie (Nokia Bell Labs)', u: 'https://www.nokia.com/bell-labs/about/dennis-m-ritchie/chist.html', k: 'docs' }
     ]
   },
   {
     id: 'ethernet-1973',
+    checked: '2026-12',
     title: 'Bob Metcalfe sketches Ethernet at Xerox PARC',
     year: 1973,
     date: '1973-05',
     era: 'arpanet',
     summary: 'In a May 1973 memo at Xerox PARC, Bob Metcalfe described Ethernet, a way for many computers in a building to share one cable. With David Boggs he built it to link PARC’s Alto workstations and laser printers.',
     body: [
-      'Ethernet borrowed from ALOHAnet, a radio network in Hawaii: any computer may transmit, and if two collide they each wait a random time and retry. The first version ran at under 3 megabits per second.',
-      'Metcalfe left to found 3Com in 1979, and Ethernet became an open standard (IEEE 802.3 in 1983). Today’s office and data-centre networks still use Ethernet framing, now at speeds of hundreds of gigabits per second over switches rather than a shared cable.'
+      'Ethernet borrowed from ALOHAnet, a radio network in Hawaii: any computer may transmit, and if two collide they each wait a random time and retry. The first, experimental version ran at 2.94 megabits per second.',
+      'Metcalfe left to found 3Com in 1979, and Ethernet became an open standard (IEEE 802.3, first published in 1985). Today’s office and data-centre networks still use Ethernet framing, now at speeds of hundreds of gigabits per second over switches rather than a shared cable.'
     ],
     tags: ['networking', 'lan', 'ethernet'],
     related: ['bob-metcalfe', 'org-xerox-parc', 'org-ieee'],
     sources: [
       { t: 'Ethernet — Wikipedia', u: 'https://en.wikipedia.org/wiki/Ethernet', k: 'wiki' },
-      { t: 'Robert Metcalfe — Wikipedia', u: 'https://en.wikipedia.org/wiki/Robert_Metcalfe', k: 'wiki' }
+      { t: 'Robert Metcalfe — Wikipedia', u: 'https://en.wikipedia.org/wiki/Robert_Metcalfe', k: 'wiki', unverified: true },
+      { t: 'Ethernet is still going strong after 50 years — IEEE Spectrum', u: 'https://spectrum.ieee.org/ethernet-ieee-milestone', k: 'news' }
     ]
   },
   {
     id: 'tcp-paper-1974',
+    checked: '2026-12',
     title: 'Cerf and Kahn publish the TCP design for an "internetwork"',
     year: 1974,
     date: '1974-05',
@@ -356,18 +390,19 @@ window.SITE.timeline.push(
     summary: 'Vint Cerf and Bob Kahn’s paper "A Protocol for Packet Network Intercommunication" described how different networks — wired, radio, satellite — could be joined into one network of networks.',
     body: [
       'By the early 1970s there were several packet networks that could not talk to each other. Cerf and Kahn proposed **gateways** (today’s routers) between networks and an end-to-end protocol in the host computers that would handle lost or out-of-order packets itself, so the networks in between could stay simple.',
-      'Their single protocol was later split into two layers: **IP**, which moves packets between networks, and **TCP**, which provides reliable, ordered delivery on top. A December 1974 specification, RFC 675, used the word "internet" as shorthand for internetworking.'
+      'Their single protocol was later split into two layers: **IP**, which moves packets between networks, and **TCP**, which provides reliable, ordered delivery on top. A December 1974 specification, RFC 675 ("Specification of Internet Transmission Control Program"), already carried the word "internet" in its title.'
     ],
     tags: ['tcp-ip', 'networking', 'protocols'],
     related: ['vint-cerf', 'bob-kahn', 'tcpip-flag-day-1983'],
     sources: [
-      { t: 'Internet protocol suite — Wikipedia', u: 'https://en.wikipedia.org/wiki/Internet_protocol_suite', k: 'wiki' },
-      { t: 'Transmission Control Protocol — Wikipedia', u: 'https://en.wikipedia.org/wiki/Transmission_Control_Protocol', k: 'wiki' },
+      { t: 'Internet protocol suite — Wikipedia', u: 'https://en.wikipedia.org/wiki/Internet_protocol_suite', k: 'wiki', unverified: true },
+      { t: 'Transmission Control Protocol — Wikipedia', u: 'https://en.wikipedia.org/wiki/Transmission_Control_Protocol', k: 'wiki', unverified: true },
       { t: 'RFC 675 — Specification of Internet Transmission Control Program', u: 'https://www.rfc-editor.org/rfc/rfc675', k: 'docs' }
     ]
   },
   {
     id: 'sequel-sql-1974',
+    checked: '2026-12',
     title: 'IBM researchers design SEQUEL, later SQL',
     year: 1974,
     era: 'arpanet',
@@ -380,11 +415,12 @@ window.SITE.timeline.push(
     related: ['codd-relational-model-1970', 'edgar-codd', 'org-ibm'],
     sources: [
       { t: 'SQL — Wikipedia', u: 'https://en.wikipedia.org/wiki/SQL', k: 'wiki' },
-      { t: 'IBM System R — Wikipedia', u: 'https://en.wikipedia.org/wiki/IBM_System_R', k: 'wiki' }
+      { t: 'IBM System R — Wikipedia', u: 'https://en.wikipedia.org/wiki/IBM_System_R', k: 'wiki', unverified: true }
     ]
   },
   {
     id: 'diffie-hellman-1976',
+    checked: '2026-12',
     title: 'Diffie and Hellman publish "New Directions in Cryptography"',
     year: 1976,
     date: '1976-11',
@@ -397,8 +433,9 @@ window.SITE.timeline.push(
     tags: ['security', 'cryptography'],
     related: ['whitfield-diffie', 'martin-hellman', 'rsa-1977'],
     sources: [
-      { t: 'Diffie–Hellman key exchange — Wikipedia', u: 'https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange', k: 'wiki' },
-      { t: 'Whitfield Diffie — Wikipedia', u: 'https://en.wikipedia.org/wiki/Whitfield_Diffie', k: 'wiki' }
+      { t: 'Diffie–Hellman key exchange — Wikipedia', u: 'https://en.wikipedia.org/wiki/Diffie%E2%80%93Hellman_key_exchange', k: 'wiki', unverified: true },
+      { t: 'Whitfield Diffie — Wikipedia', u: 'https://en.wikipedia.org/wiki/Whitfield_Diffie', k: 'wiki', unverified: true },
+      { t: 'Cryptography pioneers receive ACM A.M. Turing Award — ACM', u: 'https://www.acm.org/media-center/2016/march/turing-award-2015', k: 'official' }
     ]
   }
 );

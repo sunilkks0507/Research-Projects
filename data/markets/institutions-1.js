@@ -5,19 +5,23 @@ window.SITE.institutions.push(
     title: 'BSE (Bombay Stock Exchange)',
     type: 'exchange',
     founded: '1875',
-    hq: 'Mumbai (Phiroze Jeejeebhoy Towers, Dalal Street)',
+    hq: 'Mumbai',
     website: 'https://www.bseindia.com/',
-    summary: 'BSE, formerly the Bombay Stock Exchange, traces its roots to 1875 and is usually described as Asia’s oldest stock exchange; it publishes the Sensex and lists more companies than any other Indian exchange.',
+    summary: 'BSE, formerly the Bombay Stock Exchange, traces its roots to 1875 and is usually described as Asia’s oldest stock exchange; it publishes the Sensex.',
     body: [
-      'BSE began as an association of brokers who once met under banyan trees and became the centre of Indian share trading for more than a century. It traded by open outcry on a crowded floor until 1995, when it switched to its electronic BOLT system under competitive pressure from the newly founded NSE.',
-      'In 2005 it was demutualised (separating broker members from ownership) and in 2017 it became India’s first listed stock exchange. Its subsidiaries include the Indian Clearing Corporation, the depository CDSL (in which it holds a stake), the index company Asia Index, India INX at GIFT City and BSE StAR MF, a widely used mutual-fund order platform.',
-      'For years NSE dominated derivatives trading, but BSE’s relaunched Sensex options gained a large share of index-options volumes from 2023 onwards.'
+      'BSE began as an association of brokers who once met under banyan trees and became the centre of Indian share trading for more than a century. It traded by open outcry on a crowded floor until 1995, when it switched to its electronic BOLT (BSE On-Line Trading) system, by then facing competition from the newly founded NSE.',
+      'Under a corporatisation and demutualisation scheme notified in 2005, it separated broker members from ownership (the change was completed by 2007), and on 3 February 2017 it became India’s first listed stock exchange. Its group companies include the Indian Clearing Corporation, India INX at GIFT City and BSE StAR MF, the leading exchange-based mutual-fund order platform.',
+      'For years NSE dominated derivatives trading, but after BSE relaunched Sensex and Bankex derivatives in May 2023 its share of equity-derivatives turnover rose quickly, passing about a fifth by 2024.'
     ],
     tags: ['exchange', 'bse', 'sensex'],
     related: ['bse-founded-1875', 'sensex-launch-1986', 'bse-bolt-1995', 'bse-listing-2017', 'iccl', 'asia-index', 'india-inx', 'cdsl'],
+    confidence: 'medium', checked: '2026-12',
     sources: [
-      { t: 'BSE — Wikipedia', u: 'https://en.wikipedia.org/wiki/Bombay_Stock_Exchange', k: 'wiki' },
-      { t: 'BSE India — official site', u: 'https://www.bseindia.com/', k: 'official' }
+      { t: 'BSE — Wikipedia', u: 'https://en.wikipedia.org/wiki/Bombay_Stock_Exchange', k: 'wiki', unverified: true },
+      { t: 'BSE India — official site', u: 'https://www.bseindia.com/', k: 'official' },
+      { t: 'BSE Group Companies', u: 'https://bseindia.com/static/about/group_companies.html', k: 'official' },
+      { t: 'Banyan tree to BOLT: 140 years of BSE — Business Standard', u: 'https://www.business-standard.com/article/markets/banyan-tree-to-bolt-140-years-of-bse-115070900801_1.html', k: 'news' },
+      { t: 'BSE now corners a fifth of derivatives market share — Business Standard', u: 'https://www.business-standard.com/amp/markets/news/bse-now-corners-a-fifth-of-derivatives-market-share-amid-wider-acceptance-124050100832_1.html', k: 'news' }
     ]
   },
   {
@@ -29,15 +33,18 @@ window.SITE.institutions.push(
     website: 'https://www.nseindia.com/',
     summary: 'NSE, set up in 1992 by government-owned financial institutions and trading since 1994, brought fully electronic, nationwide trading to India and is now the country’s largest exchange by trading volume, publishing the NIFTY 50.',
     body: [
-      'NSE was designed from the start as a screen-based, demutualised exchange: brokers anywhere in India could connect to one order book, and a separate clearing corporation guaranteed settlement. It overtook BSE in equity turnover within about a year of opening.',
-      'NSE pioneered equity derivatives in India in 2000–01. By the early 2020s it had become the world’s largest derivatives exchange by number of contracts traded, mostly because of very high volumes in Nifty and Bank Nifty index options.',
-      'Its group includes NSE Clearing, NSE Indices, a stake in NSDL, and NSE International Exchange at GIFT City. NSE’s governance came under scrutiny in the co-location case, and its own long-planned stock-market listing was delayed for years as a result.'
+      'NSE was designed from the start as a screen-based, demutualised exchange: brokers anywhere in India could connect to one order book, and a separate clearing corporation guaranteed settlement. It soon overtook BSE in equity turnover.',
+      'NSE launched index futures on 12 June 2000, starting equity derivatives trading in India along with BSE. The Futures Industry Association’s survey has ranked it the world’s largest derivatives exchange by number of contracts traded, mostly because of very high volumes in Nifty and Bank Nifty index options.',
+      'Its group includes NSE Clearing and NSE International Exchange at GIFT City. NSE first sought approval for its own stock-market listing in 2016, but the co-location case and governance concerns held it up for years; SEBI issued its no-objection only in January 2026.'
     ],
     tags: ['exchange', 'nse', 'nifty', 'derivatives'],
     related: ['nse-incorporated-1992', 'nse-screen-trading-1994', 'nse-clearing', 'nse-indices', 'nse-ix', 'nse-colocation-case', 'nsdl'],
+    confidence: 'medium', checked: '2026-12',
     sources: [
-      { t: 'National Stock Exchange of India — Wikipedia', u: 'https://en.wikipedia.org/wiki/National_Stock_Exchange_of_India', k: 'wiki' },
-      { t: 'NSE India — official site', u: 'https://www.nseindia.com/', k: 'official' }
+      { t: 'National Stock Exchange of India — Wikipedia', u: 'https://en.wikipedia.org/wiki/National_Stock_Exchange_of_India', k: 'wiki', unverified: true },
+      { t: 'NSE India — official site', u: 'https://www.nseindia.com/', k: 'official' },
+      { t: 'NSE — History & Milestones', u: 'https://www.nseindia.com/national-stock-exchange/history-milestones', k: 'official' },
+      { t: 'Markets regulator SEBI clears NSE IPO after years of delays — Business Today', u: 'https://www.businesstoday.in/markets/ipo-corner/story/nse-ipo-markets-regulator-sebi-clears-nse-ipo-after-years-of-delays-listing-process-set-in-motion-513748-2026-01-30', k: 'news' }
     ]
   },
   {
@@ -47,13 +54,15 @@ window.SITE.institutions.push(
     founded: '2008',
     hq: 'Mumbai',
     website: 'https://www.msei.in/',
-    summary: 'MSEI, originally MCX Stock Exchange (MCX-SX), began with currency derivatives in 2008, won approval to trade shares in 2012 and was renamed in 2015; it is India’s third national stock exchange but has had a very small share of trading.',
-    body: 'MCX-SX was promoted by Jignesh Shah’s Financial Technologies group alongside MCX, and fought a long legal battle with SEBI over its approval to trade equities. After the NSEL crisis, the original promoters had to exit. Despite repeated capital-raising and revival plans, volumes have remained tiny compared with NSE and BSE.',
+    summary: 'MSEI, originally MCX Stock Exchange (MCX-SX), began with currency derivatives in October 2008, won SEBI approval to trade shares and equity derivatives in July 2012 and took its present name in 2014–15; it is a national stock exchange but has had a very small share of trading.',
+    body: 'MCX-SX was set up as a subsidiary of MCX within Jignesh Shah’s Financial Technologies group, and had to struggle for years to win approval to trade equities. After the NSEL crisis, the original promoters had to step back, and the renaming to Metropolitan Stock Exchange (approved by SEBI in September 2014 and effective in March 2015) was part of that clean-up. Despite revival plans, volumes have remained tiny compared with NSE and BSE.',
     tags: ['exchange', 'msei'],
     related: ['mcx', 'nsel-scam-2013'],
+    confidence: 'medium', checked: '2026-12',
     sources: [
-      { t: 'Metropolitan Stock Exchange — Wikipedia', u: 'https://en.wikipedia.org/wiki/Metropolitan_Stock_Exchange', k: 'wiki' },
-      { t: 'MSEI — official site', u: 'https://www.msei.in/', k: 'official' }
+      { t: 'Metropolitan Stock Exchange — Wikipedia', u: 'https://en.wikipedia.org/wiki/Metropolitan_Stock_Exchange', k: 'wiki', unverified: true },
+      { t: 'MSEI — official site', u: 'https://www.msei.in/', k: 'official' },
+      { t: 'MCX-SX renamed Metropolitan Stock Exchange — Business Standard', u: 'https://www.business-standard.com/article/markets/mcx-sx-renamed-metropolitan-stock-exchange-114092300974_1.html', k: 'news' }
     ]
   },
   {
@@ -63,13 +72,15 @@ window.SITE.institutions.push(
     founded: '2003',
     hq: 'Mumbai',
     website: 'https://www.mcxindia.com/',
-    summary: 'MCX, which began trading in 2003, is India’s largest commodity derivatives exchange, dominant in futures and options on gold, silver, crude oil, natural gas and base metals.',
-    body: 'MCX was founded by the Financial Technologies group and became, in 2012, the first Indian exchange to list its own shares. After the NSEL crisis the founders had to sell their stake, and Kotak Mahindra Bank became an anchor shareholder. Since 2015 MCX has been regulated by SEBI.',
+    summary: 'MCX, which began trading in November 2003, is India’s main exchange for non-farm commodity derivatives such as futures and options on gold, silver, crude oil, natural gas and base metals.',
+    body: 'MCX was founded by the Financial Technologies group and became, with its IPO in February 2012, the first Indian exchange to list its own shares. After the NSEL crisis the regulator declared the founders not “fit and proper”, and in 2014 Financial Technologies sold its last 15% stake to Kotak Mahindra Bank for about ₹459 crore. Since 2015, when the Forward Markets Commission merged into SEBI, MCX has been regulated by SEBI.',
     tags: ['exchange', 'commodities', 'derivatives'],
     related: ['commodity-exchanges-2003', 'ncdex', 'forward-markets-commission', 'msei'],
+    confidence: 'medium', checked: '2026-12',
     sources: [
       { t: 'Multi Commodity Exchange — Wikipedia', u: 'https://en.wikipedia.org/wiki/Multi_Commodity_Exchange', k: 'wiki' },
-      { t: 'MCX — official site', u: 'https://www.mcxindia.com/', k: 'official' }
+      { t: 'MCX — official site', u: 'https://www.mcxindia.com/', k: 'official', unverified: true },
+      { t: 'Kotak to buy 15% stake in MCX for Rs 459 cr — Business Standard', u: 'https://www.business-standard.com/article/companies/kotak-to-buy-15-stake-in-mcx-for-rs-459-cr-114072100046_1.html', k: 'news' }
     ]
   },
   {
@@ -79,13 +90,15 @@ window.SITE.institutions.push(
     founded: '2003',
     hq: 'Mumbai',
     website: 'https://www.ncdex.com/',
-    summary: 'NCDEX, promoted by institutions including LIC, NABARD and NSE and trading since 2003, is India’s main exchange for agricultural commodity derivatives such as guar, cotton seed, spices and pulses.',
-    body: 'Farm futures are politically sensitive in India: regulators have suspended trading in several food commodities at times of high inflation. NCDEX has also worked on warehouse receipts and farmer-producer organisations to help farmers use the market.',
+    summary: 'NCDEX, promoted by institutions including LIC, NABARD, NSE and ICICI Bank and trading since December 2003, is India’s main exchange for agricultural commodity derivatives.',
+    body: 'Farm futures are politically sensitive in India: in 2021, to fight high food inflation, SEBI suspended futures trading in seven farm commodities — including wheat, chana, mustard, soybean, crude palm oil, paddy and moong — and kept extending the ban for years. Those products had made up more than 70% of agri-futures volumes, so the suspension hit NCDEX hard. NCDEX has also tried to help farmers and farmer-producer organisations use the market.',
     tags: ['exchange', 'commodities', 'agriculture'],
     related: ['commodity-exchanges-2003', 'mcx'],
+    confidence: 'medium', checked: '2026-12',
     sources: [
       { t: 'National Commodity and Derivatives Exchange — Wikipedia', u: 'https://en.wikipedia.org/wiki/National_Commodity_and_Derivatives_Exchange', k: 'wiki' },
-      { t: 'NCDEX — official site', u: 'https://www.ncdex.com/', k: 'official' }
+      { t: 'NCDEX — official site', u: 'https://www.ncdex.com/', k: 'official', unverified: true },
+      { t: 'NCDEX suffers major losses as suspension of futures gets extended — Business Standard', u: 'https://www.business-standard.com/amp/economy/news/ncdex-suffers-major-losses-as-suspension-of-futures-gets-extended-123102900745_1.html', k: 'news' }
     ]
   },
   {
@@ -95,13 +108,15 @@ window.SITE.institutions.push(
     founded: '2017',
     hq: 'GIFT City, Gandhinagar (Gujarat)',
     website: 'https://www.indiainx.com/',
-    summary: 'India INX, a BSE subsidiary, opened in January 2017 as India’s first international exchange, at GIFT City, trading derivatives and listing bonds in foreign currencies.',
-    body: 'Trades on India INX are denominated mainly in US dollars and fall under the special rules of the International Financial Services Centre, regulated by IFSCA. It has become a venue for listing foreign-currency bonds by Indian companies.',
+    summary: 'India INX, a wholly owned BSE subsidiary, was inaugurated on 9 January 2017 as India’s first international exchange, at GIFT City, trading in foreign currencies.',
+    body: 'Trades on India INX are denominated mainly in US dollars and fall under the special rules of the International Financial Services Centre, regulated by IFSCA. It is cleared by its sister company India International Clearing Corporation (India ICC).',
     tags: ['exchange', 'gift-city', 'ifsc'],
     related: ['bse', 'gift-city-exchanges-2017', 'ifsca', 'nse-ix'],
+    confidence: 'medium', checked: '2026-12',
     sources: [
-      { t: 'GIFT City — Wikipedia', u: 'https://en.wikipedia.org/wiki/GIFT_City', k: 'wiki' },
-      { t: 'India INX — official site', u: 'https://www.indiainx.com/', k: 'official' }
+      { t: 'GIFT City — Wikipedia', u: 'https://en.wikipedia.org/wiki/GIFT_City', k: 'wiki', unverified: true },
+      { t: 'India INX — official site', u: 'https://www.indiainx.com/', k: 'official', unverified: true },
+      { t: 'India International Exchange — Wikipedia', u: 'https://en.wikipedia.org/wiki/India_International_Exchange', k: 'wiki' }
     ]
   },
   {
@@ -111,29 +126,36 @@ window.SITE.institutions.push(
     founded: '2017',
     hq: 'GIFT City, Gandhinagar (Gujarat)',
     website: 'https://www.nseix.com/',
-    summary: 'NSE’s international exchange at GIFT City, launched in 2017 as NSE IFSC, is home to GIFT Nifty — the dollar-denominated Nifty futures that moved from Singapore in 2023.',
-    body: 'Besides GIFT Nifty, NSE IX offers trading in some US stocks through depository receipts and other products for foreign and eligible Indian investors under IFSC rules.',
+    summary: 'NSE’s international exchange at GIFT City, which began trading in June 2017 as NSE IFSC, is home to GIFT Nifty — the dollar-denominated Nifty futures that moved from Singapore (where they traded as SGX Nifty) on 3 July 2023.',
+    body: 'GIFT Nifty trades for about 21 hours a day and is open to foreign investors and other eligible participants under IFSC rules, not to ordinary Indian retail traders. NSE IX also offers other products for foreign and eligible Indian investors.',
     tags: ['exchange', 'gift-city', 'gift-nifty'],
     related: ['nse', 'gift-nifty-2023', 'gift-city-exchanges-2017', 'ifsca'],
+    confidence: 'medium', checked: '2026-12',
     sources: [
-      { t: 'GIFT City — Wikipedia', u: 'https://en.wikipedia.org/wiki/GIFT_City', k: 'wiki' },
-      { t: 'NSE International Exchange — official site', u: 'https://www.nseix.com/', k: 'official' }
+      { t: 'GIFT City — Wikipedia', u: 'https://en.wikipedia.org/wiki/GIFT_City', k: 'wiki', unverified: true },
+      { t: 'NSE International Exchange — official site', u: 'https://www.nseix.com/', k: 'official', unverified: true },
+      { t: 'NSE International Exchange — Milestones', u: 'https://www.nseindia.com/nse-international-exchange/milestones', k: 'official' },
+      { t: 'GIFT Nifty — Wikipedia', u: 'https://en.wikipedia.org/wiki/GIFT_Nifty', k: 'wiki' }
     ]
   },
   {
     id: 'regional-stock-exchanges',
     title: 'Regional stock exchanges',
     type: 'exchange',
-    summary: 'Before nationwide screen trading, India had around 20 regional stock exchanges — in Ahmedabad, Calcutta, Madras, Delhi, Bangalore and other cities — almost all of which have since closed or been derecognised.',
+    summary: 'Before nationwide screen trading, India had many regional stock exchanges — in Ahmedabad, Calcutta, Madras, Delhi, Bangalore and other cities — almost all of which have since closed or been derecognised.',
     body: [
       'Regional exchanges let local companies list and local investors trade without going through Bombay. Some, like Ahmedabad (1894) and Calcutta (1908), were old and important; most others were set up after independence.',
-      'Once NSE and BSE offered terminals across the country, trading on regional exchanges dried up. Many tried to survive through subsidiaries that became brokers on NSE and BSE. In 2012 SEBI introduced an exit policy, and over the next few years almost all regional exchanges surrendered recognition or were derecognised; the Calcutta Stock Exchange was among the last to wind down.'
+      'Once NSE and BSE offered terminals across the country, trading on regional exchanges dried up. Many tried to survive through subsidiaries that became brokers on NSE and BSE. In May 2012 SEBI set an exit policy (exchanges without ₹1,000 crore of annual turnover were given two years to exit), and between 2013 and 2015 most regional exchanges surrendered recognition or were derecognised. The Calcutta Stock Exchange did not apply to exit and fought SEBI in the Calcutta High Court, which backed the regulator.'
     ],
     tags: ['exchange', 'regional-exchange', 'history'],
     related: ['ahmedabad-exchange-1894', 'calcutta-exchange-1908', 'nse-screen-trading-1994'],
+    confidence: 'medium', checked: '2026-12',
     sources: [
       { t: 'Calcutta Stock Exchange — Wikipedia', u: 'https://en.wikipedia.org/wiki/Calcutta_Stock_Exchange', k: 'wiki' },
-      { t: 'List of stock exchanges in India — Wikipedia', u: 'https://en.wikipedia.org/wiki/List_of_stock_exchanges_in_India', k: 'wiki' }
+      { t: 'List of stock exchanges in India — Wikipedia', u: 'https://en.wikipedia.org/wiki/List_of_stock_exchanges_in_India', k: 'wiki', unverified: true },
+      { t: 'Ahmedabad Stock Exchange — Wikipedia', u: 'https://en.wikipedia.org/wiki/Ahmedabad_Stock_Exchange', k: 'wiki' },
+      { t: 'SEBI circular — Exit policy for de-recognized/non-operational stock exchanges (May 2012)', u: 'https://www.sebi.gov.in/legal/circulars/may-2012/exit-policy-for-de-recognized-non-operational-stock-exchanges_22825.html', k: 'gov' },
+      { t: 'Sebi spells out exit route for regional exchanges — Business Standard', u: 'https://www.business-standard.com/article/markets/sebi-spells-out-exit-route-for-regional-exchanges-112040300006_1.html', k: 'news' }
     ]
   },
   {
@@ -146,14 +168,17 @@ window.SITE.institutions.push(
     summary: 'SEBI is India’s securities-market regulator: it writes and enforces the rules for exchanges, brokers, depositories, mutual funds, listed companies, research analysts and investment advisers, with a mandate to protect investors.',
     body: [
       'SEBI was created in 1988 without legal powers and became a statutory body under the SEBI Act of 1992. It is run by a board with a chairperson appointed by the central government, whole-time members and nominees from the Finance Ministry and the RBI.',
-      'Its powers have grown over time: it can register and inspect intermediaries, investigate insider trading and manipulation, order disgorgement of illegal gains, impose penalties, bar people from the market and, since 2014, search premises and attach property. Its orders can be appealed to the Securities Appellate Tribunal and then the Supreme Court.',
+      'Its powers have grown over time: it can register and inspect intermediaries, investigate insider trading and manipulation, order disgorgement of illegal gains, impose penalties, bar people from the market and, since 2014, search premises (with a court’s approval) and attach property. Its orders can be appealed to the Securities Appellate Tribunal and then the Supreme Court.',
       'Since 2015 SEBI has also regulated commodity derivatives. Beginners mostly meet SEBI through rules that protect them — KYC, risk disclosures, limits on leverage, mutual-fund categories and the SCORES grievance portal for complaints.'
     ],
     tags: ['regulator', 'sebi', 'regulation'],
     related: ['sebi-set-up-1988', 'sebi-act-1992', 'securities-laws-amendment-2014', 'sat', 'fmc-merger-2015', 'nism'],
+    confidence: 'medium', checked: '2026-12',
     sources: [
       { t: 'SEBI — Wikipedia', u: 'https://en.wikipedia.org/wiki/Securities_and_Exchange_Board_of_India', k: 'wiki' },
-      { t: 'SEBI — official site', u: 'https://www.sebi.gov.in/', k: 'official' }
+      { t: 'SEBI — official site', u: 'https://www.sebi.gov.in/', k: 'official' },
+      { t: 'About SEBI', u: 'https://www.sebi.gov.in/about-sebi.html', k: 'official' },
+      { t: 'Securities Laws (Amendment) Act, 2014 — Wikipedia', u: 'https://en.wikipedia.org/wiki/Securities_Laws_(Amendment)_Act,_2014', k: 'wiki' }
     ]
   },
   {

@@ -98,8 +98,8 @@ window.SITE_STATS = {
   "entries": 160,
   "scored": 20,
   "checked": 0,
-  "medium": 13,
-  "pending": 7,
+  "medium": 14,
+  "pending": 6,
   "logs": 2,
   "byCollection": {
    "glossary": {
@@ -114,12 +114,12 @@ window.SITE_STATS = {
     "label": "Topics",
     "entries": 20,
     "checked": 0,
-    "medium": 13,
-    "pending": 7,
+    "medium": 14,
+    "pending": 6,
     "scored": true
    }
   },
-  "pct": 65
+  "pct": 70
  },
  "computing": {
   "entries": 403,
